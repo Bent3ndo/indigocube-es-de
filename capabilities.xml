@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Theme capabilities for indigocube-es-de -->
+<themeCapabilities>
+    <themeName>Indigo Cube</themeName>
+
+    <fontSize>medium</fontSize>
+    <fontSize>small</fontSize>
+    <fontSize>large</fontSize>
+
+    <transitions name="indigoCube">
+        <label>Indigo Cube</label>
+        <selectable>true</selectable>
+        <systemToSystem>instant</systemToSystem>
+        <systemToGamelist>fade</systemToGamelist>
+        <gamelistToGamelist>instant</gamelistToGamelist>
+        <gamelistToSystem>fade</gamelistToSystem>
+        <startupToSystem>fade</startupToSystem>
+        <startupToGamelist>fade</startupToGamelist>
+    </transitions>
+
+    <aspectRatio>8:7</aspectRatio>
+    <aspectRatio>1:1</aspectRatio>
+    <aspectRatio>5:4</aspectRatio>
+    <aspectRatio>4:3</aspectRatio>
+    <aspectRatio>16:10</aspectRatio>
+    <aspectRatio>16:9</aspectRatio>
+    <aspectRatio>19.5:9</aspectRatio>
+    <aspectRatio>21:9</aspectRatio>
+
+    <language>en_US</language>
+    <language>en_GB</language>
+    <language>de_DE</language>
+    <language>fr_FR</language>
+    <language>es_ES</language>
+    <language>it_IT</language>
+    <language>nl_NL</language>
+    <language>pt_PT</language>
+    <language>pt_BR</language>
+    <language>ca_ES</language>
+    <language>sv_SE</language>
+    <language>pl_PL</language>
+    <language>cs_CZ</language>
+    <language>ro_RO</language>
+    <language>hr_HR</language>
+    <language>bs_BA</language>
+    <language>sr_RS</language>
+    <language>ru_RU</language>
+    <language>vi_VN</language>
+    <language>ar_SA</language>
+    <language>ja_JP</language>
+    <language>ko_KR</language>
+    <language>zh_CN</language>
+    <language>zh_TW</language>
+
+    <colorScheme name="indigo">
+        <label>Indigo (PAL, NA, JP)</label>
+    </colorScheme>
+    <colorScheme name="jetblack">
+        <label>Jet Black (PAL, NA, JP)</label>
+    </colorScheme>
+    <colorScheme name="platinum">
+        <label>Platinum Silver (PAL, NA, JP)</label>
+    </colorScheme>
+    <colorScheme name="spice">
+        <label>Spice Orange (JP)</label>
+    </colorScheme>
+    <colorScheme name="pearlwhite">
+        <label>Pearl White (PAL, JP)</label>
+    </colorScheme>
+    <colorScheme name="starlightgold">
+        <label>Starlight Gold (JP)</label>
+    </colorScheme>
+
+    <variant name="memoryCard">
+        <label>Memory Card: Covers</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="memoryCardBlurb">
+        <label>Memory Card: Covers + Blurb</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="memoryCardInfo">
+        <label>Memory Card: Console Info</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="memoryCardList">
+        <label>Memory Card: Basic List</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="memoryCardVideo">
+        <label>Memory Card: List + Video</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noVideos</trigger>
+            <useVariant>memoryCardScreenshot</useVariant>
+        </override>
+    </variant>
+    <variant name="memoryCardScreenshot">
+        <label>Memory Card: List + Screenshot</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="memoryCardScreenshotMarquee">
+        <label>Memory Card: Screenshot &amp; Marquee</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="memoryCardCover">
+        <label>Memory Card: List + Cover</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>cover, 3dbox</mediaType>
+            <useVariant>memoryCardList</useVariant>
+        </override>
+    </variant>
+    <variant name="memoryCardMiximage">
+        <label>Memory Card: List + MixImage</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>miximage</mediaType>
+            <useVariant>memoryCardList</useVariant>
+        </override>
+    </variant>
+    <variant name="memoryCardDetails">
+        <label>Memory Card: Details (Screenshot, Marquee, Blurb, Rating)</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="cube">
+        <label>Cube: Game Play (Marquee + Blurb)</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="cubeBlurb">
+        <label>Cube: Covers + Blurb</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="cubeInfo">
+        <label>Cube: Console Info</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="cubeList">
+        <label>Cube: Basic List</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="cubeVideo">
+        <label>Cube: List + Video</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noVideos</trigger>
+            <useVariant>cubeScreenshot</useVariant>
+        </override>
+    </variant>
+    <variant name="cubeScreenshot">
+        <label>Cube: List + Screenshot</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="cubeScreenshotMarquee">
+        <label>Cube: Screenshot &amp; Marquee</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="cubeCover">
+        <label>Cube: List + Cover</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>cover, 3dbox</mediaType>
+            <useVariant>cubeList</useVariant>
+        </override>
+    </variant>
+    <variant name="cubeMiximage">
+        <label>Cube: List + MixImage</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>miximage</mediaType>
+            <useVariant>cubeList</useVariant>
+        </override>
+    </variant>
+    <variant name="cubeDetails">
+        <label>Cube: Details (Screenshot, Marquee, Blurb, Rating)</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="dotMatrix">
+        <label>Dot Matrix: LED Screen</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="dotMatrixBlurb">
+        <label>Dot Matrix: Covers + Blurb</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="dotMatrixInfo">
+        <label>Dot Matrix: Console Info</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="dotMatrixList">
+        <label>Dot Matrix: Basic List</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="dotMatrixVideo">
+        <label>Dot Matrix: List + Video</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noVideos</trigger>
+            <useVariant>dotMatrixScreenshot</useVariant>
+        </override>
+    </variant>
+    <variant name="dotMatrixScreenshot">
+        <label>Dot Matrix: List + Screenshot</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="dotMatrixScreenshotMarquee">
+        <label>Dot Matrix: Screenshot &amp; Marquee</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="dotMatrixCover">
+        <label>Dot Matrix: List + Cover</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>cover, 3dbox</mediaType>
+            <useVariant>dotMatrixList</useVariant>
+        </override>
+    </variant>
+    <variant name="dotMatrixMiximage">
+        <label>Dot Matrix: List + MixImage</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>miximage</mediaType>
+            <useVariant>dotMatrixList</useVariant>
+        </override>
+    </variant>
+    <variant name="dotMatrixDetails">
+        <label>Dot Matrix: Details (Screenshot, Marquee, Blurb, Rating)</label>
+        <selectable>true</selectable>
+    </variant>
+</themeCapabilities>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Indigo Cube for ES-DE (indigocube-es-de)
+    The layouts are in layouts.xml. For ES-DE's built-in collections (all games, favourites, last played) a small file
+    in ./collections/ is loaded afterwards to show their names with capitals; other systems have no such file and the
+    include is skipped.
+-->
+<theme>
+    <include>./languages.xml</include>
+    <include>./layouts.xml</include>
+    <include>./collections/${system.theme}.xml</include>
+    <include>./screens/${system.theme}.xml</include>
+</theme>

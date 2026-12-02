@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Loaded only for this collection (theme.xml includes ./collections/${system.theme}.xml). -->
+<theme>
+    <variant name="memoryCard">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="memoryCardBlurb">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="memoryCardInfo">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="memoryCardList">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="memoryCardVideo">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="memoryCardScreenshot">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="memoryCardScreenshotMarquee">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="memoryCardCover">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="memoryCardMiximage">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="memoryCardDetails">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="cube">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="cubeBlurb">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="cubeInfo">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="cubeList">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="cubeVideo">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="cubeScreenshot">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="cubeScreenshotMarquee">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="cubeCover">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="cubeMiximage">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="cubeDetails">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="dotMatrix">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="dotMatrixBlurb">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="topLabel">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="dotMatrixInfo">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="dotMatrixList">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="topLabel">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="dotMatrixVideo">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="topLabel">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="dotMatrixScreenshot">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="topLabel">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="dotMatrixScreenshotMarquee">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="topLabel">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="dotMatrixCover">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="topLabel">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="dotMatrixMiximage">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="topLabel">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="dotMatrixDetails">
+        <view name="system">
+            <text name="systemName">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="topLabel">
+                <text>${langLastplayed}</text>
+            </text>
+        </view>
+    </variant>
+</theme>

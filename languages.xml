@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- On-screen text in every language ES-DE supports. Defaults are English (en_US, en_GB). -->
+<theme>
+    <variables>
+        <langChoose>Choose a system.</langChoose>
+        <langGameplay>Game Play</langGameplay>
+        <langBegin>Press A to begin!</langBegin>
+        <langSystem>System</langSystem>
+        <langGames>Games</langGames>
+        <langMaker>Maker</langMaker>
+        <langYear>Year</langYear>
+        <langType>Type</langType>
+        <langMedia>Media</langMedia>
+        <langUnknown>Unknown</langUnknown>
+        <langAllgames>All Games</langAllgames>
+        <langFavorites>Favourites</langFavorites>
+        <langLastplayed>Last Played</langLastplayed>
+        <langCollections>Collections</langCollections>
+    </variables>
+    <language name="de_DE">
+        <variables>
+            <langChoose>Wähle ein System.</langChoose>
+            <langGameplay>Spielen</langGameplay>
+            <langBegin>Drücke A zum Starten!</langBegin>
+            <langSystem>System</langSystem>
+            <langGames>Spiele</langGames>
+            <langMaker>Hersteller</langMaker>
+            <langYear>Jahr</langYear>
+            <langType>Typ</langType>
+            <langMedia>Medium</langMedia>
+            <langUnknown>Unbekannt</langUnknown>
+            <langAllgames>Alle Spiele</langAllgames>
+            <langFavorites>Favoriten</langFavorites>
+            <langLastplayed>Zuletzt gespielt</langLastplayed>
+            <langCollections>Sammlungen</langCollections>
+        </variables>
+    </language>
+    <language name="fr_FR">
+        <variables>
+            <langChoose>Choisissez un système.</langChoose>
+            <langGameplay>Jouer</langGameplay>
+            <langBegin>Appuyez sur A pour commencer !</langBegin>
+            <langSystem>Système</langSystem>
+            <langGames>Jeux</langGames>
+            <langMaker>Fabricant</langMaker>
+            <langYear>Année</langYear>
+            <langType>Type</langType>
+            <langMedia>Support</langMedia>
+            <langUnknown>Inconnu</langUnknown>
+            <langAllgames>Tous les jeux</langAllgames>
+            <langFavorites>Favoris</langFavorites>
+            <langLastplayed>Joués récemment</langLastplayed>
+            <langCollections>Collections</langCollections>
+        </variables>
+    </language>
+    <language name="es_ES">
+        <variables>
+            <langChoose>Elige un sistema.</langChoose>
+            <langGameplay>Jugar</langGameplay>
+            <langBegin>¡Pulsa A para empezar!</langBegin>
+            <langSystem>Sistema</langSystem>
+            <langGames>Juegos</langGames>
+            <langMaker>Fabricante</langMaker>
+            <langYear>Año</langYear>
+            <langType>Tipo</langType>
+            <langMedia>Soporte</langMedia>
+            <langUnknown>Desconocido</langUnknown>
+            <langAllgames>Todos los juegos</langAllgames>
+            <langFavorites>Favoritos</langFavorites>
+            <langLastplayed>Jugados recientemente</langLastplayed>
+            <langCollections>Colecciones</langCollections>
+        </variables>
+    </language>
+    <language name="it_IT">
+        <variables>
+            <langChoose>Scegli un sistema.</langChoose>
+            <langGameplay>Gioca</langGameplay>
+            <langBegin>Premi A per iniziare!</langBegin>
+            <langSystem>Sistema</langSystem>
+            <langGames>Giochi</langGames>
+            <langMaker>Produttore</langMaker>
+            <langYear>Anno</langYear>
+            <langType>Tipo</langType>
+            <langMedia>Supporto</langMedia>
+            <langUnknown>Sconosciuto</langUnknown>
+            <langAllgames>Tutti i giochi</langAllgames>
+            <langFavorites>Preferiti</langFavorites>
+            <langLastplayed>Giocati di recente</langLastplayed>
+            <langCollections>Collezioni</langCollections>
+        </variables>
+    </language>
+    <language name="nl_NL">
+        <variables>
+            <langChoose>Kies een systeem.</langChoose>
+            <langGameplay>Spelen</langGameplay>
+            <langBegin>Druk op A om te beginnen!</langBegin>
+            <langSystem>Systeem</langSystem>
+            <langGames>Games</langGames>
+            <langMaker>Fabrikant</langMaker>
+            <langYear>Jaar</langYear>
+            <langType>Type</langType>
+            <langMedia>Medium</langMedia>
+            <langUnknown>Onbekend</langUnknown>
+            <langAllgames>Alle games</langAllgames>
+            <langFavorites>Favorieten</langFavorites>
+            <langLastplayed>Laatst gespeeld</langLastplayed>
+            <langCollections>Collecties</langCollections>
+        </variables>
+    </language>
+    <language name="pt_PT">
+        <variables>
+            <langChoose>Escolhe um sistema.</langChoose>
+            <langGameplay>Jogar</langGameplay>
+            <langBegin>Prime A para começar!</langBegin>
+            <langSystem>Sistema</langSystem>
+            <langGames>Jogos</langGames>
+            <langMaker>Fabricante</langMaker>
+            <langYear>Ano</langYear>
+            <langType>Tipo</langType>
+            <langMedia>Suporte</langMedia>
+            <langUnknown>Desconhecido</langUnknown>
+            <langAllgames>Todos os jogos</langAllgames>
+            <langFavorites>Favoritos</langFavorites>
+            <langLastplayed>Jogados recentemente</langLastplayed>
+            <langCollections>Coleções</langCollections>
+        </variables>
+    </language>
+    <language name="pt_BR">
+        <variables>
+            <langChoose>Escolha um sistema.</langChoose>
+            <langGameplay>Jogar</langGameplay>
+            <langBegin>Aperte A para começar!</langBegin>
+            <langSystem>Sistema</langSystem>
+            <langGames>Jogos</langGames>
+            <langMaker>Fabricante</langMaker>
+            <langYear>Ano</langYear>
+            <langType>Tipo</langType>
+            <langMedia>Mídia</langMedia>
+            <langUnknown>Desconhecido</langUnknown>
+            <langAllgames>Todos os jogos</langAllgames>
+            <langFavorites>Favoritos</langFavorites>
+            <langLastplayed>Jogados recentemente</langLastplayed>
+            <langCollections>Coleções</langCollections>
+        </variables>
+    </language>
+    <language name="ca_ES">
+        <variables>
+            <langChoose>Tria un sistema.</langChoose>
+            <langGameplay>Jugar</langGameplay>
+            <langBegin>Prem A per començar!</langBegin>
+            <langSystem>Sistema</langSystem>
+            <langGames>Jocs</langGames>
+            <langMaker>Fabricant</langMaker>
+            <langYear>Any</langYear>
+            <langType>Tipus</langType>
+            <langMedia>Suport</langMedia>
+            <langUnknown>Desconegut</langUnknown>
+            <langAllgames>Tots els jocs</langAllgames>
+            <langFavorites>Preferits</langFavorites>
+            <langLastplayed>Jugats recentment</langLastplayed>
+            <langCollections>Col·leccions</langCollections>
+        </variables>
+    </language>
+    <language name="sv_SE">
+        <variables>
+            <langChoose>Välj ett system.</langChoose>
+            <langGameplay>Spela</langGameplay>
+            <langBegin>Tryck på A för att börja!</langBegin>
+            <langSystem>System</langSystem>
+            <langGames>Spel</langGames>
+            <langMaker>Tillverkare</langMaker>
+            <langYear>År</langYear>
+            <langType>Typ</langType>
+            <langMedia>Media</langMedia>
+            <langUnknown>Okänd</langUnknown>
+            <langAllgames>Alla spel</langAllgames>
+            <langFavorites>Favoriter</langFavorites>
+            <langLastplayed>Senast spelade</langLastplayed>
+            <langCollections>Samlingar</langCollections>
+        </variables>
+    </language>
+    <language name="pl_PL">
+        <variables>
+            <langChoose>Wybierz system.</langChoose>
+            <langGameplay>Graj</langGameplay>
+            <langBegin>Naciśnij A, aby zacząć!</langBegin>
+            <langSystem>System</langSystem>
+            <langGames>Gry</langGames>
+            <langMaker>Producent</langMaker>
+            <langYear>Rok</langYear>
+            <langType>Typ</langType>
+            <langMedia>Nośnik</langMedia>
+            <langUnknown>Nieznany</langUnknown>
+            <langAllgames>Wszystkie gry</langAllgames>
+            <langFavorites>Ulubione</langFavorites>
+            <langLastplayed>Ostatnio grane</langLastplayed>
+            <langCollections>Kolekcje</langCollections>
+        </variables>
+    </language>
+    <language name="cs_CZ">
+        <variables>
+            <langChoose>Vyber systém.</langChoose>
+            <langGameplay>Hrát</langGameplay>
+            <langBegin>Stiskni A pro začátek!</langBegin>
+            <langSystem>Systém</langSystem>
+            <langGames>Hry</langGames>
+            <langMaker>Výrobce</langMaker>
+            <langYear>Rok</langYear>
+            <langType>Typ</langType>
+            <langMedia>Médium</langMedia>
+            <langUnknown>Neznámé</langUnknown>
+            <langAllgames>Všechny hry</langAllgames>
+            <langFavorites>Oblíbené</langFavorites>
+            <langLastplayed>Naposledy hrané</langLastplayed>
+            <langCollections>Kolekce</langCollections>
+        </variables>
+    </language>
+    <language name="ro_RO">
+        <variables>
+            <langChoose>Alege un sistem.</langChoose>
+            <langGameplay>Joacă</langGameplay>
+            <langBegin>Apasă A pentru a începe!</langBegin>
+            <langSystem>Sistem</langSystem>
+            <langGames>Jocuri</langGames>
+            <langMaker>Producător</langMaker>
+            <langYear>An</langYear>
+            <langType>Tip</langType>
+            <langMedia>Suport</langMedia>
+            <langUnknown>Necunoscut</langUnknown>
+            <langAllgames>Toate jocurile</langAllgames>
+            <langFavorites>Favorite</langFavorites>
+            <langLastplayed>Jucate recent</langLastplayed>
+            <langCollections>Colecții</langCollections>
+        </variables>
+    </language>
+    <language name="hr_HR">
+        <variables>
+            <langChoose>Odaberi sustav.</langChoose>
+            <langGameplay>Igraj</langGameplay>
+            <langBegin>Pritisni A za početak!</langBegin>
+            <langSystem>Sustav</langSystem>
+            <langGames>Igre</langGames>
+            <langMaker>Proizvođač</langMaker>
+            <langYear>Godina</langYear>
+            <langType>Vrsta</langType>
+            <langMedia>Medij</langMedia>
+            <langUnknown>Nepoznato</langUnknown>
+            <langAllgames>Sve igre</langAllgames>
+            <langFavorites>Favoriti</langFavorites>
+            <langLastplayed>Nedavno igrano</langLastplayed>
+            <langCollections>Kolekcije</langCollections>
+        </variables>
+    </language>
+    <language name="bs_BA">
+        <variables>
+            <langChoose>Odaberi sistem.</langChoose>
+            <langGameplay>Igraj</langGameplay>
+            <langBegin>Pritisni A za početak!</langBegin>
+            <langSystem>Sistem</langSystem>
+            <langGames>Igre</langGames>
+            <langMaker>Proizvođač</langMaker>
+            <langYear>Godina</langYear>
+            <langType>Vrsta</langType>
+            <langMedia>Medij</langMedia>
+            <langUnknown>Nepoznato</langUnknown>
+            <langAllgames>Sve igre</langAllgames>
+            <langFavorites>Favoriti</langFavorites>
+            <langLastplayed>Nedavno igrano</langLastplayed>
+            <langCollections>Kolekcije</langCollections>
+        </variables>
+    </language>
+    <language name="sr_RS">
+        <variables>
+            <langChoose>Изабери систем.</langChoose>
+            <langGameplay>Играј</langGameplay>
+            <langBegin>Притисни A за почетак!</langBegin>
+            <langSystem>Систем</langSystem>
+            <langGames>Игре</langGames>
+            <langMaker>Произвођач</langMaker>
+            <langYear>Година</langYear>
+            <langType>Врста</langType>
+            <langMedia>Медиј</langMedia>
+            <langUnknown>Непознато</langUnknown>
+            <langAllgames>Све игре</langAllgames>
+            <langFavorites>Омиљене</langFavorites>
+            <langLastplayed>Недавно игране</langLastplayed>
+            <langCollections>Колекције</langCollections>
+        </variables>
+    </language>
+    <language name="ru_RU">
+        <variables>
+            <langChoose>Выберите систему.</langChoose>
+            <langGameplay>Играть</langGameplay>
+            <langBegin>Нажмите A, чтобы начать!</langBegin>
+            <langSystem>Система</langSystem>
+            <langGames>Игры</langGames>
+            <langMaker>Производитель</langMaker>
+            <langYear>Год</langYear>
+            <langType>Тип</langType>
+            <langMedia>Носитель</langMedia>
+            <langUnknown>Неизвестно</langUnknown>
+            <langAllgames>Все игры</langAllgames>
+            <langFavorites>Избранное</langFavorites>
+            <langLastplayed>Недавние</langLastplayed>
+            <langCollections>Коллекции</langCollections>
+        </variables>
+    </language>
+    <language name="vi_VN">
+        <variables>
+            <langChoose>Chọn một hệ máy.</langChoose>
+            <langGameplay>Chơi game</langGameplay>
+            <langBegin>Nhấn A để bắt đầu!</langBegin>
+            <langSystem>Hệ máy</langSystem>
+            <langGames>Trò chơi</langGames>
+            <langMaker>Nhà sản xuất</langMaker>
+            <langYear>Năm</langYear>
+            <langType>Loại</langType>
+            <langMedia>Phương tiện</langMedia>
+            <langUnknown>Không rõ</langUnknown>
+            <langAllgames>Tất cả trò chơi</langAllgames>
+            <langFavorites>Yêu thích</langFavorites>
+            <langLastplayed>Chơi gần đây</langLastplayed>
+            <langCollections>Bộ sưu tập</langCollections>
+        </variables>
+    </language>
+    <language name="ar_SA">
+        <variables>
+            <langChoose>اختر نظامًا.</langChoose>
+            <langGameplay>اللعب</langGameplay>
+            <langBegin>اضغط A للبدء!</langBegin>
+            <langSystem>النظام</langSystem>
+            <langGames>الألعاب</langGames>
+            <langMaker>الشركة المصنّعة</langMaker>
+            <langYear>السنة</langYear>
+            <langType>النوع</langType>
+            <langMedia>الوسائط</langMedia>
+            <langUnknown>غير معروف</langUnknown>
+            <langAllgames>كل الألعاب</langAllgames>
+            <langFavorites>المفضلة</langFavorites>
+            <langLastplayed>لُعبت مؤخرًا</langLastplayed>
+            <langCollections>المجموعات</langCollections>
+        </variables>
+    </language>
+    <language name="ja_JP">
+        <variables>
+            <langChoose>システムを選んでください</langChoose>
+            <langGameplay>ゲームプレイ</langGameplay>
+            <langBegin>Aボタンでスタート!</langBegin>
+            <langSystem>システム</langSystem>
+            <langGames>ゲーム</langGames>
+            <langMaker>メーカー</langMaker>
+            <langYear>発売年</langYear>
+            <langType>タイプ</langType>
+            <langMedia>メディア</langMedia>
+            <langUnknown>不明</langUnknown>
+            <langAllgames>すべてのゲーム</langAllgames>
+            <langFavorites>お気に入り</langFavorites>
+            <langLastplayed>最近プレイ</langLastplayed>
+            <langCollections>コレクション</langCollections>
+        </variables>
+    </language>
+    <language name="ko_KR">
+        <variables>
+            <langChoose>시스템을 선택하세요.</langChoose>
+            <langGameplay>게임 플레이</langGameplay>
+            <langBegin>A 버튼을 눌러 시작!</langBegin>
+            <langSystem>시스템</langSystem>
+            <langGames>게임</langGames>
+            <langMaker>제조사</langMaker>
+            <langYear>연도</langYear>
+            <langType>유형</langType>
+            <langMedia>매체</langMedia>
+            <langUnknown>알 수 없음</langUnknown>
+            <langAllgames>모든 게임</langAllgames>
+            <langFavorites>즐겨찾기</langFavorites>
+            <langLastplayed>최근 플레이</langLastplayed>
+            <langCollections>컬렉션</langCollections>
+        </variables>
+    </language>
+    <language name="zh_CN">
+        <variables>
+            <langChoose>选择一个系统。</langChoose>
+            <langGameplay>游戏</langGameplay>
+            <langBegin>按 A 开始！</langBegin>
+            <langSystem>系统</langSystem>
+            <langGames>游戏</langGames>
+            <langMaker>制造商</langMaker>
+            <langYear>年份</langYear>
+            <langType>类型</langType>
+            <langMedia>媒介</langMedia>
+            <langUnknown>未知</langUnknown>
+            <langAllgames>全部游戏</langAllgames>
+            <langFavorites>收藏</langFavorites>
+            <langLastplayed>最近游玩</langLastplayed>
+            <langCollections>合集</langCollections>
+        </variables>
+    </language>
+    <language name="zh_TW">
+        <variables>
+            <langChoose>選擇一個系統。</langChoose>
+            <langGameplay>遊戲</langGameplay>
+            <langBegin>按 A 開始！</langBegin>
+            <langSystem>系統</langSystem>
+            <langGames>遊戲</langGames>
+            <langMaker>製造商</langMaker>
+            <langYear>年份</langYear>
+            <langType>類型</langType>
+            <langMedia>媒體</langMedia>
+            <langUnknown>未知</langUnknown>
+            <langAllgames>全部遊戲</langAllgames>
+            <langFavorites>我的最愛</langFavorites>
+            <langLastplayed>最近遊玩</langLastplayed>
+            <langCollections>合輯</langCollections>
+        </variables>
+    </language>
+</theme>

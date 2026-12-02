@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"><defs>
+ <linearGradient id="f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD0A0"/><stop offset="0.5" stop-color="#FF7A2A"/><stop offset="1" stop-color="#B02A08"/></linearGradient>
+ <linearGradient id="s" x1="0" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.65"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+ <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.15"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient>
+</defs>
+ <rect x="5" y="7" width="56" height="56" rx="13" fill="#0A0620" fill-opacity="0.45"/>
+ <rect x="3" y="3" width="56" height="56" rx="13" fill="url(#f)"/>
+ <path d="M3,16 Q3,3 16,3 H46 Q59,3 59,16 V22 C44,32 22,24 3,36 Z" fill="url(#s)"/>
+ <rect x="4.5" y="4.5" width="53" height="53" rx="11.5" fill="none" stroke="url(#b)" stroke-width="2.5"/>
+ <g transform="translate(1.2 1.8)" fill="#0A0630" fill-opacity="0.35"><path d="M31,14 A17,17 0 1,0 31.01,14 Z M31,24 A7,7 0 1,1 30.99,24 Z" fill-rule="evenodd"/></g><g fill="#FFFFFF"><path d="M31,14 A17,17 0 1,0 31.01,14 Z M31,24 A7,7 0 1,1 30.99,24 Z" fill-rule="evenodd"/></g><path d="M33,13 L28,24 L34,29 L27,39 L32,44 L29,50" fill="none" stroke="#C2400E" stroke-width="3.2" stroke-linejoin="round"/>
+</svg>

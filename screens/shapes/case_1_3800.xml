@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- case media size for systems with a 1.3800:1 case -->
+<theme>
+    <variant name="memoryCardCover">
+        <view name="gamelist">
+            <image name="coverCaseBack">
+                <pos>0.599 0.306</pos>
+            </image>
+            <image name="cover">
+                <pos>0.6027 0.306</pos>
+                <maxSize>0.1797 0.2315</maxSize>
+            </image>
+            <image name="coverCase">
+                <pos>0.599 0.306</pos>
+            </image>
+        </view>
+        <aspectRatio name="8:7">
+            <view name="gamelist">
+                <image name="coverCaseBack">
+                    <pos>0.599 0.2431</pos>
+                </image>
+                <image name="cover">
+                    <pos>0.6027 0.2431</pos>
+                    <maxSize>0.1797 0.1488</maxSize>
+                </image>
+                <image name="coverCase">
+                    <pos>0.599 0.2431</pos>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <view name="gamelist">
+                <image name="coverCaseBack">
+                    <pos>0.599 0.229</pos>
+                </image>
+                <image name="cover">
+                    <pos>0.6027 0.229</pos>
+                    <maxSize>0.1797 0.1302</maxSize>
+                </image>
+                <image name="coverCase">
+                    <pos>0.599 0.229</pos>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="5:4">
+            <view name="gamelist">
+                <image name="coverCaseBack">
+                    <pos>0.599 0.2537</pos>
+                </image>
+                <image name="cover">
+                    <pos>0.6027 0.2537</pos>
+                    <maxSize>0.1797 0.1628</maxSize>
+                </image>
+                <image name="coverCase">
+                    <pos>0.599 0.2537</pos>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <view name="gamelist">
+                <image name="coverCaseBack">
+                    <pos>0.599 0.262</pos>
+                </image>
+                <image name="cover">
+                    <pos>0.6027 0.262</pos>
+                    <maxSize>0.1797 0.1736</maxSize>
+                </image>
+                <image name="coverCase">
+                    <pos>0.599 0.262</pos>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="16:10">
+            <view name="gamelist">
+                <image name="coverCaseBack">
+                    <pos>0.599 0.2884</pos>
+                </image>
+                <image name="cover">
+                    <pos>0.6027 0.2884</pos>
+                    <maxSize>0.1797 0.2083</maxSize>
+                </image>
+                <image name="coverCase">
+                    <pos>0.599 0.2884</pos>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="19.5:9">
+            <view name="gamelist">
+                <image name="coverCaseBack">
+                    <pos>0.5831 0.31</pos>
+                </image>
+                <image name="cover">
+                    <pos>0.5862 0.31</pos>
+                    <maxSize>0.1508 0.2367</maxSize>
+                </image>
+                <image name="coverCase">
+                    <pos>0.5831 0.31</pos>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="21:9">
+            <view name="gamelist">
+                <image name="coverCaseBack">
+                    <pos>0.5771 0.31</pos>
+                </image>
+                <image name="cover">
+                    <pos>0.58 0.31</pos>
+                    <maxSize>0.14 0.2367</maxSize>
+                </image>
+                <image name="coverCase">
+                    <pos>0.5771 0.31</pos>
+                </image>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="cubeCover">
+        <view name="gamelist">
+            <image name="coverCaseBack">
+                <pos>0.599 0.306</pos>
+            </image>
+            <image name="cover">
+                <pos>0.6027 0.306</pos>
+                <maxSize>0.1797 0.2315</maxSize>
+            </image>
+            <image name="coverCase">
+                <pos>0.599 0.306</pos>
+            </image>
+        </view>
+        <aspectRatio name="8:7">
+            <view name="gamelist">
+                <image name="coverCaseBack">
+                    <pos>0.599 0.2431</pos>
+                </image>
+                <image name="cover">
+                    <pos>0.6027 0.2431</pos>
+                    <maxSize>0.1797 0.1488</maxSize>
+                </image>
+                <image name="coverCase">
+                    <pos>0.599 0.2431</pos>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <view name="gamelist">
+                <image name="coverCaseBack">
+                    <pos>0.599 0.229</pos>
+                </image>
+                <image name="cover">
+                    <pos>0.6027 0.229</pos>
+                    <maxSize>0.1797 0.1302</maxSize>
+                </image>
+                <image name="coverCase">
+                    <pos>0.599 0.229</pos>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="5:4">
+            <view name="gamelist">
+                <image name="coverCaseBack">
+                    <pos>0.599 0.2537</pos>
+                </image>
+                <image name="cover">
+                    <pos>0.6027 0.2537</pos>
+                    <maxSize>0.1797 0.1628</maxSize>
+                </image>
+                <image name="coverCase">
+                    <pos>0.599 0.2537</pos>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <view name="gamelist">
+                <image name="coverCaseBack">
+                    <pos>0.599 0.262</pos>
+                </image>
+                <image name="cover">
+                    <pos>0.6027 0.262</pos>
+                    <maxSize>0.1797 0.1736</maxSize>
+                </image>
+                <image name="coverCase">
+                    <pos>0.599 0.262</pos>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="16:10">
+            <view name="gamelist">
+                <image name="coverCaseBack">
+                    <pos>0.599 0.2884</pos>
+                </image>
+                <image name="cover">
+                    <pos>0.6027 0.2884</pos>
+                    <maxSize>0.1797 0.2083</maxSize>
+                </image>
+                <image name="coverCase">
+                    <pos>0.599 0.2884</pos>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="19.5:9">
+            <view name="gamelist">
+                <image name="coverCaseBack">
+                    <pos>0.5831 0.31</pos>
+                </image>
+                <image name="cover">
+                    <pos>0.5862 0.31</pos>
+                    <maxSize>0.1508 0.2367</maxSize>
+                </image>
+                <image name="coverCase">
+                    <pos>0.5831 0.31</pos>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="21:9">
+            <view name="gamelist">
+                <image name="coverCaseBack">
+                    <pos>0.5771 0.31</pos>
+                </image>
+                <image name="cover">
+                    <pos>0.58 0.31</pos>
+                    <maxSize>0.14 0.2367</maxSize>
+                </image>
+                <image name="coverCase">
+                    <pos>0.5771 0.31</pos>
+                </image>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="dotMatrixCover">
+        <view name="gamelist">
+            <image name="coverCaseBack">
+                <pos>0.5965 0.266</pos>
+            </image>
+            <image name="cover">
+                <pos>0.5994 0.266</pos>
+                <maxSize>0.1388 0.1789</maxSize>
+            </image>
+            <image name="coverCase">
+                <pos>0.5965 0.266</pos>
+            </image>
+        </view>
+        <aspectRatio name="8:7">
+            <view name="gamelist">
+                <image name="coverCaseBack">
+                    <pos>0.5965 0.2174</pos>
+                </image>
+                <image name="cover">
+                    <pos>0.5994 0.2174</pos>
+                    <maxSize>0.1388 0.115</maxSize>
+                </image>
+                <image name="coverCase">
+                    <pos>0.5965 0.2174</pos>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <view name="gamelist">
+                <image name="coverCaseBack">
+                    <pos>0.5965 0.2065</pos>
+                </image>
+                <image name="cover">
+                    <pos>0.5994 0.2065</pos>
+                    <maxSize>0.1388 0.1006</maxSize>
+                </image>
+                <image name="coverCase">
+                    <pos>0.5965 0.2065</pos>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="5:4">
+            <view name="gamelist">
+                <image name="coverCaseBack">
+                    <pos>0.5965 0.2256</pos>
+                </image>
+                <image name="cover">
+                    <pos>0.5994 0.2256</pos>
+                    <maxSize>0.1388 0.1258</maxSize>
+                </image>
+                <image name="coverCase">
+                    <pos>0.5965 0.2256</pos>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <view name="gamelist">
+                <image name="coverCaseBack">
+                    <pos>0.5965 0.232</pos>
+                </image>
+                <image name="cover">
+                    <pos>0.5994 0.232</pos>
+                    <maxSize>0.1388 0.1342</maxSize>
+                </image>
+                <image name="coverCase">
+                    <pos>0.5965 0.232</pos>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="16:10">
+            <view name="gamelist">
+                <image name="coverCaseBack">
+                    <pos>0.5965 0.2524</pos>
+                </image>
+                <image name="cover">
+                    <pos>0.5994 0.2524</pos>
+                    <maxSize>0.1388 0.161</maxSize>
+                </image>
+                <image name="coverCase">
+                    <pos>0.5965 0.2524</pos>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="19.5:9">
+            <view name="gamelist">
+                <image name="coverCaseBack">
+                    <pos>0.5965 0.2957</pos>
+                </image>
+                <image name="cover">
+                    <pos>0.5994 0.2957</pos>
+                    <maxSize>0.1388 0.218</maxSize>
+                </image>
+                <image name="coverCase">
+                    <pos>0.5965 0.2957</pos>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="21:9">
+            <view name="gamelist">
+                <image name="coverCaseBack">
+                    <pos>0.5965 0.3085</pos>
+                </image>
+                <image name="cover">
+                    <pos>0.5994 0.3085</pos>
+                    <maxSize>0.1388 0.2348</maxSize>
+                </image>
+                <image name="coverCase">
+                    <pos>0.5965 0.3085</pos>
+                </image>
+            </view>
+        </aspectRatio>
+    </variant>
+</theme>

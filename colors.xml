@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+    <variables>
+        <!-- Artwork shown in the Memory Card game grid (the first type found is shown).
+             Valid types: cover, backcover, 3dbox, physicalmedia, marquee, screenshot, titlescreen, miximage, fanart. -->
+        <gridImageType>cover</gridImageType>
+        <!-- How artwork sits in each glass tile: cover (fills the tile, trimming the edges of non-square art),
+             contain (whole picture, with space around it) or fill (stretched). -->
+        <gridImageFit>cover</gridImageFit>
+
+        <!-- Fonts: Indigo Cube Sans (rounded, wide) for text and Indigo Cube Dots for the LED read-outs.
+             Both are original fonts drawn for this theme. -->
+        <fontMain>./assets/fonts/IndigoCube.ttf</fontMain>
+        <fontBold>./assets/fonts/IndigoCubeBold.ttf</fontBold>
+        <fontDots>./assets/fonts/IndigoCubeDots.ttf</fontDots>
+        <fsSmall>0.03</fsSmall>
+        <fsMid>0.04</fsMid>
+        <fsBig>0.05</fsBig>
+        <fsHuge>0.065</fsHuge>
+        <fsDots>0.06</fsDots>
+        <fsDotsBig>0.075</fsDotsBig>
+        <fsInfo>0.027</fsInfo>
+        <fsHelp>0.024</fsHelp>
+        <!-- fsList, fsListS and fsBlurb are set by the font size option in theme.xml -->
+    </variables>
+</theme>
