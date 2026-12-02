@@ -2925,6 +2925,353 @@
         <transitions>indigoCube</transitions>
     </variant>
 
+    <!-- LAYOUT: Memory Card: Grid + Details (Console Info, Video, Marquee) -->
+    <variant name="memoryCardSplit">
+        <view name="system">
+            <text name="topLabel">
+                <pos>0.5 0.07</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.6 0.06</size>
+                <text>${langChoose}</text>
+                <horizontalAlignment>center</horizontalAlignment>
+                <color>${onBg}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsMid}</fontSize>
+                <zIndex>40</zIndex>
+            </text>
+            <grid name="systemGrid">
+                <pos>0.06 0.14</pos>
+                <origin>0 0</origin>
+                <size>0.5005 0.72</size>
+                <itemSize>0.0731 0.13</itemSize>
+                <itemSpacing>0.0336 0.03</itemSpacing>
+                <staticImage>./art/icons/${system.theme}.webp</staticImage>
+                <defaultImage>./art/icons/default.webp</defaultImage>
+                <imageInterpolation>linear</imageInterpolation>
+                <imageRelativeScale>0.74</imageRelativeScale>
+                <imageFit>contain</imageFit>
+                <backgroundImage>./assets/schemes/${schemeId}/tile.png</backgroundImage>
+                <selectorImage>./assets/schemes/${schemeId}/tile_sel.png</selectorImage>
+                <selectorLayer>middle</selectorLayer>
+                <itemScale>1.2</itemScale>
+                <scaleInwards>true</scaleInwards>
+                <unfocusedItemOpacity>0.92</unfocusedItemOpacity>
+                <zIndex>50</zIndex>
+            </grid>
+            <image name="bigIcon">
+                <pos>0.775 0.3</pos>
+                <origin>0.5 0.5</origin>
+                <maxSize>0.1463 0.26</maxSize>
+                <path>./art/icons/${system.theme}.webp</path>
+                <default>./art/icons/default.webp</default>
+                <interpolation>linear</interpolation>
+                <zIndex>36</zIndex>
+            </image>
+            <text name="systemName">
+                <pos>0.775 0.5</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.33 0.1</size>
+                <text>${system.fullName}</text>
+                <horizontalAlignment>center</horizontalAlignment>
+                <verticalAlignment>center</verticalAlignment>
+                <color>${onBg}</color>
+                <fontPath>${fontBold}</fontPath>
+                <fontSize>${fsMid}</fontSize>
+                <zIndex>40</zIndex>
+            </text>
+            <text name="gameCount">
+                <pos>0.775 0.565</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.33 0.045</size>
+                <systemdata>gamecountGames</systemdata>
+                <horizontalAlignment>center</horizontalAlignment>
+                <color>${accentColor}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsSmall}</fontSize>
+                <zIndex>40</zIndex>
+            </text>
+            <image name="factsPanel">
+                <pos>0.61 0.72</pos>
+                <origin>0 0.5</origin>
+                <size>0.33 0.1592</size>
+                <path>./assets/schemes/${schemeId}/ledpanel.png</path>
+                <interpolation>linear</interpolation>
+                <zIndex>30</zIndex>
+            </image>
+            <image name="facts">
+                <pos>0.6289 0.6655</pos>
+                <origin>0 0</origin>
+                <size>0.2923 0.109</size>
+                <path>./assets/sysinfo/${system.theme}.webp</path>
+                <default>./assets/sysinfo/default.webp</default>
+                <color>${ledColor}FF</color>
+                <interpolation>linear</interpolation>
+                <zIndex>35</zIndex>
+            </image>
+            <text name="factsLabelMaker">
+                <pos>0.6289 0.6664</pos>
+                <origin>0 0</origin>
+                <size>0.1391 0.0168</size>
+                <text>${langMaker}</text>
+                <horizontalAlignment>left</horizontalAlignment>
+                <verticalAlignment>top</verticalAlignment>
+                <color>${ledColor}99</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>0.0141</fontSize>
+                <zIndex>36</zIndex>
+            </text>
+            <text name="factsLabelYear">
+                <pos>0.6289 0.7242</pos>
+                <origin>0 0</origin>
+                <size>0.1391 0.0168</size>
+                <text>${langYear}</text>
+                <horizontalAlignment>left</horizontalAlignment>
+                <verticalAlignment>top</verticalAlignment>
+                <color>${ledColor}99</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>0.0141</fontSize>
+                <zIndex>36</zIndex>
+            </text>
+            <text name="factsLabelType">
+                <pos>0.7821 0.6664</pos>
+                <origin>0 0</origin>
+                <size>0.1391 0.0168</size>
+                <text>${langType}</text>
+                <horizontalAlignment>left</horizontalAlignment>
+                <verticalAlignment>top</verticalAlignment>
+                <color>${ledColor}99</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>0.0141</fontSize>
+                <zIndex>36</zIndex>
+            </text>
+            <text name="factsLabelMedia">
+                <pos>0.7821 0.7242</pos>
+                <origin>0 0</origin>
+                <size>0.1391 0.0168</size>
+                <text>${langMedia}</text>
+                <horizontalAlignment>left</horizontalAlignment>
+                <verticalAlignment>top</verticalAlignment>
+                <color>${ledColor}99</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>0.0141</fontSize>
+                <zIndex>36</zIndex>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <pos>0.06 0.07</pos>
+                <origin>0 0.5</origin>
+                <size>0.55 0.07</size>
+                <text>${system.fullName}</text>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${onBg}</color>
+                <fontPath>${fontBold}</fontPath>
+                <fontSize>${fsBig}</fontSize>
+                <zIndex>40</zIndex>
+            </text>
+            <grid name="gameGrid">
+                <pos>0.06 0.13</pos>
+                <origin>0 0</origin>
+                <size>0.4405 0.73</size>
+                <itemSize>0.0788 0.14</itemSize>
+                <itemSpacing>0.0417 0.026</itemSpacing>
+                <imageType>${gridImageType}</imageType>
+                <defaultImage>./assets/shared/noart.png</defaultImage>
+                <backgroundImage>./assets/schemes/${schemeId}/tile.png</backgroundImage>
+                <selectorImage>./assets/schemes/${schemeId}/tile_sel.png</selectorImage>
+                <selectorLayer>middle</selectorLayer>
+                <imageFit>${gridImageFit}</imageFit>
+                <imageRelativeScale>0.72</imageRelativeScale>
+                <itemScale>1.2</itemScale>
+                <scaleInwards>true</scaleInwards>
+                <unfocusedItemOpacity>0.92</unfocusedItemOpacity>
+                <zIndex>50</zIndex>
+            </grid>
+            <image name="screenBack">
+                <pos>0.745 0.3</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.3847 0.36</size>
+                <path>./art/frames/back/${system.theme}.webp</path>
+                <default>./art/frames/back/default.webp</default>
+                <interpolation>linear</interpolation>
+                <zIndex>28</zIndex>
+            </image>
+            <video name="screenVideo">
+                <pos>0.745 0.3</pos>
+                <origin>0.5 0.5</origin>
+                <maxSize>0.3048 0.3048</maxSize>
+                <imageMaxSize>0.3048 0.3048</imageMaxSize>
+                <imageType>screenshot, titlescreen</imageType>
+                <delay>1.2</delay>
+                <fadeInTime>0.6</fadeInTime>
+                <pillarboxes>false</pillarboxes>
+                <zIndex>30</zIndex>
+            </video>
+            <image name="screenFrame">
+                <pos>0.745 0.3</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.3847 0.36</size>
+                <path>./art/frames/${system.theme}.webp</path>
+                <default>./art/frames/default.webp</default>
+                <color>${frameTint}</color>
+                <interpolation>linear</interpolation>
+                <zIndex>32</zIndex>
+            </image>
+            <image name="marqueeBack">
+                <pos>0.745 0.54</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.39 0.09</size>
+                <path>./assets/schemes/${schemeId}/infobar.png</path>
+                <interpolation>linear</interpolation>
+                <zIndex>34</zIndex>
+            </image>
+            <image name="marquee">
+                <pos>0.745 0.54</pos>
+                <origin>0.5 0.5</origin>
+                <maxSize>0.312 0.0666</maxSize>
+                <imageType>marquee</imageType>
+                <interpolation>linear</interpolation>
+                <zIndex>37</zIndex>
+            </image>
+            <rating name="rating">
+                <pos>0.55 0.625</pos>
+                <origin>0 0.5</origin>
+                <size>0 0.036</size>
+                <filledPath>./assets/rating/star_filled.svg</filledPath>
+                <unfilledPath>./assets/rating/star_empty.svg</unfilledPath>
+                <zIndex>40</zIndex>
+            </rating>
+            <badges name="badges">
+                <pos>0.94 0.625</pos>
+                <origin>1 0.5</origin>
+                <size>0.2 0.042</size>
+                <horizontalAlignment>right</horizontalAlignment>
+                <lines>1</lines>
+                <itemsPerLine>5</itemsPerLine>
+                <slots>favorite, completed, kidgame, broken, folder</slots>
+                <customBadgeIcon badge="favorite">./assets/badges/favorite.svg</customBadgeIcon>
+                <customBadgeIcon badge="completed">./assets/badges/completed.svg</customBadgeIcon>
+                <customBadgeIcon badge="kidgame">./assets/badges/kidgame.svg</customBadgeIcon>
+                <customBadgeIcon badge="broken">./assets/badges/broken.svg</customBadgeIcon>
+                <customBadgeIcon badge="folder">./assets/badges/folder.svg</customBadgeIcon>
+                <zIndex>45</zIndex>
+            </badges>
+            <image name="infoPlayersChip">
+                <pos>0.55 0.68</pos>
+                <origin>0 0.5</origin>
+                <size>0.0627 0.048</size>
+                <path>./assets/schemes/${schemeId}/chip.png</path>
+                <interpolation>linear</interpolation>
+                <zIndex>38</zIndex>
+            </image>
+            <image name="infoPlayersIcon">
+                <pos>0.5568 0.68</pos>
+                <origin>0 0.5</origin>
+                <size>0.0157 0.0278</size>
+                <path>./assets/icons/players.png</path>
+                <color>${accentColor}FF</color>
+                <interpolation>linear</interpolation>
+                <zIndex>40</zIndex>
+            </image>
+            <text name="infoPlayers">
+                <metadata>players</metadata>
+                <defaultValue>1</defaultValue>
+                <pos>0.5771 0.68</pos>
+                <origin>0 0.5</origin>
+                <size>0.0316 0.048</size>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${onBg}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsInfo}</fontSize>
+                <zIndex>40</zIndex>
+            </text>
+            <image name="infoYearChip">
+                <pos>0.6184 0.68</pos>
+                <origin>0 0.5</origin>
+                <size>0.0749 0.048</size>
+                <path>./assets/schemes/${schemeId}/chip.png</path>
+                <interpolation>linear</interpolation>
+                <zIndex>38</zIndex>
+            </image>
+            <image name="infoYearIcon">
+                <pos>0.6251 0.68</pos>
+                <origin>0 0.5</origin>
+                <size>0.0157 0.0278</size>
+                <path>./assets/icons/calendar.png</path>
+                <color>${accentColor}FF</color>
+                <interpolation>linear</interpolation>
+                <zIndex>40</zIndex>
+            </image>
+            <datetime name="infoYear">
+                <metadata>releasedate</metadata>
+                <format>%Y</format>
+                <defaultValue>----</defaultValue>
+                <pos>0.6455 0.68</pos>
+                <origin>0 0.5</origin>
+                <size>0.0437 0.048</size>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${onBg}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsInfo}</fontSize>
+                <zIndex>40</zIndex>
+            </datetime>
+            <image name="infoGenreChip">
+                <pos>0.6989 0.68</pos>
+                <origin>0 0.5</origin>
+                <size>0.2411 0.048</size>
+                <path>./assets/schemes/${schemeId}/chip.png</path>
+                <interpolation>linear</interpolation>
+                <zIndex>38</zIndex>
+            </image>
+            <image name="infoGenreIcon">
+                <pos>0.7056 0.68</pos>
+                <origin>0 0.5</origin>
+                <size>0.0157 0.0278</size>
+                <path>./assets/icons/genre.png</path>
+                <color>${accentColor}FF</color>
+                <interpolation>linear</interpolation>
+                <zIndex>40</zIndex>
+            </image>
+            <text name="infoGenre">
+                <metadata>genre</metadata>
+                <defaultValue>${langUnknown}</defaultValue>
+                <pos>0.726 0.68</pos>
+                <origin>0 0.5</origin>
+                <size>0.2099 0.048</size>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${onBg}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsInfo}</fontSize>
+                <zIndex>40</zIndex>
+            </text>
+            <text name="developer">
+                <pos>0.55 0.73</pos>
+                <origin>0 0.5</origin>
+                <size>0.39 0.044</size>
+                <metadata>developer</metadata>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${onBgSoft}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsInfo}</fontSize>
+                <zIndex>40</zIndex>
+            </text>
+            <text name="description">
+                <pos>0.55 0.765</pos>
+                <origin>0 0</origin>
+                <size>0.39 0.095</size>
+                <metadata>description</metadata>
+                <container>true</container>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${onBgSoft}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsBlurb}</fontSize>
+                <lineSpacing>1.3</lineSpacing>
+                <zIndex>40</zIndex>
+            </text>
+        </view>
+        <transitions>indigoCube</transitions>
+    </variant>
+
     <!-- LAYOUT: Cube: Game Play (Marquee + Blurb) -->
     <variant name="cube">
         <view name="system">
@@ -5255,6 +5602,369 @@
                 <customBadgeIcon badge="folder">./assets/badges/folder.svg</customBadgeIcon>
                 <zIndex>45</zIndex>
             </badges>
+        </view>
+        <transitions>indigoCube</transitions>
+    </variant>
+
+    <!-- LAYOUT: Cube: Grid + Details (Console Info, Video, Marquee) -->
+    <variant name="cubeSplit">
+        <view name="system">
+            <text name="topLabel">
+                <pos>0.5 0.07</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.6 0.06</size>
+                <text>${langChoose}</text>
+                <horizontalAlignment>center</horizontalAlignment>
+                <color>${onBg}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsMid}</fontSize>
+                <zIndex>40</zIndex>
+            </text>
+            <grid name="systemGrid">
+                <pos>0.06 0.14</pos>
+                <origin>0 0</origin>
+                <size>0.5005 0.72</size>
+                <itemSize>0.0731 0.13</itemSize>
+                <itemSpacing>0.0336 0.03</itemSpacing>
+                <staticImage>./art/icons/${system.theme}.webp</staticImage>
+                <defaultImage>./art/icons/default.webp</defaultImage>
+                <imageInterpolation>linear</imageInterpolation>
+                <imageRelativeScale>0.74</imageRelativeScale>
+                <imageFit>contain</imageFit>
+                <backgroundImage>./assets/schemes/${schemeId}/tile.png</backgroundImage>
+                <selectorImage>./assets/schemes/${schemeId}/tile_sel.png</selectorImage>
+                <selectorLayer>middle</selectorLayer>
+                <itemScale>1.2</itemScale>
+                <scaleInwards>true</scaleInwards>
+                <unfocusedItemOpacity>0.92</unfocusedItemOpacity>
+                <zIndex>50</zIndex>
+            </grid>
+            <image name="cubeFrame">
+                <pos>0.775 0.3</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.1682 0.299</size>
+                <path>./assets/schemes/${schemeId}/cube.png</path>
+                <interpolation>linear</interpolation>
+                <zIndex>34</zIndex>
+            </image>
+            <image name="bigIcon">
+                <pos>0.775 0.3</pos>
+                <origin>0.5 0.5</origin>
+                <maxSize>0.1097 0.195</maxSize>
+                <path>./art/icons/${system.theme}.webp</path>
+                <default>./art/icons/default.webp</default>
+                <interpolation>linear</interpolation>
+                <zIndex>36</zIndex>
+            </image>
+            <text name="systemName">
+                <pos>0.775 0.5</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.33 0.1</size>
+                <text>${system.fullName}</text>
+                <horizontalAlignment>center</horizontalAlignment>
+                <verticalAlignment>center</verticalAlignment>
+                <color>${onBg}</color>
+                <fontPath>${fontBold}</fontPath>
+                <fontSize>${fsMid}</fontSize>
+                <zIndex>40</zIndex>
+            </text>
+            <text name="gameCount">
+                <pos>0.775 0.565</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.33 0.045</size>
+                <systemdata>gamecountGames</systemdata>
+                <horizontalAlignment>center</horizontalAlignment>
+                <color>${accentColor}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsSmall}</fontSize>
+                <zIndex>40</zIndex>
+            </text>
+            <image name="factsPanel">
+                <pos>0.61 0.72</pos>
+                <origin>0 0.5</origin>
+                <size>0.33 0.1592</size>
+                <path>./assets/schemes/${schemeId}/ledpanel.png</path>
+                <interpolation>linear</interpolation>
+                <zIndex>30</zIndex>
+            </image>
+            <image name="facts">
+                <pos>0.6289 0.6655</pos>
+                <origin>0 0</origin>
+                <size>0.2923 0.109</size>
+                <path>./assets/sysinfo/${system.theme}.webp</path>
+                <default>./assets/sysinfo/default.webp</default>
+                <color>${ledColor}FF</color>
+                <interpolation>linear</interpolation>
+                <zIndex>35</zIndex>
+            </image>
+            <text name="factsLabelMaker">
+                <pos>0.6289 0.6664</pos>
+                <origin>0 0</origin>
+                <size>0.1391 0.0168</size>
+                <text>${langMaker}</text>
+                <horizontalAlignment>left</horizontalAlignment>
+                <verticalAlignment>top</verticalAlignment>
+                <color>${ledColor}99</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>0.0141</fontSize>
+                <zIndex>36</zIndex>
+            </text>
+            <text name="factsLabelYear">
+                <pos>0.6289 0.7242</pos>
+                <origin>0 0</origin>
+                <size>0.1391 0.0168</size>
+                <text>${langYear}</text>
+                <horizontalAlignment>left</horizontalAlignment>
+                <verticalAlignment>top</verticalAlignment>
+                <color>${ledColor}99</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>0.0141</fontSize>
+                <zIndex>36</zIndex>
+            </text>
+            <text name="factsLabelType">
+                <pos>0.7821 0.6664</pos>
+                <origin>0 0</origin>
+                <size>0.1391 0.0168</size>
+                <text>${langType}</text>
+                <horizontalAlignment>left</horizontalAlignment>
+                <verticalAlignment>top</verticalAlignment>
+                <color>${ledColor}99</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>0.0141</fontSize>
+                <zIndex>36</zIndex>
+            </text>
+            <text name="factsLabelMedia">
+                <pos>0.7821 0.7242</pos>
+                <origin>0 0</origin>
+                <size>0.1391 0.0168</size>
+                <text>${langMedia}</text>
+                <horizontalAlignment>left</horizontalAlignment>
+                <verticalAlignment>top</verticalAlignment>
+                <color>${ledColor}99</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>0.0141</fontSize>
+                <zIndex>36</zIndex>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <pos>0.06 0.07</pos>
+                <origin>0 0.5</origin>
+                <size>0.55 0.07</size>
+                <text>${system.fullName}</text>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${onBg}</color>
+                <fontPath>${fontBold}</fontPath>
+                <fontSize>${fsBig}</fontSize>
+                <zIndex>40</zIndex>
+            </text>
+            <grid name="gameGrid">
+                <pos>0.06 0.13</pos>
+                <origin>0 0</origin>
+                <size>0.4405 0.73</size>
+                <itemSize>0.0788 0.14</itemSize>
+                <itemSpacing>0.0417 0.026</itemSpacing>
+                <imageType>${gridImageType}</imageType>
+                <defaultImage>./assets/shared/noart.png</defaultImage>
+                <backgroundImage>./assets/schemes/${schemeId}/tile.png</backgroundImage>
+                <selectorImage>./assets/schemes/${schemeId}/tile_sel.png</selectorImage>
+                <selectorLayer>middle</selectorLayer>
+                <imageFit>${gridImageFit}</imageFit>
+                <imageRelativeScale>0.72</imageRelativeScale>
+                <itemScale>1.2</itemScale>
+                <scaleInwards>true</scaleInwards>
+                <unfocusedItemOpacity>0.92</unfocusedItemOpacity>
+                <zIndex>50</zIndex>
+            </grid>
+            <image name="screenBack">
+                <pos>0.745 0.3</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.3847 0.36</size>
+                <path>./art/frames/back/${system.theme}.webp</path>
+                <default>./art/frames/back/default.webp</default>
+                <interpolation>linear</interpolation>
+                <zIndex>28</zIndex>
+            </image>
+            <video name="screenVideo">
+                <pos>0.745 0.3</pos>
+                <origin>0.5 0.5</origin>
+                <maxSize>0.3048 0.3048</maxSize>
+                <imageMaxSize>0.3048 0.3048</imageMaxSize>
+                <imageType>screenshot, titlescreen</imageType>
+                <delay>1.2</delay>
+                <fadeInTime>0.6</fadeInTime>
+                <pillarboxes>false</pillarboxes>
+                <zIndex>30</zIndex>
+            </video>
+            <image name="screenFrame">
+                <pos>0.745 0.3</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.3847 0.36</size>
+                <path>./art/frames/${system.theme}.webp</path>
+                <default>./art/frames/default.webp</default>
+                <color>${frameTint}</color>
+                <interpolation>linear</interpolation>
+                <zIndex>32</zIndex>
+            </image>
+            <image name="marqueeBack">
+                <pos>0.745 0.54</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.3783 0.0765</size>
+                <path>./assets/shared/white.png</path>
+                <color>05040CDD</color>
+                <zIndex>33</zIndex>
+            </image>
+            <image name="marqueeFrame">
+                <pos>0.745 0.54</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.39 0.09</size>
+                <path>./assets/schemes/${schemeId}/mframe.png</path>
+                <interpolation>linear</interpolation>
+                <zIndex>36</zIndex>
+            </image>
+            <image name="marquee">
+                <pos>0.745 0.54</pos>
+                <origin>0.5 0.5</origin>
+                <maxSize>0.312 0.0666</maxSize>
+                <imageType>marquee</imageType>
+                <interpolation>linear</interpolation>
+                <zIndex>37</zIndex>
+            </image>
+            <rating name="rating">
+                <pos>0.55 0.625</pos>
+                <origin>0 0.5</origin>
+                <size>0 0.036</size>
+                <filledPath>./assets/rating/star_filled.svg</filledPath>
+                <unfilledPath>./assets/rating/star_empty.svg</unfilledPath>
+                <zIndex>40</zIndex>
+            </rating>
+            <badges name="badges">
+                <pos>0.94 0.625</pos>
+                <origin>1 0.5</origin>
+                <size>0.2 0.042</size>
+                <horizontalAlignment>right</horizontalAlignment>
+                <lines>1</lines>
+                <itemsPerLine>5</itemsPerLine>
+                <slots>favorite, completed, kidgame, broken, folder</slots>
+                <customBadgeIcon badge="favorite">./assets/badges/favorite.svg</customBadgeIcon>
+                <customBadgeIcon badge="completed">./assets/badges/completed.svg</customBadgeIcon>
+                <customBadgeIcon badge="kidgame">./assets/badges/kidgame.svg</customBadgeIcon>
+                <customBadgeIcon badge="broken">./assets/badges/broken.svg</customBadgeIcon>
+                <customBadgeIcon badge="folder">./assets/badges/folder.svg</customBadgeIcon>
+                <zIndex>45</zIndex>
+            </badges>
+            <image name="infoPlayersChip">
+                <pos>0.55 0.68</pos>
+                <origin>0 0.5</origin>
+                <size>0.0627 0.048</size>
+                <path>./assets/schemes/${schemeId}/chip.png</path>
+                <interpolation>linear</interpolation>
+                <zIndex>38</zIndex>
+            </image>
+            <image name="infoPlayersIcon">
+                <pos>0.5568 0.68</pos>
+                <origin>0 0.5</origin>
+                <size>0.0157 0.0278</size>
+                <path>./assets/icons/players.png</path>
+                <color>${accentColor}FF</color>
+                <interpolation>linear</interpolation>
+                <zIndex>40</zIndex>
+            </image>
+            <text name="infoPlayers">
+                <metadata>players</metadata>
+                <defaultValue>1</defaultValue>
+                <pos>0.5771 0.68</pos>
+                <origin>0 0.5</origin>
+                <size>0.0316 0.048</size>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${onBg}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsInfo}</fontSize>
+                <zIndex>40</zIndex>
+            </text>
+            <image name="infoYearChip">
+                <pos>0.6184 0.68</pos>
+                <origin>0 0.5</origin>
+                <size>0.0749 0.048</size>
+                <path>./assets/schemes/${schemeId}/chip.png</path>
+                <interpolation>linear</interpolation>
+                <zIndex>38</zIndex>
+            </image>
+            <image name="infoYearIcon">
+                <pos>0.6251 0.68</pos>
+                <origin>0 0.5</origin>
+                <size>0.0157 0.0278</size>
+                <path>./assets/icons/calendar.png</path>
+                <color>${accentColor}FF</color>
+                <interpolation>linear</interpolation>
+                <zIndex>40</zIndex>
+            </image>
+            <datetime name="infoYear">
+                <metadata>releasedate</metadata>
+                <format>%Y</format>
+                <defaultValue>----</defaultValue>
+                <pos>0.6455 0.68</pos>
+                <origin>0 0.5</origin>
+                <size>0.0437 0.048</size>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${onBg}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsInfo}</fontSize>
+                <zIndex>40</zIndex>
+            </datetime>
+            <image name="infoGenreChip">
+                <pos>0.6989 0.68</pos>
+                <origin>0 0.5</origin>
+                <size>0.2411 0.048</size>
+                <path>./assets/schemes/${schemeId}/chip.png</path>
+                <interpolation>linear</interpolation>
+                <zIndex>38</zIndex>
+            </image>
+            <image name="infoGenreIcon">
+                <pos>0.7056 0.68</pos>
+                <origin>0 0.5</origin>
+                <size>0.0157 0.0278</size>
+                <path>./assets/icons/genre.png</path>
+                <color>${accentColor}FF</color>
+                <interpolation>linear</interpolation>
+                <zIndex>40</zIndex>
+            </image>
+            <text name="infoGenre">
+                <metadata>genre</metadata>
+                <defaultValue>${langUnknown}</defaultValue>
+                <pos>0.726 0.68</pos>
+                <origin>0 0.5</origin>
+                <size>0.2099 0.048</size>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${onBg}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsInfo}</fontSize>
+                <zIndex>40</zIndex>
+            </text>
+            <text name="developer">
+                <pos>0.55 0.73</pos>
+                <origin>0 0.5</origin>
+                <size>0.39 0.044</size>
+                <metadata>developer</metadata>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${onBgSoft}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsInfo}</fontSize>
+                <zIndex>40</zIndex>
+            </text>
+            <text name="description">
+                <pos>0.55 0.765</pos>
+                <origin>0 0</origin>
+                <size>0.39 0.095</size>
+                <metadata>description</metadata>
+                <container>true</container>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${onBgSoft}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsBlurb}</fontSize>
+                <lineSpacing>1.3</lineSpacing>
+                <zIndex>40</zIndex>
+            </text>
         </view>
         <transitions>indigoCube</transitions>
     </variant>
@@ -8685,6 +9395,426 @@
                 <customBadgeIcon badge="folder">./assets/badges/folder.svg</customBadgeIcon>
                 <zIndex>45</zIndex>
             </badges>
+        </view>
+        <transitions>indigoCube</transitions>
+    </variant>
+
+    <!-- LAYOUT: Dot Matrix: Grid + Details (Console Info, Video, Marquee) -->
+    <variant name="dotMatrixSplit">
+        <view name="system">
+            <image name="ledGlowL">
+                <pos>0.1 0.5</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.0506 0.84</size>
+                <path>./assets/schemes/${schemeId}/led_glow.png</path>
+                <interpolation>linear</interpolation>
+                <zIndex>4</zIndex>
+            </image>
+            <image name="ledL">
+                <pos>0.1 0.5</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.0169 0.81</size>
+                <path>./assets/schemes/${schemeId}/led.png</path>
+                <tile>true</tile>
+                <tileSize>0 0.03</tileSize>
+                <interpolation>linear</interpolation>
+                <zIndex>5</zIndex>
+            </image>
+            <image name="ledGlowR">
+                <pos>0.9 0.5</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.0506 0.84</size>
+                <path>./assets/schemes/${schemeId}/led_glow.png</path>
+                <interpolation>linear</interpolation>
+                <zIndex>4</zIndex>
+            </image>
+            <image name="ledR">
+                <pos>0.9 0.5</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.0169 0.81</size>
+                <path>./assets/schemes/${schemeId}/led.png</path>
+                <tile>true</tile>
+                <tileSize>0 0.03</tileSize>
+                <interpolation>linear</interpolation>
+                <zIndex>5</zIndex>
+            </image>
+            <text name="topLabel">
+                <pos>0.5 0.07</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.6 0.06</size>
+                <text>${langChoose}</text>
+                <horizontalAlignment>center</horizontalAlignment>
+                <color>${onBg}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsMid}</fontSize>
+                <zIndex>40</zIndex>
+            </text>
+            <grid name="systemGrid">
+                <pos>0.15 0.14</pos>
+                <origin>0 0</origin>
+                <size>0.3505 0.72</size>
+                <itemSize>0.0619 0.11</itemSize>
+                <itemSpacing>0.0342 0.03</itemSpacing>
+                <staticImage>./art/icons/${system.theme}.webp</staticImage>
+                <defaultImage>./art/icons/default.webp</defaultImage>
+                <imageInterpolation>linear</imageInterpolation>
+                <imageRelativeScale>0.74</imageRelativeScale>
+                <imageFit>contain</imageFit>
+                <backgroundImage>./assets/schemes/${schemeId}/tile.png</backgroundImage>
+                <selectorImage>./assets/schemes/${schemeId}/tile_sel.png</selectorImage>
+                <selectorLayer>middle</selectorLayer>
+                <itemScale>1.2</itemScale>
+                <scaleInwards>true</scaleInwards>
+                <unfocusedItemOpacity>0.92</unfocusedItemOpacity>
+                <zIndex>50</zIndex>
+            </grid>
+            <image name="bigIcon">
+                <pos>0.695 0.3</pos>
+                <origin>0.5 0.5</origin>
+                <maxSize>0.1463 0.26</maxSize>
+                <path>./art/icons/${system.theme}.webp</path>
+                <default>./art/icons/default.webp</default>
+                <interpolation>linear</interpolation>
+                <zIndex>36</zIndex>
+            </image>
+            <text name="systemName">
+                <pos>0.695 0.5</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.33 0.1</size>
+                <text>${system.fullName}</text>
+                <letterCase>uppercase</letterCase>
+                <horizontalAlignment>center</horizontalAlignment>
+                <verticalAlignment>center</verticalAlignment>
+                <color>${ledColor}</color>
+                <fontPath>${fontDots}</fontPath>
+                <fontSize>${fsDots}</fontSize>
+                <zIndex>40</zIndex>
+            </text>
+            <text name="gameCount">
+                <pos>0.695 0.565</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.33 0.045</size>
+                <systemdata>gamecountGames</systemdata>
+                <horizontalAlignment>center</horizontalAlignment>
+                <color>${ledColor}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsSmall}</fontSize>
+                <zIndex>40</zIndex>
+            </text>
+            <image name="factsPanel">
+                <pos>0.53 0.72</pos>
+                <origin>0 0.5</origin>
+                <size>0.33 0.1592</size>
+                <path>./assets/schemes/${schemeId}/ledpanel.png</path>
+                <interpolation>linear</interpolation>
+                <zIndex>30</zIndex>
+            </image>
+            <image name="facts">
+                <pos>0.5489 0.6655</pos>
+                <origin>0 0</origin>
+                <size>0.2923 0.109</size>
+                <path>./assets/sysinfo/${system.theme}.webp</path>
+                <default>./assets/sysinfo/default.webp</default>
+                <color>${ledColor}FF</color>
+                <interpolation>linear</interpolation>
+                <zIndex>35</zIndex>
+            </image>
+            <text name="factsLabelMaker">
+                <pos>0.5489 0.6664</pos>
+                <origin>0 0</origin>
+                <size>0.1391 0.0168</size>
+                <text>${langMaker}</text>
+                <horizontalAlignment>left</horizontalAlignment>
+                <verticalAlignment>top</verticalAlignment>
+                <color>${ledColor}99</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>0.0141</fontSize>
+                <zIndex>36</zIndex>
+            </text>
+            <text name="factsLabelYear">
+                <pos>0.5489 0.7242</pos>
+                <origin>0 0</origin>
+                <size>0.1391 0.0168</size>
+                <text>${langYear}</text>
+                <horizontalAlignment>left</horizontalAlignment>
+                <verticalAlignment>top</verticalAlignment>
+                <color>${ledColor}99</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>0.0141</fontSize>
+                <zIndex>36</zIndex>
+            </text>
+            <text name="factsLabelType">
+                <pos>0.7021 0.6664</pos>
+                <origin>0 0</origin>
+                <size>0.1391 0.0168</size>
+                <text>${langType}</text>
+                <horizontalAlignment>left</horizontalAlignment>
+                <verticalAlignment>top</verticalAlignment>
+                <color>${ledColor}99</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>0.0141</fontSize>
+                <zIndex>36</zIndex>
+            </text>
+            <text name="factsLabelMedia">
+                <pos>0.7021 0.7242</pos>
+                <origin>0 0</origin>
+                <size>0.1391 0.0168</size>
+                <text>${langMedia}</text>
+                <horizontalAlignment>left</horizontalAlignment>
+                <verticalAlignment>top</verticalAlignment>
+                <color>${ledColor}99</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>0.0141</fontSize>
+                <zIndex>36</zIndex>
+            </text>
+        </view>
+        <view name="gamelist">
+            <image name="ledGlowL">
+                <pos>0.1 0.5</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.0506 0.84</size>
+                <path>./assets/schemes/${schemeId}/led_glow.png</path>
+                <interpolation>linear</interpolation>
+                <zIndex>4</zIndex>
+            </image>
+            <image name="ledL">
+                <pos>0.1 0.5</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.0169 0.81</size>
+                <path>./assets/schemes/${schemeId}/led.png</path>
+                <tile>true</tile>
+                <tileSize>0 0.03</tileSize>
+                <interpolation>linear</interpolation>
+                <zIndex>5</zIndex>
+            </image>
+            <image name="ledGlowR">
+                <pos>0.9 0.5</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.0506 0.84</size>
+                <path>./assets/schemes/${schemeId}/led_glow.png</path>
+                <interpolation>linear</interpolation>
+                <zIndex>4</zIndex>
+            </image>
+            <image name="ledR">
+                <pos>0.9 0.5</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.0169 0.81</size>
+                <path>./assets/schemes/${schemeId}/led.png</path>
+                <tile>true</tile>
+                <tileSize>0 0.03</tileSize>
+                <interpolation>linear</interpolation>
+                <zIndex>5</zIndex>
+            </image>
+            <text name="topLabel">
+                <pos>0.5 0.07</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.6 0.06</size>
+                <text>${system.fullName}</text>
+                <horizontalAlignment>center</horizontalAlignment>
+                <color>${onBg}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsMid}</fontSize>
+                <zIndex>40</zIndex>
+            </text>
+            <grid name="gameGrid">
+                <pos>0.15 0.13</pos>
+                <origin>0 0</origin>
+                <size>0.3505 0.73</size>
+                <itemSize>0.0675 0.12</itemSize>
+                <itemSpacing>0.0267 0.026</itemSpacing>
+                <imageType>${gridImageType}</imageType>
+                <defaultImage>./assets/shared/noart.png</defaultImage>
+                <backgroundImage>./assets/schemes/${schemeId}/tile.png</backgroundImage>
+                <selectorImage>./assets/schemes/${schemeId}/tile_sel.png</selectorImage>
+                <selectorLayer>middle</selectorLayer>
+                <imageFit>${gridImageFit}</imageFit>
+                <imageRelativeScale>0.72</imageRelativeScale>
+                <itemScale>1.2</itemScale>
+                <scaleInwards>true</scaleInwards>
+                <unfocusedItemOpacity>0.92</unfocusedItemOpacity>
+                <zIndex>50</zIndex>
+            </grid>
+            <image name="screenBack">
+                <pos>0.695 0.2744</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.33 0.3088</size>
+                <path>./art/frames/back/${system.theme}.webp</path>
+                <default>./art/frames/back/default.webp</default>
+                <interpolation>linear</interpolation>
+                <zIndex>28</zIndex>
+            </image>
+            <video name="screenVideo">
+                <pos>0.695 0.2744</pos>
+                <origin>0.5 0.5</origin>
+                <maxSize>0.2614 0.2614</maxSize>
+                <imageMaxSize>0.2614 0.2614</imageMaxSize>
+                <imageType>screenshot, titlescreen</imageType>
+                <delay>1.2</delay>
+                <fadeInTime>0.6</fadeInTime>
+                <pillarboxes>false</pillarboxes>
+                <zIndex>30</zIndex>
+            </video>
+            <image name="screenFrame">
+                <pos>0.695 0.2744</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.33 0.3088</size>
+                <path>./art/frames/${system.theme}.webp</path>
+                <default>./art/frames/default.webp</default>
+                <color>${frameTint}</color>
+                <interpolation>linear</interpolation>
+                <zIndex>32</zIndex>
+            </image>
+            <image name="marqueeBack">
+                <pos>0.695 0.4888</pos>
+                <origin>0.5 0.5</origin>
+                <size>0.33 0.09</size>
+                <path>./assets/schemes/${schemeId}/ledpanel.png</path>
+                <interpolation>linear</interpolation>
+                <zIndex>34</zIndex>
+            </image>
+            <image name="marquee">
+                <pos>0.695 0.4888</pos>
+                <origin>0.5 0.5</origin>
+                <maxSize>0.264 0.0666</maxSize>
+                <imageType>marquee</imageType>
+                <interpolation>linear</interpolation>
+                <zIndex>37</zIndex>
+            </image>
+            <rating name="rating">
+                <pos>0.53 0.5738</pos>
+                <origin>0 0.5</origin>
+                <size>0 0.036</size>
+                <filledPath>./assets/rating/star_filled.svg</filledPath>
+                <unfilledPath>./assets/rating/star_empty.svg</unfilledPath>
+                <zIndex>40</zIndex>
+            </rating>
+            <badges name="badges">
+                <pos>0.86 0.5738</pos>
+                <origin>1 0.5</origin>
+                <size>0.2 0.042</size>
+                <horizontalAlignment>right</horizontalAlignment>
+                <lines>1</lines>
+                <itemsPerLine>5</itemsPerLine>
+                <slots>favorite, completed, kidgame, broken, folder</slots>
+                <customBadgeIcon badge="favorite">./assets/badges/favorite.svg</customBadgeIcon>
+                <customBadgeIcon badge="completed">./assets/badges/completed.svg</customBadgeIcon>
+                <customBadgeIcon badge="kidgame">./assets/badges/kidgame.svg</customBadgeIcon>
+                <customBadgeIcon badge="broken">./assets/badges/broken.svg</customBadgeIcon>
+                <customBadgeIcon badge="folder">./assets/badges/folder.svg</customBadgeIcon>
+                <zIndex>45</zIndex>
+            </badges>
+            <image name="infoPlayersChip">
+                <pos>0.53 0.6288</pos>
+                <origin>0 0.5</origin>
+                <size>0.0627 0.048</size>
+                <path>./assets/schemes/${schemeId}/chip.png</path>
+                <interpolation>linear</interpolation>
+                <zIndex>38</zIndex>
+            </image>
+            <image name="infoPlayersIcon">
+                <pos>0.5368 0.6288</pos>
+                <origin>0 0.5</origin>
+                <size>0.0157 0.0278</size>
+                <path>./assets/icons/players.png</path>
+                <color>${ledColor}FF</color>
+                <interpolation>linear</interpolation>
+                <zIndex>40</zIndex>
+            </image>
+            <text name="infoPlayers">
+                <metadata>players</metadata>
+                <defaultValue>1</defaultValue>
+                <pos>0.5571 0.6288</pos>
+                <origin>0 0.5</origin>
+                <size>0.0316 0.048</size>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${ledColor}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsInfo}</fontSize>
+                <zIndex>40</zIndex>
+            </text>
+            <image name="infoYearChip">
+                <pos>0.5984 0.6288</pos>
+                <origin>0 0.5</origin>
+                <size>0.0749 0.048</size>
+                <path>./assets/schemes/${schemeId}/chip.png</path>
+                <interpolation>linear</interpolation>
+                <zIndex>38</zIndex>
+            </image>
+            <image name="infoYearIcon">
+                <pos>0.6051 0.6288</pos>
+                <origin>0 0.5</origin>
+                <size>0.0157 0.0278</size>
+                <path>./assets/icons/calendar.png</path>
+                <color>${ledColor}FF</color>
+                <interpolation>linear</interpolation>
+                <zIndex>40</zIndex>
+            </image>
+            <datetime name="infoYear">
+                <metadata>releasedate</metadata>
+                <format>%Y</format>
+                <defaultValue>----</defaultValue>
+                <pos>0.6255 0.6288</pos>
+                <origin>0 0.5</origin>
+                <size>0.0437 0.048</size>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${ledColor}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsInfo}</fontSize>
+                <zIndex>40</zIndex>
+            </datetime>
+            <image name="infoGenreChip">
+                <pos>0.6789 0.6288</pos>
+                <origin>0 0.5</origin>
+                <size>0.1811 0.048</size>
+                <path>./assets/schemes/${schemeId}/chip.png</path>
+                <interpolation>linear</interpolation>
+                <zIndex>38</zIndex>
+            </image>
+            <image name="infoGenreIcon">
+                <pos>0.6856 0.6288</pos>
+                <origin>0 0.5</origin>
+                <size>0.0157 0.0278</size>
+                <path>./assets/icons/genre.png</path>
+                <color>${ledColor}FF</color>
+                <interpolation>linear</interpolation>
+                <zIndex>40</zIndex>
+            </image>
+            <text name="infoGenre">
+                <metadata>genre</metadata>
+                <defaultValue>${langUnknown}</defaultValue>
+                <pos>0.706 0.6288</pos>
+                <origin>0 0.5</origin>
+                <size>0.1499 0.048</size>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${ledColor}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsInfo}</fontSize>
+                <zIndex>40</zIndex>
+            </text>
+            <text name="developer">
+                <pos>0.53 0.6788</pos>
+                <origin>0 0.5</origin>
+                <size>0.33 0.044</size>
+                <metadata>developer</metadata>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${onBgSoft}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsInfo}</fontSize>
+                <zIndex>40</zIndex>
+            </text>
+            <text name="description">
+                <pos>0.53 0.7138</pos>
+                <origin>0 0</origin>
+                <size>0.33 0.1462</size>
+                <metadata>description</metadata>
+                <container>true</container>
+                <horizontalAlignment>left</horizontalAlignment>
+                <color>${onBgSoft}</color>
+                <fontPath>${fontMain}</fontPath>
+                <fontSize>${fsBlurb}</fontSize>
+                <lineSpacing>1.3</lineSpacing>
+                <zIndex>40</zIndex>
+            </text>
         </view>
         <transitions>indigoCube</transitions>
     </variant>
@@ -14299,6 +15429,740 @@
             </view>
         </aspectRatio>
     </variant>
+    <variant name="memoryCardSplit">
+        <aspectRatio name="8:7">
+            <view name="system">
+                <grid name="systemGrid">
+                    <itemSize>0.1138 0.13</itemSize>
+                    <itemSpacing>0.0794 0.03</itemSpacing>
+                </grid>
+                <image name="bigIcon">
+                    <maxSize>0.2275 0.26</maxSize>
+                </image>
+                <image name="factsPanel">
+                    <size>0.33 0.1024</size>
+                </image>
+                <image name="facts">
+                    <pos>0.6289 0.685</pos>
+                    <size>0.2923 0.07</size>
+                </image>
+                <text name="factsLabelMaker">
+                    <pos>0.6289 0.6855</pos>
+                    <size>0.1391 0.0108</size>
+                    <fontSize>0.0091</fontSize>
+                </text>
+                <text name="factsLabelYear">
+                    <pos>0.6289 0.7227</pos>
+                    <size>0.1391 0.0108</size>
+                    <fontSize>0.0091</fontSize>
+                </text>
+                <text name="factsLabelType">
+                    <pos>0.7821 0.6855</pos>
+                    <size>0.1391 0.0108</size>
+                    <fontSize>0.0091</fontSize>
+                </text>
+                <text name="factsLabelMedia">
+                    <pos>0.7821 0.7227</pos>
+                    <size>0.1391 0.0108</size>
+                    <fontSize>0.0091</fontSize>
+                </text>
+            </view>
+            <view name="gamelist">
+                <grid name="gameGrid">
+                    <itemSize>0.1225 0.14</itemSize>
+                    <itemSpacing>0.0362 0.026</itemSpacing>
+                </grid>
+                <image name="screenBack">
+                    <pos>0.745 0.2373</pos>
+                    <size>0.39 0.2346</size>
+                </image>
+                <video name="screenVideo">
+                    <pos>0.745 0.2373</pos>
+                    <maxSize>0.309 0.1986</maxSize>
+                </video>
+                <image name="screenFrame">
+                    <pos>0.745 0.2373</pos>
+                    <size>0.39 0.2346</size>
+                </image>
+                <image name="marqueeBack">
+                    <pos>0.745 0.4146</pos>
+                </image>
+                <image name="marquee">
+                    <pos>0.745 0.4146</pos>
+                </image>
+                <rating name="rating">
+                    <pos>0.55 0.4996</pos>
+                </rating>
+                <badges name="badges">
+                    <pos>0.94 0.4996</pos>
+                </badges>
+                <image name="infoPlayersChip">
+                    <pos>0.55 0.5546</pos>
+                    <size>0.0976 0.048</size>
+                </image>
+                <image name="infoPlayersIcon">
+                    <pos>0.5605 0.5546</pos>
+                    <size>0.0244 0.0278</size>
+                </image>
+                <text name="infoPlayers">
+                    <pos>0.5922 0.5546</pos>
+                    <size>0.0491 0.048</size>
+                </text>
+                <image name="infoYearChip">
+                    <pos>0.6563 0.5546</pos>
+                    <size>0.1165 0.048</size>
+                </image>
+                <image name="infoYearIcon">
+                    <pos>0.6668 0.5546</pos>
+                    <size>0.0244 0.0278</size>
+                </image>
+                <datetime name="infoYear">
+                    <pos>0.6986 0.5546</pos>
+                    <size>0.068 0.048</size>
+                </datetime>
+                <image name="infoGenreChip">
+                    <pos>0.7816 0.5546</pos>
+                    <size>0.1584 0.048</size>
+                </image>
+                <image name="infoGenreIcon">
+                    <pos>0.7921 0.5546</pos>
+                    <size>0.0244 0.0278</size>
+                </image>
+                <text name="infoGenre">
+                    <pos>0.8238 0.5546</pos>
+                    <size>0.1099 0.048</size>
+                </text>
+                <text name="developer">
+                    <pos>0.55 0.6046</pos>
+                </text>
+                <text name="description">
+                    <pos>0.55 0.6396</pos>
+                    <size>0.39 0.2204</size>
+                </text>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <view name="system">
+                <grid name="systemGrid">
+                    <itemSize>0.13 0.13</itemSize>
+                    <itemSpacing>0.055 0.03</itemSpacing>
+                </grid>
+                <image name="bigIcon">
+                    <maxSize>0.231 0.231</maxSize>
+                </image>
+                <image name="factsPanel">
+                    <size>0.33 0.0896</size>
+                </image>
+                <image name="facts">
+                    <pos>0.6289 0.6894</pos>
+                    <size>0.2923 0.0613</size>
+                </image>
+                <text name="factsLabelMaker">
+                    <pos>0.6289 0.6898</pos>
+                    <size>0.1391 0.0094</size>
+                    <fontSize>0.0079</fontSize>
+                </text>
+                <text name="factsLabelYear">
+                    <pos>0.6289 0.7224</pos>
+                    <size>0.1391 0.0094</size>
+                    <fontSize>0.0079</fontSize>
+                </text>
+                <text name="factsLabelType">
+                    <pos>0.7821 0.6898</pos>
+                    <size>0.1391 0.0094</size>
+                    <fontSize>0.0079</fontSize>
+                </text>
+                <text name="factsLabelMedia">
+                    <pos>0.7821 0.7224</pos>
+                    <size>0.1391 0.0094</size>
+                    <fontSize>0.0079</fontSize>
+                </text>
+            </view>
+            <view name="gamelist">
+                <grid name="gameGrid">
+                    <itemSize>0.14 0.14</itemSize>
+                    <itemSpacing>0.16 0.026</itemSpacing>
+                </grid>
+                <image name="screenBack">
+                    <pos>0.745 0.2226</pos>
+                    <size>0.39 0.2053</size>
+                </image>
+                <video name="screenVideo">
+                    <pos>0.745 0.2226</pos>
+                    <maxSize>0.309 0.1738</maxSize>
+                </video>
+                <image name="screenFrame">
+                    <pos>0.745 0.2226</pos>
+                    <size>0.39 0.2053</size>
+                </image>
+                <image name="marqueeBack">
+                    <pos>0.745 0.3853</pos>
+                </image>
+                <image name="marquee">
+                    <pos>0.745 0.3853</pos>
+                </image>
+                <rating name="rating">
+                    <pos>0.55 0.4703</pos>
+                </rating>
+                <badges name="badges">
+                    <pos>0.94 0.4703</pos>
+                </badges>
+                <image name="infoPlayersChip">
+                    <pos>0.55 0.5253</pos>
+                    <size>0.1115 0.048</size>
+                </image>
+                <image name="infoPlayersIcon">
+                    <pos>0.562 0.5253</pos>
+                    <size>0.0278 0.0278</size>
+                </image>
+                <text name="infoPlayers">
+                    <pos>0.5982 0.5253</pos>
+                    <size>0.0561 0.048</size>
+                </text>
+                <image name="infoYearChip">
+                    <pos>0.6715 0.5253</pos>
+                    <size>0.1331 0.048</size>
+                </image>
+                <image name="infoYearIcon">
+                    <pos>0.6835 0.5253</pos>
+                    <size>0.0278 0.0278</size>
+                </image>
+                <datetime name="infoYear">
+                    <pos>0.7198 0.5253</pos>
+                    <size>0.0777 0.048</size>
+                </datetime>
+                <image name="infoGenreChip">
+                    <pos>0.8147 0.5253</pos>
+                    <size>0.1253 0.048</size>
+                </image>
+                <image name="infoGenreIcon">
+                    <pos>0.8267 0.5253</pos>
+                    <size>0.0278 0.0278</size>
+                </image>
+                <text name="infoGenre">
+                    <pos>0.8629 0.5253</pos>
+                    <size>0.0699 0.048</size>
+                </text>
+                <text name="developer">
+                    <pos>0.55 0.5753</pos>
+                </text>
+                <text name="description">
+                    <pos>0.55 0.6103</pos>
+                    <size>0.39 0.2497</size>
+                </text>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="5:4">
+            <view name="system">
+                <grid name="systemGrid">
+                    <itemSize>0.104 0.13</itemSize>
+                    <itemSpacing>0.028 0.03</itemSpacing>
+                </grid>
+                <image name="bigIcon">
+                    <maxSize>0.208 0.26</maxSize>
+                </image>
+                <image name="factsPanel">
+                    <size>0.33 0.112</size>
+                </image>
+                <image name="facts">
+                    <pos>0.6289 0.6817</pos>
+                    <size>0.2923 0.0766</size>
+                </image>
+                <text name="factsLabelMaker">
+                    <pos>0.6289 0.6823</pos>
+                    <size>0.1391 0.0118</size>
+                    <fontSize>0.0099</fontSize>
+                </text>
+                <text name="factsLabelYear">
+                    <pos>0.6289 0.7229</pos>
+                    <size>0.1391 0.0118</size>
+                    <fontSize>0.0099</fontSize>
+                </text>
+                <text name="factsLabelType">
+                    <pos>0.7821 0.6823</pos>
+                    <size>0.1391 0.0118</size>
+                    <fontSize>0.0099</fontSize>
+                </text>
+                <text name="factsLabelMedia">
+                    <pos>0.7821 0.7229</pos>
+                    <size>0.1391 0.0118</size>
+                    <fontSize>0.0099</fontSize>
+                </text>
+            </view>
+            <view name="gamelist">
+                <grid name="gameGrid">
+                    <itemSize>0.112 0.14</itemSize>
+                    <itemSpacing>0.052 0.026</itemSpacing>
+                </grid>
+                <image name="screenBack">
+                    <pos>0.745 0.2483</pos>
+                    <size>0.39 0.2566</size>
+                </image>
+                <video name="screenVideo">
+                    <pos>0.745 0.2483</pos>
+                    <maxSize>0.309 0.2172</maxSize>
+                </video>
+                <image name="screenFrame">
+                    <pos>0.745 0.2483</pos>
+                    <size>0.39 0.2566</size>
+                </image>
+                <image name="marqueeBack">
+                    <pos>0.745 0.4366</pos>
+                </image>
+                <image name="marquee">
+                    <pos>0.745 0.4366</pos>
+                </image>
+                <rating name="rating">
+                    <pos>0.55 0.5216</pos>
+                </rating>
+                <badges name="badges">
+                    <pos>0.94 0.5216</pos>
+                </badges>
+                <image name="infoPlayersChip">
+                    <pos>0.55 0.5766</pos>
+                    <size>0.0892 0.048</size>
+                </image>
+                <image name="infoPlayersIcon">
+                    <pos>0.5596 0.5766</pos>
+                    <size>0.0223 0.0278</size>
+                </image>
+                <text name="infoPlayers">
+                    <pos>0.5886 0.5766</pos>
+                    <size>0.0449 0.048</size>
+                </text>
+                <image name="infoYearChip">
+                    <pos>0.6472 0.5766</pos>
+                    <size>0.1065 0.048</size>
+                </image>
+                <image name="infoYearIcon">
+                    <pos>0.6568 0.5766</pos>
+                    <size>0.0223 0.0278</size>
+                </image>
+                <datetime name="infoYear">
+                    <pos>0.6858 0.5766</pos>
+                    <size>0.0622 0.048</size>
+                </datetime>
+                <image name="infoGenreChip">
+                    <pos>0.7617 0.5766</pos>
+                    <size>0.1783 0.048</size>
+                </image>
+                <image name="infoGenreIcon">
+                    <pos>0.7713 0.5766</pos>
+                    <size>0.0223 0.0278</size>
+                </image>
+                <text name="infoGenre">
+                    <pos>0.8003 0.5766</pos>
+                    <size>0.1339 0.048</size>
+                </text>
+                <text name="developer">
+                    <pos>0.55 0.6266</pos>
+                </text>
+                <text name="description">
+                    <pos>0.55 0.6616</pos>
+                    <size>0.39 0.1984</size>
+                </text>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <view name="system">
+                <grid name="systemGrid">
+                    <itemSize>0.0975 0.13</itemSize>
+                    <itemSpacing>0.0367 0.03</itemSpacing>
+                </grid>
+                <image name="bigIcon">
+                    <maxSize>0.195 0.26</maxSize>
+                </image>
+                <image name="factsPanel">
+                    <size>0.33 0.1194</size>
+                </image>
+                <image name="facts">
+                    <pos>0.6289 0.6791</pos>
+                    <size>0.2923 0.0817</size>
+                </image>
+                <text name="factsLabelMaker">
+                    <pos>0.6289 0.6798</pos>
+                    <size>0.1391 0.0126</size>
+                    <fontSize>0.0106</fontSize>
+                </text>
+                <text name="factsLabelYear">
+                    <pos>0.6289 0.7231</pos>
+                    <size>0.1391 0.0126</size>
+                    <fontSize>0.0106</fontSize>
+                </text>
+                <text name="factsLabelType">
+                    <pos>0.7821 0.6798</pos>
+                    <size>0.1391 0.0126</size>
+                    <fontSize>0.0106</fontSize>
+                </text>
+                <text name="factsLabelMedia">
+                    <pos>0.7821 0.7231</pos>
+                    <size>0.1391 0.0126</size>
+                    <fontSize>0.0106</fontSize>
+                </text>
+            </view>
+            <view name="gamelist">
+                <grid name="gameGrid">
+                    <itemSize>0.105 0.14</itemSize>
+                    <itemSpacing>0.0625 0.026</itemSpacing>
+                </grid>
+                <image name="screenBack">
+                    <pos>0.745 0.2568</pos>
+                    <size>0.39 0.2737</size>
+                </image>
+                <video name="screenVideo">
+                    <pos>0.745 0.2568</pos>
+                    <maxSize>0.309 0.2317</maxSize>
+                </video>
+                <image name="screenFrame">
+                    <pos>0.745 0.2568</pos>
+                    <size>0.39 0.2737</size>
+                </image>
+                <image name="marqueeBack">
+                    <pos>0.745 0.4537</pos>
+                </image>
+                <image name="marquee">
+                    <pos>0.745 0.4537</pos>
+                </image>
+                <rating name="rating">
+                    <pos>0.55 0.5387</pos>
+                </rating>
+                <badges name="badges">
+                    <pos>0.94 0.5387</pos>
+                </badges>
+                <image name="infoPlayersChip">
+                    <pos>0.55 0.5937</pos>
+                    <size>0.0837 0.048</size>
+                </image>
+                <image name="infoPlayersIcon">
+                    <pos>0.559 0.5937</pos>
+                    <size>0.0209 0.0278</size>
+                </image>
+                <text name="infoPlayers">
+                    <pos>0.5862 0.5937</pos>
+                    <size>0.0421 0.048</size>
+                </text>
+                <image name="infoYearChip">
+                    <pos>0.6412 0.5937</pos>
+                    <size>0.0999 0.048</size>
+                </image>
+                <image name="infoYearIcon">
+                    <pos>0.6502 0.5937</pos>
+                    <size>0.0209 0.0278</size>
+                </image>
+                <datetime name="infoYear">
+                    <pos>0.6773 0.5937</pos>
+                    <size>0.0583 0.048</size>
+                </datetime>
+                <image name="infoGenreChip">
+                    <pos>0.7485 0.5937</pos>
+                    <size>0.1915 0.048</size>
+                </image>
+                <image name="infoGenreIcon">
+                    <pos>0.7575 0.5937</pos>
+                    <size>0.0209 0.0278</size>
+                </image>
+                <text name="infoGenre">
+                    <pos>0.7847 0.5937</pos>
+                    <size>0.1499 0.048</size>
+                </text>
+                <text name="developer">
+                    <pos>0.55 0.6437</pos>
+                </text>
+                <text name="description">
+                    <pos>0.55 0.6787</pos>
+                    <size>0.39 0.1813</size>
+                </text>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="16:10">
+            <view name="system">
+                <grid name="systemGrid">
+                    <itemSize>0.0813 0.13</itemSize>
+                    <itemSpacing>0.0234 0.03</itemSpacing>
+                </grid>
+                <image name="bigIcon">
+                    <maxSize>0.1625 0.26</maxSize>
+                </image>
+                <image name="factsPanel">
+                    <size>0.33 0.1433</size>
+                </image>
+                <image name="facts">
+                    <pos>0.6289 0.671</pos>
+                    <size>0.2923 0.0981</size>
+                </image>
+                <text name="factsLabelMaker">
+                    <pos>0.6289 0.6717</pos>
+                    <size>0.1391 0.0151</size>
+                    <fontSize>0.0127</fontSize>
+                </text>
+                <text name="factsLabelYear">
+                    <pos>0.6289 0.7238</pos>
+                    <size>0.1391 0.0151</size>
+                    <fontSize>0.0127</fontSize>
+                </text>
+                <text name="factsLabelType">
+                    <pos>0.7821 0.6717</pos>
+                    <size>0.1391 0.0151</size>
+                    <fontSize>0.0127</fontSize>
+                </text>
+                <text name="factsLabelMedia">
+                    <pos>0.7821 0.7238</pos>
+                    <size>0.1391 0.0151</size>
+                    <fontSize>0.0127</fontSize>
+                </text>
+            </view>
+            <view name="gamelist">
+                <grid name="gameGrid">
+                    <itemSize>0.0875 0.14</itemSize>
+                    <itemSpacing>0.03 0.026</itemSpacing>
+                </grid>
+                <image name="screenBack">
+                    <pos>0.745 0.2842</pos>
+                    <size>0.39 0.3284</size>
+                </image>
+                <video name="screenVideo">
+                    <pos>0.745 0.2842</pos>
+                    <maxSize>0.309 0.2781</maxSize>
+                </video>
+                <image name="screenFrame">
+                    <pos>0.745 0.2842</pos>
+                    <size>0.39 0.3284</size>
+                </image>
+                <image name="marqueeBack">
+                    <pos>0.745 0.5084</pos>
+                </image>
+                <image name="marquee">
+                    <pos>0.745 0.5084</pos>
+                </image>
+                <rating name="rating">
+                    <pos>0.55 0.5934</pos>
+                </rating>
+                <badges name="badges">
+                    <pos>0.94 0.5934</pos>
+                </badges>
+                <image name="infoPlayersChip">
+                    <pos>0.55 0.6484</pos>
+                    <size>0.0697 0.048</size>
+                </image>
+                <image name="infoPlayersIcon">
+                    <pos>0.5575 0.6484</pos>
+                    <size>0.0174 0.0278</size>
+                </image>
+                <text name="infoPlayers">
+                    <pos>0.5802 0.6484</pos>
+                    <size>0.0351 0.048</size>
+                </text>
+                <image name="infoYearChip">
+                    <pos>0.626 0.6484</pos>
+                    <size>0.0832 0.048</size>
+                </image>
+                <image name="infoYearIcon">
+                    <pos>0.6335 0.6484</pos>
+                    <size>0.0174 0.0278</size>
+                </image>
+                <datetime name="infoYear">
+                    <pos>0.6561 0.6484</pos>
+                    <size>0.0486 0.048</size>
+                </datetime>
+                <image name="infoGenreChip">
+                    <pos>0.7154 0.6484</pos>
+                    <size>0.2246 0.048</size>
+                </image>
+                <image name="infoGenreIcon">
+                    <pos>0.7229 0.6484</pos>
+                    <size>0.0174 0.0278</size>
+                </image>
+                <text name="infoGenre">
+                    <pos>0.7456 0.6484</pos>
+                    <size>0.1899 0.048</size>
+                </text>
+                <text name="developer">
+                    <pos>0.55 0.6984</pos>
+                </text>
+                <text name="description">
+                    <pos>0.55 0.7334</pos>
+                    <size>0.39 0.1266</size>
+                </text>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="19.5:9">
+            <view name="system">
+                <grid name="systemGrid">
+                    <itemSize>0.06 0.13</itemSize>
+                    <itemSpacing>0.028 0.03</itemSpacing>
+                </grid>
+                <image name="bigIcon">
+                    <maxSize>0.12 0.26</maxSize>
+                </image>
+                <image name="factsPanel">
+                    <size>0.33 0.1941</size>
+                </image>
+                <image name="facts">
+                    <pos>0.6289 0.6536</pos>
+                    <size>0.2923 0.1328</size>
+                </image>
+                <text name="factsLabelMaker">
+                    <pos>0.6289 0.6546</pos>
+                    <size>0.1391 0.0204</size>
+                    <fontSize>0.0172</fontSize>
+                </text>
+                <text name="factsLabelYear">
+                    <pos>0.6289 0.7251</pos>
+                    <size>0.1391 0.0204</size>
+                    <fontSize>0.0172</fontSize>
+                </text>
+                <text name="factsLabelType">
+                    <pos>0.7821 0.6546</pos>
+                    <size>0.1391 0.0204</size>
+                    <fontSize>0.0172</fontSize>
+                </text>
+                <text name="factsLabelMedia">
+                    <pos>0.7821 0.7251</pos>
+                    <size>0.1391 0.0204</size>
+                    <fontSize>0.0172</fontSize>
+                </text>
+            </view>
+            <view name="gamelist">
+                <grid name="gameGrid">
+                    <itemSize>0.0646 0.14</itemSize>
+                    <itemSpacing>0.0292 0.026</itemSpacing>
+                </grid>
+                <image name="screenBack">
+                    <size>0.3157 0.36</size>
+                </image>
+                <video name="screenVideo">
+                    <maxSize>0.2501 0.3048</maxSize>
+                </video>
+                <image name="screenFrame">
+                    <size>0.3157 0.36</size>
+                </image>
+                <image name="infoPlayersChip">
+                    <size>0.0515 0.048</size>
+                </image>
+                <image name="infoPlayersIcon">
+                    <pos>0.5555 0.68</pos>
+                    <size>0.0128 0.0278</size>
+                </image>
+                <text name="infoPlayers">
+                    <pos>0.5723 0.68</pos>
+                    <size>0.0259 0.048</size>
+                </text>
+                <image name="infoYearChip">
+                    <pos>0.6061 0.68</pos>
+                    <size>0.0614 0.048</size>
+                </image>
+                <image name="infoYearIcon">
+                    <pos>0.6116 0.68</pos>
+                    <size>0.0128 0.0278</size>
+                </image>
+                <datetime name="infoYear">
+                    <pos>0.6284 0.68</pos>
+                    <size>0.0359 0.048</size>
+                </datetime>
+                <image name="infoGenreChip">
+                    <pos>0.6722 0.68</pos>
+                    <size>0.2678 0.048</size>
+                </image>
+                <image name="infoGenreIcon">
+                    <pos>0.6777 0.68</pos>
+                    <size>0.0128 0.0278</size>
+                </image>
+                <text name="infoGenre">
+                    <pos>0.6944 0.68</pos>
+                    <size>0.2423 0.048</size>
+                </text>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="21:9">
+            <view name="system">
+                <grid name="systemGrid">
+                    <itemSize>0.0557 0.13</itemSize>
+                    <itemSpacing>0.0183 0.03</itemSpacing>
+                </grid>
+                <image name="bigIcon">
+                    <maxSize>0.1114 0.26</maxSize>
+                </image>
+                <image name="factsPanel">
+                    <pos>0.6171 0.72</pos>
+                    <size>0.3158 0.2</size>
+                </image>
+                <image name="facts">
+                    <pos>0.6352 0.6516</pos>
+                    <size>0.2797 0.1368</size>
+                </image>
+                <text name="factsLabelMaker">
+                    <pos>0.6352 0.6526</pos>
+                    <size>0.1331 0.0211</size>
+                    <fontSize>0.0177</fontSize>
+                </text>
+                <text name="factsLabelYear">
+                    <pos>0.6352 0.7253</pos>
+                    <size>0.1331 0.0211</size>
+                    <fontSize>0.0177</fontSize>
+                </text>
+                <text name="factsLabelType">
+                    <pos>0.7818 0.6526</pos>
+                    <size>0.1331 0.0211</size>
+                    <fontSize>0.0177</fontSize>
+                </text>
+                <text name="factsLabelMedia">
+                    <pos>0.7818 0.7253</pos>
+                    <size>0.1331 0.0211</size>
+                    <fontSize>0.0177</fontSize>
+                </text>
+            </view>
+            <view name="gamelist">
+                <grid name="gameGrid">
+                    <itemSize>0.06 0.14</itemSize>
+                    <itemSpacing>0.016 0.026</itemSpacing>
+                </grid>
+                <image name="screenBack">
+                    <size>0.2931 0.36</size>
+                </image>
+                <video name="screenVideo">
+                    <maxSize>0.2322 0.3048</maxSize>
+                </video>
+                <image name="screenFrame">
+                    <size>0.2931 0.36</size>
+                </image>
+                <image name="infoPlayersChip">
+                    <size>0.0478 0.048</size>
+                </image>
+                <image name="infoPlayersIcon">
+                    <pos>0.5551 0.68</pos>
+                    <size>0.0119 0.0278</size>
+                </image>
+                <text name="infoPlayers">
+                    <pos>0.5707 0.68</pos>
+                    <size>0.024 0.048</size>
+                </text>
+                <image name="infoYearChip">
+                    <pos>0.6021 0.68</pos>
+                    <size>0.0571 0.048</size>
+                </image>
+                <image name="infoYearIcon">
+                    <pos>0.6072 0.68</pos>
+                    <size>0.0119 0.0278</size>
+                </image>
+                <datetime name="infoYear">
+                    <pos>0.6228 0.68</pos>
+                    <size>0.0333 0.048</size>
+                </datetime>
+                <image name="infoGenreChip">
+                    <pos>0.6634 0.68</pos>
+                    <size>0.2766 0.048</size>
+                </image>
+                <image name="infoGenreIcon">
+                    <pos>0.6686 0.68</pos>
+                    <size>0.0119 0.0278</size>
+                </image>
+                <text name="infoGenre">
+                    <pos>0.6841 0.68</pos>
+                    <size>0.2528 0.048</size>
+                </text>
+            </view>
+        </aspectRatio>
+    </variant>
     <variant name="cube">
         <aspectRatio name="8:7">
             <view name="system">
@@ -18846,6 +20710,776 @@
                 <text name="description">
                     <pos>0.5137 0.651</pos>
                     <size>0.4125 0.144</size>
+                </text>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="cubeSplit">
+        <aspectRatio name="8:7">
+            <view name="system">
+                <grid name="systemGrid">
+                    <itemSize>0.1138 0.13</itemSize>
+                    <itemSpacing>0.0794 0.03</itemSpacing>
+                </grid>
+                <image name="cubeFrame">
+                    <size>0.2616 0.299</size>
+                </image>
+                <image name="bigIcon">
+                    <maxSize>0.1706 0.195</maxSize>
+                </image>
+                <image name="factsPanel">
+                    <size>0.33 0.1024</size>
+                </image>
+                <image name="facts">
+                    <pos>0.6289 0.685</pos>
+                    <size>0.2923 0.07</size>
+                </image>
+                <text name="factsLabelMaker">
+                    <pos>0.6289 0.6855</pos>
+                    <size>0.1391 0.0108</size>
+                    <fontSize>0.0091</fontSize>
+                </text>
+                <text name="factsLabelYear">
+                    <pos>0.6289 0.7227</pos>
+                    <size>0.1391 0.0108</size>
+                    <fontSize>0.0091</fontSize>
+                </text>
+                <text name="factsLabelType">
+                    <pos>0.7821 0.6855</pos>
+                    <size>0.1391 0.0108</size>
+                    <fontSize>0.0091</fontSize>
+                </text>
+                <text name="factsLabelMedia">
+                    <pos>0.7821 0.7227</pos>
+                    <size>0.1391 0.0108</size>
+                    <fontSize>0.0091</fontSize>
+                </text>
+            </view>
+            <view name="gamelist">
+                <grid name="gameGrid">
+                    <itemSize>0.1225 0.14</itemSize>
+                    <itemSpacing>0.0362 0.026</itemSpacing>
+                </grid>
+                <image name="screenBack">
+                    <pos>0.745 0.2373</pos>
+                    <size>0.39 0.2346</size>
+                </image>
+                <video name="screenVideo">
+                    <pos>0.745 0.2373</pos>
+                    <maxSize>0.309 0.1986</maxSize>
+                </video>
+                <image name="screenFrame">
+                    <pos>0.745 0.2373</pos>
+                    <size>0.39 0.2346</size>
+                </image>
+                <image name="marqueeBack">
+                    <pos>0.745 0.4146</pos>
+                </image>
+                <image name="marqueeFrame">
+                    <pos>0.745 0.4146</pos>
+                </image>
+                <image name="marquee">
+                    <pos>0.745 0.4146</pos>
+                </image>
+                <rating name="rating">
+                    <pos>0.55 0.4996</pos>
+                </rating>
+                <badges name="badges">
+                    <pos>0.94 0.4996</pos>
+                </badges>
+                <image name="infoPlayersChip">
+                    <pos>0.55 0.5546</pos>
+                    <size>0.0976 0.048</size>
+                </image>
+                <image name="infoPlayersIcon">
+                    <pos>0.5605 0.5546</pos>
+                    <size>0.0244 0.0278</size>
+                </image>
+                <text name="infoPlayers">
+                    <pos>0.5922 0.5546</pos>
+                    <size>0.0491 0.048</size>
+                </text>
+                <image name="infoYearChip">
+                    <pos>0.6563 0.5546</pos>
+                    <size>0.1165 0.048</size>
+                </image>
+                <image name="infoYearIcon">
+                    <pos>0.6668 0.5546</pos>
+                    <size>0.0244 0.0278</size>
+                </image>
+                <datetime name="infoYear">
+                    <pos>0.6986 0.5546</pos>
+                    <size>0.068 0.048</size>
+                </datetime>
+                <image name="infoGenreChip">
+                    <pos>0.7816 0.5546</pos>
+                    <size>0.1584 0.048</size>
+                </image>
+                <image name="infoGenreIcon">
+                    <pos>0.7921 0.5546</pos>
+                    <size>0.0244 0.0278</size>
+                </image>
+                <text name="infoGenre">
+                    <pos>0.8238 0.5546</pos>
+                    <size>0.1099 0.048</size>
+                </text>
+                <text name="developer">
+                    <pos>0.55 0.6046</pos>
+                </text>
+                <text name="description">
+                    <pos>0.55 0.6396</pos>
+                    <size>0.39 0.2204</size>
+                </text>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <view name="system">
+                <grid name="systemGrid">
+                    <itemSize>0.13 0.13</itemSize>
+                    <itemSpacing>0.055 0.03</itemSpacing>
+                </grid>
+                <image name="cubeFrame">
+                    <size>0.2656 0.2656</size>
+                </image>
+                <image name="bigIcon">
+                    <maxSize>0.1732 0.1732</maxSize>
+                </image>
+                <image name="factsPanel">
+                    <size>0.33 0.0896</size>
+                </image>
+                <image name="facts">
+                    <pos>0.6289 0.6894</pos>
+                    <size>0.2923 0.0613</size>
+                </image>
+                <text name="factsLabelMaker">
+                    <pos>0.6289 0.6898</pos>
+                    <size>0.1391 0.0094</size>
+                    <fontSize>0.0079</fontSize>
+                </text>
+                <text name="factsLabelYear">
+                    <pos>0.6289 0.7224</pos>
+                    <size>0.1391 0.0094</size>
+                    <fontSize>0.0079</fontSize>
+                </text>
+                <text name="factsLabelType">
+                    <pos>0.7821 0.6898</pos>
+                    <size>0.1391 0.0094</size>
+                    <fontSize>0.0079</fontSize>
+                </text>
+                <text name="factsLabelMedia">
+                    <pos>0.7821 0.7224</pos>
+                    <size>0.1391 0.0094</size>
+                    <fontSize>0.0079</fontSize>
+                </text>
+            </view>
+            <view name="gamelist">
+                <grid name="gameGrid">
+                    <itemSize>0.14 0.14</itemSize>
+                    <itemSpacing>0.16 0.026</itemSpacing>
+                </grid>
+                <image name="screenBack">
+                    <pos>0.745 0.2226</pos>
+                    <size>0.39 0.2053</size>
+                </image>
+                <video name="screenVideo">
+                    <pos>0.745 0.2226</pos>
+                    <maxSize>0.309 0.1738</maxSize>
+                </video>
+                <image name="screenFrame">
+                    <pos>0.745 0.2226</pos>
+                    <size>0.39 0.2053</size>
+                </image>
+                <image name="marqueeBack">
+                    <pos>0.745 0.3853</pos>
+                </image>
+                <image name="marqueeFrame">
+                    <pos>0.745 0.3853</pos>
+                </image>
+                <image name="marquee">
+                    <pos>0.745 0.3853</pos>
+                </image>
+                <rating name="rating">
+                    <pos>0.55 0.4703</pos>
+                </rating>
+                <badges name="badges">
+                    <pos>0.94 0.4703</pos>
+                </badges>
+                <image name="infoPlayersChip">
+                    <pos>0.55 0.5253</pos>
+                    <size>0.1115 0.048</size>
+                </image>
+                <image name="infoPlayersIcon">
+                    <pos>0.562 0.5253</pos>
+                    <size>0.0278 0.0278</size>
+                </image>
+                <text name="infoPlayers">
+                    <pos>0.5982 0.5253</pos>
+                    <size>0.0561 0.048</size>
+                </text>
+                <image name="infoYearChip">
+                    <pos>0.6715 0.5253</pos>
+                    <size>0.1331 0.048</size>
+                </image>
+                <image name="infoYearIcon">
+                    <pos>0.6835 0.5253</pos>
+                    <size>0.0278 0.0278</size>
+                </image>
+                <datetime name="infoYear">
+                    <pos>0.7198 0.5253</pos>
+                    <size>0.0777 0.048</size>
+                </datetime>
+                <image name="infoGenreChip">
+                    <pos>0.8147 0.5253</pos>
+                    <size>0.1253 0.048</size>
+                </image>
+                <image name="infoGenreIcon">
+                    <pos>0.8267 0.5253</pos>
+                    <size>0.0278 0.0278</size>
+                </image>
+                <text name="infoGenre">
+                    <pos>0.8629 0.5253</pos>
+                    <size>0.0699 0.048</size>
+                </text>
+                <text name="developer">
+                    <pos>0.55 0.5753</pos>
+                </text>
+                <text name="description">
+                    <pos>0.55 0.6103</pos>
+                    <size>0.39 0.2497</size>
+                </text>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="5:4">
+            <view name="system">
+                <grid name="systemGrid">
+                    <itemSize>0.104 0.13</itemSize>
+                    <itemSpacing>0.028 0.03</itemSpacing>
+                </grid>
+                <image name="cubeFrame">
+                    <size>0.2392 0.299</size>
+                </image>
+                <image name="bigIcon">
+                    <maxSize>0.156 0.195</maxSize>
+                </image>
+                <image name="factsPanel">
+                    <size>0.33 0.112</size>
+                </image>
+                <image name="facts">
+                    <pos>0.6289 0.6817</pos>
+                    <size>0.2923 0.0766</size>
+                </image>
+                <text name="factsLabelMaker">
+                    <pos>0.6289 0.6823</pos>
+                    <size>0.1391 0.0118</size>
+                    <fontSize>0.0099</fontSize>
+                </text>
+                <text name="factsLabelYear">
+                    <pos>0.6289 0.7229</pos>
+                    <size>0.1391 0.0118</size>
+                    <fontSize>0.0099</fontSize>
+                </text>
+                <text name="factsLabelType">
+                    <pos>0.7821 0.6823</pos>
+                    <size>0.1391 0.0118</size>
+                    <fontSize>0.0099</fontSize>
+                </text>
+                <text name="factsLabelMedia">
+                    <pos>0.7821 0.7229</pos>
+                    <size>0.1391 0.0118</size>
+                    <fontSize>0.0099</fontSize>
+                </text>
+            </view>
+            <view name="gamelist">
+                <grid name="gameGrid">
+                    <itemSize>0.112 0.14</itemSize>
+                    <itemSpacing>0.052 0.026</itemSpacing>
+                </grid>
+                <image name="screenBack">
+                    <pos>0.745 0.2483</pos>
+                    <size>0.39 0.2566</size>
+                </image>
+                <video name="screenVideo">
+                    <pos>0.745 0.2483</pos>
+                    <maxSize>0.309 0.2172</maxSize>
+                </video>
+                <image name="screenFrame">
+                    <pos>0.745 0.2483</pos>
+                    <size>0.39 0.2566</size>
+                </image>
+                <image name="marqueeBack">
+                    <pos>0.745 0.4366</pos>
+                </image>
+                <image name="marqueeFrame">
+                    <pos>0.745 0.4366</pos>
+                </image>
+                <image name="marquee">
+                    <pos>0.745 0.4366</pos>
+                </image>
+                <rating name="rating">
+                    <pos>0.55 0.5216</pos>
+                </rating>
+                <badges name="badges">
+                    <pos>0.94 0.5216</pos>
+                </badges>
+                <image name="infoPlayersChip">
+                    <pos>0.55 0.5766</pos>
+                    <size>0.0892 0.048</size>
+                </image>
+                <image name="infoPlayersIcon">
+                    <pos>0.5596 0.5766</pos>
+                    <size>0.0223 0.0278</size>
+                </image>
+                <text name="infoPlayers">
+                    <pos>0.5886 0.5766</pos>
+                    <size>0.0449 0.048</size>
+                </text>
+                <image name="infoYearChip">
+                    <pos>0.6472 0.5766</pos>
+                    <size>0.1065 0.048</size>
+                </image>
+                <image name="infoYearIcon">
+                    <pos>0.6568 0.5766</pos>
+                    <size>0.0223 0.0278</size>
+                </image>
+                <datetime name="infoYear">
+                    <pos>0.6858 0.5766</pos>
+                    <size>0.0622 0.048</size>
+                </datetime>
+                <image name="infoGenreChip">
+                    <pos>0.7617 0.5766</pos>
+                    <size>0.1783 0.048</size>
+                </image>
+                <image name="infoGenreIcon">
+                    <pos>0.7713 0.5766</pos>
+                    <size>0.0223 0.0278</size>
+                </image>
+                <text name="infoGenre">
+                    <pos>0.8003 0.5766</pos>
+                    <size>0.1339 0.048</size>
+                </text>
+                <text name="developer">
+                    <pos>0.55 0.6266</pos>
+                </text>
+                <text name="description">
+                    <pos>0.55 0.6616</pos>
+                    <size>0.39 0.1984</size>
+                </text>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <view name="system">
+                <grid name="systemGrid">
+                    <itemSize>0.0975 0.13</itemSize>
+                    <itemSpacing>0.0367 0.03</itemSpacing>
+                </grid>
+                <image name="cubeFrame">
+                    <size>0.2243 0.299</size>
+                </image>
+                <image name="bigIcon">
+                    <maxSize>0.1463 0.195</maxSize>
+                </image>
+                <image name="factsPanel">
+                    <size>0.33 0.1194</size>
+                </image>
+                <image name="facts">
+                    <pos>0.6289 0.6791</pos>
+                    <size>0.2923 0.0817</size>
+                </image>
+                <text name="factsLabelMaker">
+                    <pos>0.6289 0.6798</pos>
+                    <size>0.1391 0.0126</size>
+                    <fontSize>0.0106</fontSize>
+                </text>
+                <text name="factsLabelYear">
+                    <pos>0.6289 0.7231</pos>
+                    <size>0.1391 0.0126</size>
+                    <fontSize>0.0106</fontSize>
+                </text>
+                <text name="factsLabelType">
+                    <pos>0.7821 0.6798</pos>
+                    <size>0.1391 0.0126</size>
+                    <fontSize>0.0106</fontSize>
+                </text>
+                <text name="factsLabelMedia">
+                    <pos>0.7821 0.7231</pos>
+                    <size>0.1391 0.0126</size>
+                    <fontSize>0.0106</fontSize>
+                </text>
+            </view>
+            <view name="gamelist">
+                <grid name="gameGrid">
+                    <itemSize>0.105 0.14</itemSize>
+                    <itemSpacing>0.0625 0.026</itemSpacing>
+                </grid>
+                <image name="screenBack">
+                    <pos>0.745 0.2568</pos>
+                    <size>0.39 0.2737</size>
+                </image>
+                <video name="screenVideo">
+                    <pos>0.745 0.2568</pos>
+                    <maxSize>0.309 0.2317</maxSize>
+                </video>
+                <image name="screenFrame">
+                    <pos>0.745 0.2568</pos>
+                    <size>0.39 0.2737</size>
+                </image>
+                <image name="marqueeBack">
+                    <pos>0.745 0.4537</pos>
+                </image>
+                <image name="marqueeFrame">
+                    <pos>0.745 0.4537</pos>
+                </image>
+                <image name="marquee">
+                    <pos>0.745 0.4537</pos>
+                </image>
+                <rating name="rating">
+                    <pos>0.55 0.5387</pos>
+                </rating>
+                <badges name="badges">
+                    <pos>0.94 0.5387</pos>
+                </badges>
+                <image name="infoPlayersChip">
+                    <pos>0.55 0.5937</pos>
+                    <size>0.0837 0.048</size>
+                </image>
+                <image name="infoPlayersIcon">
+                    <pos>0.559 0.5937</pos>
+                    <size>0.0209 0.0278</size>
+                </image>
+                <text name="infoPlayers">
+                    <pos>0.5862 0.5937</pos>
+                    <size>0.0421 0.048</size>
+                </text>
+                <image name="infoYearChip">
+                    <pos>0.6412 0.5937</pos>
+                    <size>0.0999 0.048</size>
+                </image>
+                <image name="infoYearIcon">
+                    <pos>0.6502 0.5937</pos>
+                    <size>0.0209 0.0278</size>
+                </image>
+                <datetime name="infoYear">
+                    <pos>0.6773 0.5937</pos>
+                    <size>0.0583 0.048</size>
+                </datetime>
+                <image name="infoGenreChip">
+                    <pos>0.7485 0.5937</pos>
+                    <size>0.1915 0.048</size>
+                </image>
+                <image name="infoGenreIcon">
+                    <pos>0.7575 0.5937</pos>
+                    <size>0.0209 0.0278</size>
+                </image>
+                <text name="infoGenre">
+                    <pos>0.7847 0.5937</pos>
+                    <size>0.1499 0.048</size>
+                </text>
+                <text name="developer">
+                    <pos>0.55 0.6437</pos>
+                </text>
+                <text name="description">
+                    <pos>0.55 0.6787</pos>
+                    <size>0.39 0.1813</size>
+                </text>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="16:10">
+            <view name="system">
+                <grid name="systemGrid">
+                    <itemSize>0.0813 0.13</itemSize>
+                    <itemSpacing>0.0234 0.03</itemSpacing>
+                </grid>
+                <image name="cubeFrame">
+                    <size>0.1869 0.299</size>
+                </image>
+                <image name="bigIcon">
+                    <maxSize>0.1219 0.195</maxSize>
+                </image>
+                <image name="factsPanel">
+                    <size>0.33 0.1433</size>
+                </image>
+                <image name="facts">
+                    <pos>0.6289 0.671</pos>
+                    <size>0.2923 0.0981</size>
+                </image>
+                <text name="factsLabelMaker">
+                    <pos>0.6289 0.6717</pos>
+                    <size>0.1391 0.0151</size>
+                    <fontSize>0.0127</fontSize>
+                </text>
+                <text name="factsLabelYear">
+                    <pos>0.6289 0.7238</pos>
+                    <size>0.1391 0.0151</size>
+                    <fontSize>0.0127</fontSize>
+                </text>
+                <text name="factsLabelType">
+                    <pos>0.7821 0.6717</pos>
+                    <size>0.1391 0.0151</size>
+                    <fontSize>0.0127</fontSize>
+                </text>
+                <text name="factsLabelMedia">
+                    <pos>0.7821 0.7238</pos>
+                    <size>0.1391 0.0151</size>
+                    <fontSize>0.0127</fontSize>
+                </text>
+            </view>
+            <view name="gamelist">
+                <grid name="gameGrid">
+                    <itemSize>0.0875 0.14</itemSize>
+                    <itemSpacing>0.03 0.026</itemSpacing>
+                </grid>
+                <image name="screenBack">
+                    <pos>0.745 0.2842</pos>
+                    <size>0.39 0.3284</size>
+                </image>
+                <video name="screenVideo">
+                    <pos>0.745 0.2842</pos>
+                    <maxSize>0.309 0.2781</maxSize>
+                </video>
+                <image name="screenFrame">
+                    <pos>0.745 0.2842</pos>
+                    <size>0.39 0.3284</size>
+                </image>
+                <image name="marqueeBack">
+                    <pos>0.745 0.5084</pos>
+                </image>
+                <image name="marqueeFrame">
+                    <pos>0.745 0.5084</pos>
+                </image>
+                <image name="marquee">
+                    <pos>0.745 0.5084</pos>
+                </image>
+                <rating name="rating">
+                    <pos>0.55 0.5934</pos>
+                </rating>
+                <badges name="badges">
+                    <pos>0.94 0.5934</pos>
+                </badges>
+                <image name="infoPlayersChip">
+                    <pos>0.55 0.6484</pos>
+                    <size>0.0697 0.048</size>
+                </image>
+                <image name="infoPlayersIcon">
+                    <pos>0.5575 0.6484</pos>
+                    <size>0.0174 0.0278</size>
+                </image>
+                <text name="infoPlayers">
+                    <pos>0.5802 0.6484</pos>
+                    <size>0.0351 0.048</size>
+                </text>
+                <image name="infoYearChip">
+                    <pos>0.626 0.6484</pos>
+                    <size>0.0832 0.048</size>
+                </image>
+                <image name="infoYearIcon">
+                    <pos>0.6335 0.6484</pos>
+                    <size>0.0174 0.0278</size>
+                </image>
+                <datetime name="infoYear">
+                    <pos>0.6561 0.6484</pos>
+                    <size>0.0486 0.048</size>
+                </datetime>
+                <image name="infoGenreChip">
+                    <pos>0.7154 0.6484</pos>
+                    <size>0.2246 0.048</size>
+                </image>
+                <image name="infoGenreIcon">
+                    <pos>0.7229 0.6484</pos>
+                    <size>0.0174 0.0278</size>
+                </image>
+                <text name="infoGenre">
+                    <pos>0.7456 0.6484</pos>
+                    <size>0.1899 0.048</size>
+                </text>
+                <text name="developer">
+                    <pos>0.55 0.6984</pos>
+                </text>
+                <text name="description">
+                    <pos>0.55 0.7334</pos>
+                    <size>0.39 0.1266</size>
+                </text>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="19.5:9">
+            <view name="system">
+                <grid name="systemGrid">
+                    <itemSize>0.06 0.13</itemSize>
+                    <itemSpacing>0.028 0.03</itemSpacing>
+                </grid>
+                <image name="cubeFrame">
+                    <size>0.138 0.299</size>
+                </image>
+                <image name="bigIcon">
+                    <maxSize>0.09 0.195</maxSize>
+                </image>
+                <image name="factsPanel">
+                    <size>0.33 0.1941</size>
+                </image>
+                <image name="facts">
+                    <pos>0.6289 0.6536</pos>
+                    <size>0.2923 0.1328</size>
+                </image>
+                <text name="factsLabelMaker">
+                    <pos>0.6289 0.6546</pos>
+                    <size>0.1391 0.0204</size>
+                    <fontSize>0.0172</fontSize>
+                </text>
+                <text name="factsLabelYear">
+                    <pos>0.6289 0.7251</pos>
+                    <size>0.1391 0.0204</size>
+                    <fontSize>0.0172</fontSize>
+                </text>
+                <text name="factsLabelType">
+                    <pos>0.7821 0.6546</pos>
+                    <size>0.1391 0.0204</size>
+                    <fontSize>0.0172</fontSize>
+                </text>
+                <text name="factsLabelMedia">
+                    <pos>0.7821 0.7251</pos>
+                    <size>0.1391 0.0204</size>
+                    <fontSize>0.0172</fontSize>
+                </text>
+            </view>
+            <view name="gamelist">
+                <grid name="gameGrid">
+                    <itemSize>0.0646 0.14</itemSize>
+                    <itemSpacing>0.0292 0.026</itemSpacing>
+                </grid>
+                <image name="screenBack">
+                    <size>0.3157 0.36</size>
+                </image>
+                <video name="screenVideo">
+                    <maxSize>0.2501 0.3048</maxSize>
+                </video>
+                <image name="screenFrame">
+                    <size>0.3157 0.36</size>
+                </image>
+                <image name="infoPlayersChip">
+                    <size>0.0515 0.048</size>
+                </image>
+                <image name="infoPlayersIcon">
+                    <pos>0.5555 0.68</pos>
+                    <size>0.0128 0.0278</size>
+                </image>
+                <text name="infoPlayers">
+                    <pos>0.5723 0.68</pos>
+                    <size>0.0259 0.048</size>
+                </text>
+                <image name="infoYearChip">
+                    <pos>0.6061 0.68</pos>
+                    <size>0.0614 0.048</size>
+                </image>
+                <image name="infoYearIcon">
+                    <pos>0.6116 0.68</pos>
+                    <size>0.0128 0.0278</size>
+                </image>
+                <datetime name="infoYear">
+                    <pos>0.6284 0.68</pos>
+                    <size>0.0359 0.048</size>
+                </datetime>
+                <image name="infoGenreChip">
+                    <pos>0.6722 0.68</pos>
+                    <size>0.2678 0.048</size>
+                </image>
+                <image name="infoGenreIcon">
+                    <pos>0.6777 0.68</pos>
+                    <size>0.0128 0.0278</size>
+                </image>
+                <text name="infoGenre">
+                    <pos>0.6944 0.68</pos>
+                    <size>0.2423 0.048</size>
+                </text>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="21:9">
+            <view name="system">
+                <grid name="systemGrid">
+                    <itemSize>0.0557 0.13</itemSize>
+                    <itemSpacing>0.0183 0.03</itemSpacing>
+                </grid>
+                <image name="cubeFrame">
+                    <size>0.1281 0.299</size>
+                </image>
+                <image name="bigIcon">
+                    <maxSize>0.0836 0.195</maxSize>
+                </image>
+                <image name="factsPanel">
+                    <pos>0.6171 0.72</pos>
+                    <size>0.3158 0.2</size>
+                </image>
+                <image name="facts">
+                    <pos>0.6352 0.6516</pos>
+                    <size>0.2797 0.1368</size>
+                </image>
+                <text name="factsLabelMaker">
+                    <pos>0.6352 0.6526</pos>
+                    <size>0.1331 0.0211</size>
+                    <fontSize>0.0177</fontSize>
+                </text>
+                <text name="factsLabelYear">
+                    <pos>0.6352 0.7253</pos>
+                    <size>0.1331 0.0211</size>
+                    <fontSize>0.0177</fontSize>
+                </text>
+                <text name="factsLabelType">
+                    <pos>0.7818 0.6526</pos>
+                    <size>0.1331 0.0211</size>
+                    <fontSize>0.0177</fontSize>
+                </text>
+                <text name="factsLabelMedia">
+                    <pos>0.7818 0.7253</pos>
+                    <size>0.1331 0.0211</size>
+                    <fontSize>0.0177</fontSize>
+                </text>
+            </view>
+            <view name="gamelist">
+                <grid name="gameGrid">
+                    <itemSize>0.06 0.14</itemSize>
+                    <itemSpacing>0.016 0.026</itemSpacing>
+                </grid>
+                <image name="screenBack">
+                    <size>0.2931 0.36</size>
+                </image>
+                <video name="screenVideo">
+                    <maxSize>0.2322 0.3048</maxSize>
+                </video>
+                <image name="screenFrame">
+                    <size>0.2931 0.36</size>
+                </image>
+                <image name="infoPlayersChip">
+                    <size>0.0478 0.048</size>
+                </image>
+                <image name="infoPlayersIcon">
+                    <pos>0.5551 0.68</pos>
+                    <size>0.0119 0.0278</size>
+                </image>
+                <text name="infoPlayers">
+                    <pos>0.5707 0.68</pos>
+                    <size>0.024 0.048</size>
+                </text>
+                <image name="infoYearChip">
+                    <pos>0.6021 0.68</pos>
+                    <size>0.0571 0.048</size>
+                </image>
+                <image name="infoYearIcon">
+                    <pos>0.6072 0.68</pos>
+                    <size>0.0119 0.0278</size>
+                </image>
+                <datetime name="infoYear">
+                    <pos>0.6228 0.68</pos>
+                    <size>0.0333 0.048</size>
+                </datetime>
+                <image name="infoGenreChip">
+                    <pos>0.6634 0.68</pos>
+                    <size>0.2766 0.048</size>
+                </image>
+                <image name="infoGenreIcon">
+                    <pos>0.6686 0.68</pos>
+                    <size>0.0119 0.0278</size>
+                </image>
+                <text name="infoGenre">
+                    <pos>0.6841 0.68</pos>
+                    <size>0.2528 0.048</size>
                 </text>
             </view>
         </aspectRatio>
@@ -24810,6 +27444,954 @@
                 <text name="description">
                     <pos>0.5337 0.656</pos>
                     <size>0.3125 0.139</size>
+                </text>
+            </view>
+        </aspectRatio>
+    </variant>
+    <variant name="dotMatrixSplit">
+        <aspectRatio name="8:7">
+            <view name="system">
+                <image name="ledGlowL">
+                    <size>0.0788 0.84</size>
+                </image>
+                <image name="ledL">
+                    <size>0.0262 0.81</size>
+                </image>
+                <image name="ledGlowR">
+                    <size>0.0788 0.84</size>
+                </image>
+                <image name="ledR">
+                    <size>0.0262 0.81</size>
+                </image>
+                <grid name="systemGrid">
+                    <itemSize>0.0963 0.11</itemSize>
+                    <itemSpacing>0.0306 0.03</itemSpacing>
+                </grid>
+                <image name="bigIcon">
+                    <maxSize>0.2275 0.26</maxSize>
+                </image>
+                <image name="factsPanel">
+                    <size>0.33 0.1024</size>
+                </image>
+                <image name="facts">
+                    <pos>0.5489 0.685</pos>
+                    <size>0.2923 0.07</size>
+                </image>
+                <text name="factsLabelMaker">
+                    <pos>0.5489 0.6855</pos>
+                    <size>0.1391 0.0108</size>
+                    <fontSize>0.0091</fontSize>
+                </text>
+                <text name="factsLabelYear">
+                    <pos>0.5489 0.7227</pos>
+                    <size>0.1391 0.0108</size>
+                    <fontSize>0.0091</fontSize>
+                </text>
+                <text name="factsLabelType">
+                    <pos>0.7021 0.6855</pos>
+                    <size>0.1391 0.0108</size>
+                    <fontSize>0.0091</fontSize>
+                </text>
+                <text name="factsLabelMedia">
+                    <pos>0.7021 0.7227</pos>
+                    <size>0.1391 0.0108</size>
+                    <fontSize>0.0091</fontSize>
+                </text>
+            </view>
+            <view name="gamelist">
+                <image name="ledGlowL">
+                    <size>0.0788 0.84</size>
+                </image>
+                <image name="ledL">
+                    <size>0.0262 0.81</size>
+                </image>
+                <image name="ledGlowR">
+                    <size>0.0788 0.84</size>
+                </image>
+                <image name="ledR">
+                    <size>0.0262 0.81</size>
+                </image>
+                <grid name="gameGrid">
+                    <itemSize>0.105 0.12</itemSize>
+                    <itemSpacing>0.14 0.026</itemSpacing>
+                </grid>
+                <image name="screenBack">
+                    <pos>0.695 0.2192</pos>
+                    <size>0.33 0.1985</size>
+                </image>
+                <video name="screenVideo">
+                    <pos>0.695 0.2192</pos>
+                    <maxSize>0.2614 0.1681</maxSize>
+                </video>
+                <image name="screenFrame">
+                    <pos>0.695 0.2192</pos>
+                    <size>0.33 0.1985</size>
+                </image>
+                <image name="marqueeBack">
+                    <pos>0.695 0.3785</pos>
+                </image>
+                <image name="marquee">
+                    <pos>0.695 0.3785</pos>
+                </image>
+                <rating name="rating">
+                    <pos>0.53 0.4635</pos>
+                </rating>
+                <badges name="badges">
+                    <pos>0.86 0.4635</pos>
+                </badges>
+                <image name="infoPlayersChip">
+                    <pos>0.53 0.5185</pos>
+                    <size>0.0976 0.048</size>
+                </image>
+                <image name="infoPlayersIcon">
+                    <pos>0.5405 0.5185</pos>
+                    <size>0.0244 0.0278</size>
+                </image>
+                <text name="infoPlayers">
+                    <pos>0.5722 0.5185</pos>
+                    <size>0.0491 0.048</size>
+                </text>
+                <image name="infoYearChip">
+                    <pos>0.6363 0.5185</pos>
+                    <size>0.1165 0.048</size>
+                </image>
+                <image name="infoYearIcon">
+                    <pos>0.6468 0.5185</pos>
+                    <size>0.0244 0.0278</size>
+                </image>
+                <datetime name="infoYear">
+                    <pos>0.6786 0.5185</pos>
+                    <size>0.068 0.048</size>
+                </datetime>
+                <image name="infoGenreChip">
+                    <pos>0.7616 0.5185</pos>
+                    <size>0.0984 0.048</size>
+                </image>
+                <image name="infoGenreIcon">
+                    <pos>0.7721 0.5185</pos>
+                    <size>0.0244 0.0278</size>
+                </image>
+                <text name="infoGenre">
+                    <pos>0.8038 0.5185</pos>
+                    <size>0.0499 0.048</size>
+                </text>
+                <text name="developer">
+                    <pos>0.53 0.5685</pos>
+                </text>
+                <text name="description">
+                    <pos>0.53 0.6035</pos>
+                    <size>0.33 0.2565</size>
+                </text>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <view name="system">
+                <image name="ledGlowL">
+                    <size>0.09 0.84</size>
+                </image>
+                <image name="ledL">
+                    <size>0.03 0.81</size>
+                </image>
+                <image name="ledGlowR">
+                    <size>0.09 0.84</size>
+                </image>
+                <image name="ledR">
+                    <size>0.03 0.81</size>
+                </image>
+                <grid name="systemGrid">
+                    <itemSize>0.11 0.11</itemSize>
+                    <itemSpacing>0.13 0.03</itemSpacing>
+                </grid>
+                <image name="bigIcon">
+                    <maxSize>0.231 0.231</maxSize>
+                </image>
+                <image name="factsPanel">
+                    <size>0.33 0.0896</size>
+                </image>
+                <image name="facts">
+                    <pos>0.5489 0.6894</pos>
+                    <size>0.2923 0.0613</size>
+                </image>
+                <text name="factsLabelMaker">
+                    <pos>0.5489 0.6898</pos>
+                    <size>0.1391 0.0094</size>
+                    <fontSize>0.0079</fontSize>
+                </text>
+                <text name="factsLabelYear">
+                    <pos>0.5489 0.7224</pos>
+                    <size>0.1391 0.0094</size>
+                    <fontSize>0.0079</fontSize>
+                </text>
+                <text name="factsLabelType">
+                    <pos>0.7021 0.6898</pos>
+                    <size>0.1391 0.0094</size>
+                    <fontSize>0.0079</fontSize>
+                </text>
+                <text name="factsLabelMedia">
+                    <pos>0.7021 0.7224</pos>
+                    <size>0.1391 0.0094</size>
+                    <fontSize>0.0079</fontSize>
+                </text>
+            </view>
+            <view name="gamelist">
+                <image name="ledGlowL">
+                    <size>0.09 0.84</size>
+                </image>
+                <image name="ledL">
+                    <size>0.03 0.81</size>
+                </image>
+                <image name="ledGlowR">
+                    <size>0.09 0.84</size>
+                </image>
+                <image name="ledR">
+                    <size>0.03 0.81</size>
+                </image>
+                <grid name="gameGrid">
+                    <itemSize>0.12 0.12</itemSize>
+                    <itemSpacing>0.11 0.026</itemSpacing>
+                </grid>
+                <image name="screenBack">
+                    <pos>0.695 0.2068</pos>
+                    <size>0.33 0.1737</size>
+                </image>
+                <video name="screenVideo">
+                    <pos>0.695 0.2068</pos>
+                    <maxSize>0.2614 0.1471</maxSize>
+                </video>
+                <image name="screenFrame">
+                    <pos>0.695 0.2068</pos>
+                    <size>0.33 0.1737</size>
+                </image>
+                <image name="marqueeBack">
+                    <pos>0.695 0.3537</pos>
+                </image>
+                <image name="marquee">
+                    <pos>0.695 0.3537</pos>
+                </image>
+                <rating name="rating">
+                    <pos>0.53 0.4387</pos>
+                </rating>
+                <badges name="badges">
+                    <pos>0.86 0.4387</pos>
+                </badges>
+                <image name="infoPlayersChip">
+                    <pos>0.53 0.4937</pos>
+                    <size>0.1115 0.048</size>
+                </image>
+                <image name="infoPlayersIcon">
+                    <pos>0.542 0.4937</pos>
+                    <size>0.0278 0.0278</size>
+                </image>
+                <text name="infoPlayers">
+                    <pos>0.5782 0.4937</pos>
+                    <size>0.0561 0.048</size>
+                </text>
+                <image name="infoYearChip">
+                    <pos>0.6515 0.4937</pos>
+                    <size>0.1331 0.048</size>
+                </image>
+                <image name="infoYearIcon">
+                    <pos>0.6635 0.4937</pos>
+                    <size>0.0278 0.0278</size>
+                </image>
+                <datetime name="infoYear">
+                    <pos>0.6998 0.4937</pos>
+                    <size>0.0777 0.048</size>
+                </datetime>
+                <image name="infoGenreChip">
+                    <pos>0.7947 0.4937</pos>
+                    <size>0.1058 0.048</size>
+                </image>
+                <image name="infoGenreIcon">
+                    <pos>0.8067 0.4937</pos>
+                    <size>0.0278 0.0278</size>
+                </image>
+                <text name="infoGenre">
+                    <pos>0.8429 0.4937</pos>
+                    <size>0.0504 0.048</size>
+                </text>
+                <text name="developer">
+                    <pos>0.53 0.5437</pos>
+                </text>
+                <text name="description">
+                    <pos>0.53 0.5787</pos>
+                    <size>0.33 0.2813</size>
+                </text>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="5:4">
+            <view name="system">
+                <image name="ledGlowL">
+                    <size>0.072 0.84</size>
+                </image>
+                <image name="ledL">
+                    <size>0.024 0.81</size>
+                </image>
+                <image name="ledGlowR">
+                    <size>0.072 0.84</size>
+                </image>
+                <image name="ledR">
+                    <size>0.024 0.81</size>
+                </image>
+                <grid name="systemGrid">
+                    <itemSize>0.088 0.11</itemSize>
+                    <itemSpacing>0.043 0.03</itemSpacing>
+                </grid>
+                <image name="bigIcon">
+                    <maxSize>0.208 0.26</maxSize>
+                </image>
+                <image name="factsPanel">
+                    <size>0.33 0.112</size>
+                </image>
+                <image name="facts">
+                    <pos>0.5489 0.6817</pos>
+                    <size>0.2923 0.0766</size>
+                </image>
+                <text name="factsLabelMaker">
+                    <pos>0.5489 0.6823</pos>
+                    <size>0.1391 0.0118</size>
+                    <fontSize>0.0099</fontSize>
+                </text>
+                <text name="factsLabelYear">
+                    <pos>0.5489 0.7229</pos>
+                    <size>0.1391 0.0118</size>
+                    <fontSize>0.0099</fontSize>
+                </text>
+                <text name="factsLabelType">
+                    <pos>0.7021 0.6823</pos>
+                    <size>0.1391 0.0118</size>
+                    <fontSize>0.0099</fontSize>
+                </text>
+                <text name="factsLabelMedia">
+                    <pos>0.7021 0.7229</pos>
+                    <size>0.1391 0.0118</size>
+                    <fontSize>0.0099</fontSize>
+                </text>
+            </view>
+            <view name="gamelist">
+                <image name="ledGlowL">
+                    <size>0.072 0.84</size>
+                </image>
+                <image name="ledL">
+                    <size>0.024 0.81</size>
+                </image>
+                <image name="ledGlowR">
+                    <size>0.072 0.84</size>
+                </image>
+                <image name="ledR">
+                    <size>0.024 0.81</size>
+                </image>
+                <grid name="gameGrid">
+                    <itemSize>0.096 0.12</itemSize>
+                    <itemSpacing>0.031 0.026</itemSpacing>
+                </grid>
+                <image name="screenBack">
+                    <pos>0.695 0.2286</pos>
+                    <size>0.33 0.2171</size>
+                </image>
+                <video name="screenVideo">
+                    <pos>0.695 0.2286</pos>
+                    <maxSize>0.2614 0.1838</maxSize>
+                </video>
+                <image name="screenFrame">
+                    <pos>0.695 0.2286</pos>
+                    <size>0.33 0.2171</size>
+                </image>
+                <image name="marqueeBack">
+                    <pos>0.695 0.3971</pos>
+                </image>
+                <image name="marquee">
+                    <pos>0.695 0.3971</pos>
+                </image>
+                <rating name="rating">
+                    <pos>0.53 0.4821</pos>
+                </rating>
+                <badges name="badges">
+                    <pos>0.86 0.4821</pos>
+                </badges>
+                <image name="infoPlayersChip">
+                    <pos>0.53 0.5371</pos>
+                    <size>0.0892 0.048</size>
+                </image>
+                <image name="infoPlayersIcon">
+                    <pos>0.5396 0.5371</pos>
+                    <size>0.0223 0.0278</size>
+                </image>
+                <text name="infoPlayers">
+                    <pos>0.5686 0.5371</pos>
+                    <size>0.0449 0.048</size>
+                </text>
+                <image name="infoYearChip">
+                    <pos>0.6272 0.5371</pos>
+                    <size>0.1065 0.048</size>
+                </image>
+                <image name="infoYearIcon">
+                    <pos>0.6368 0.5371</pos>
+                    <size>0.0223 0.0278</size>
+                </image>
+                <datetime name="infoYear">
+                    <pos>0.6658 0.5371</pos>
+                    <size>0.0622 0.048</size>
+                </datetime>
+                <image name="infoGenreChip">
+                    <pos>0.7417 0.5371</pos>
+                    <size>0.1183 0.048</size>
+                </image>
+                <image name="infoGenreIcon">
+                    <pos>0.7513 0.5371</pos>
+                    <size>0.0223 0.0278</size>
+                </image>
+                <text name="infoGenre">
+                    <pos>0.7803 0.5371</pos>
+                    <size>0.0739 0.048</size>
+                </text>
+                <text name="developer">
+                    <pos>0.53 0.5871</pos>
+                </text>
+                <text name="description">
+                    <pos>0.53 0.6221</pos>
+                    <size>0.33 0.2379</size>
+                </text>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <view name="system">
+                <image name="ledGlowL">
+                    <size>0.0675 0.84</size>
+                </image>
+                <image name="ledL">
+                    <size>0.0225 0.81</size>
+                </image>
+                <image name="ledGlowR">
+                    <size>0.0675 0.84</size>
+                </image>
+                <image name="ledR">
+                    <size>0.0225 0.81</size>
+                </image>
+                <grid name="systemGrid">
+                    <itemSize>0.0825 0.11</itemSize>
+                    <itemSpacing>0.0512 0.03</itemSpacing>
+                </grid>
+                <image name="bigIcon">
+                    <maxSize>0.195 0.26</maxSize>
+                </image>
+                <image name="factsPanel">
+                    <size>0.33 0.1194</size>
+                </image>
+                <image name="facts">
+                    <pos>0.5489 0.6791</pos>
+                    <size>0.2923 0.0817</size>
+                </image>
+                <text name="factsLabelMaker">
+                    <pos>0.5489 0.6798</pos>
+                    <size>0.1391 0.0126</size>
+                    <fontSize>0.0106</fontSize>
+                </text>
+                <text name="factsLabelYear">
+                    <pos>0.5489 0.7231</pos>
+                    <size>0.1391 0.0126</size>
+                    <fontSize>0.0106</fontSize>
+                </text>
+                <text name="factsLabelType">
+                    <pos>0.7021 0.6798</pos>
+                    <size>0.1391 0.0126</size>
+                    <fontSize>0.0106</fontSize>
+                </text>
+                <text name="factsLabelMedia">
+                    <pos>0.7021 0.7231</pos>
+                    <size>0.1391 0.0126</size>
+                    <fontSize>0.0106</fontSize>
+                </text>
+            </view>
+            <view name="gamelist">
+                <image name="ledGlowL">
+                    <size>0.0675 0.84</size>
+                </image>
+                <image name="ledL">
+                    <size>0.0225 0.81</size>
+                </image>
+                <image name="ledGlowR">
+                    <size>0.0675 0.84</size>
+                </image>
+                <image name="ledR">
+                    <size>0.0225 0.81</size>
+                </image>
+                <grid name="gameGrid">
+                    <itemSize>0.09 0.12</itemSize>
+                    <itemSpacing>0.04 0.026</itemSpacing>
+                </grid>
+                <image name="screenBack">
+                    <pos>0.695 0.2358</pos>
+                    <size>0.33 0.2316</size>
+                </image>
+                <video name="screenVideo">
+                    <pos>0.695 0.2358</pos>
+                    <maxSize>0.2614 0.1961</maxSize>
+                </video>
+                <image name="screenFrame">
+                    <pos>0.695 0.2358</pos>
+                    <size>0.33 0.2316</size>
+                </image>
+                <image name="marqueeBack">
+                    <pos>0.695 0.4116</pos>
+                </image>
+                <image name="marquee">
+                    <pos>0.695 0.4116</pos>
+                </image>
+                <rating name="rating">
+                    <pos>0.53 0.4966</pos>
+                </rating>
+                <badges name="badges">
+                    <pos>0.86 0.4966</pos>
+                </badges>
+                <image name="infoPlayersChip">
+                    <pos>0.53 0.5516</pos>
+                    <size>0.0837 0.048</size>
+                </image>
+                <image name="infoPlayersIcon">
+                    <pos>0.539 0.5516</pos>
+                    <size>0.0209 0.0278</size>
+                </image>
+                <text name="infoPlayers">
+                    <pos>0.5662 0.5516</pos>
+                    <size>0.0421 0.048</size>
+                </text>
+                <image name="infoYearChip">
+                    <pos>0.6212 0.5516</pos>
+                    <size>0.0999 0.048</size>
+                </image>
+                <image name="infoYearIcon">
+                    <pos>0.6302 0.5516</pos>
+                    <size>0.0209 0.0278</size>
+                </image>
+                <datetime name="infoYear">
+                    <pos>0.6573 0.5516</pos>
+                    <size>0.0583 0.048</size>
+                </datetime>
+                <image name="infoGenreChip">
+                    <pos>0.7285 0.5516</pos>
+                    <size>0.1315 0.048</size>
+                </image>
+                <image name="infoGenreIcon">
+                    <pos>0.7375 0.5516</pos>
+                    <size>0.0209 0.0278</size>
+                </image>
+                <text name="infoGenre">
+                    <pos>0.7647 0.5516</pos>
+                    <size>0.0899 0.048</size>
+                </text>
+                <text name="developer">
+                    <pos>0.53 0.6016</pos>
+                </text>
+                <text name="description">
+                    <pos>0.53 0.6366</pos>
+                    <size>0.33 0.2234</size>
+                </text>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="16:10">
+            <view name="system">
+                <image name="ledGlowL">
+                    <size>0.0562 0.84</size>
+                </image>
+                <image name="ledL">
+                    <size>0.0187 0.81</size>
+                </image>
+                <image name="ledGlowR">
+                    <size>0.0562 0.84</size>
+                </image>
+                <image name="ledR">
+                    <size>0.0187 0.81</size>
+                </image>
+                <grid name="systemGrid">
+                    <itemSize>0.0687 0.11</itemSize>
+                    <itemSpacing>0.025 0.03</itemSpacing>
+                </grid>
+                <image name="bigIcon">
+                    <maxSize>0.1625 0.26</maxSize>
+                </image>
+                <image name="factsPanel">
+                    <size>0.33 0.1433</size>
+                </image>
+                <image name="facts">
+                    <pos>0.5489 0.671</pos>
+                    <size>0.2923 0.0981</size>
+                </image>
+                <text name="factsLabelMaker">
+                    <pos>0.5489 0.6717</pos>
+                    <size>0.1391 0.0151</size>
+                    <fontSize>0.0127</fontSize>
+                </text>
+                <text name="factsLabelYear">
+                    <pos>0.5489 0.7238</pos>
+                    <size>0.1391 0.0151</size>
+                    <fontSize>0.0127</fontSize>
+                </text>
+                <text name="factsLabelType">
+                    <pos>0.7021 0.6717</pos>
+                    <size>0.1391 0.0151</size>
+                    <fontSize>0.0127</fontSize>
+                </text>
+                <text name="factsLabelMedia">
+                    <pos>0.7021 0.7238</pos>
+                    <size>0.1391 0.0151</size>
+                    <fontSize>0.0127</fontSize>
+                </text>
+            </view>
+            <view name="gamelist">
+                <image name="ledGlowL">
+                    <size>0.0562 0.84</size>
+                </image>
+                <image name="ledL">
+                    <size>0.0187 0.81</size>
+                </image>
+                <image name="ledGlowR">
+                    <size>0.0562 0.84</size>
+                </image>
+                <image name="ledR">
+                    <size>0.0187 0.81</size>
+                </image>
+                <grid name="gameGrid">
+                    <itemSize>0.075 0.12</itemSize>
+                    <itemSpacing>0.0167 0.026</itemSpacing>
+                </grid>
+                <image name="screenBack">
+                    <pos>0.695 0.2589</pos>
+                    <size>0.33 0.2779</size>
+                </image>
+                <video name="screenVideo">
+                    <pos>0.695 0.2589</pos>
+                    <maxSize>0.2614 0.2353</maxSize>
+                </video>
+                <image name="screenFrame">
+                    <pos>0.695 0.2589</pos>
+                    <size>0.33 0.2779</size>
+                </image>
+                <image name="marqueeBack">
+                    <pos>0.695 0.4579</pos>
+                </image>
+                <image name="marquee">
+                    <pos>0.695 0.4579</pos>
+                </image>
+                <rating name="rating">
+                    <pos>0.53 0.5429</pos>
+                </rating>
+                <badges name="badges">
+                    <pos>0.86 0.5429</pos>
+                </badges>
+                <image name="infoPlayersChip">
+                    <pos>0.53 0.5979</pos>
+                    <size>0.0697 0.048</size>
+                </image>
+                <image name="infoPlayersIcon">
+                    <pos>0.5375 0.5979</pos>
+                    <size>0.0174 0.0278</size>
+                </image>
+                <text name="infoPlayers">
+                    <pos>0.5602 0.5979</pos>
+                    <size>0.0351 0.048</size>
+                </text>
+                <image name="infoYearChip">
+                    <pos>0.606 0.5979</pos>
+                    <size>0.0832 0.048</size>
+                </image>
+                <image name="infoYearIcon">
+                    <pos>0.6135 0.5979</pos>
+                    <size>0.0174 0.0278</size>
+                </image>
+                <datetime name="infoYear">
+                    <pos>0.6361 0.5979</pos>
+                    <size>0.0486 0.048</size>
+                </datetime>
+                <image name="infoGenreChip">
+                    <pos>0.6954 0.5979</pos>
+                    <size>0.1646 0.048</size>
+                </image>
+                <image name="infoGenreIcon">
+                    <pos>0.7029 0.5979</pos>
+                    <size>0.0174 0.0278</size>
+                </image>
+                <text name="infoGenre">
+                    <pos>0.7256 0.5979</pos>
+                    <size>0.1299 0.048</size>
+                </text>
+                <text name="developer">
+                    <pos>0.53 0.6479</pos>
+                </text>
+                <text name="description">
+                    <pos>0.53 0.6829</pos>
+                    <size>0.33 0.1771</size>
+                </text>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="19.5:9">
+            <view name="system">
+                <image name="ledGlowL">
+                    <size>0.0415 0.84</size>
+                </image>
+                <image name="ledL">
+                    <size>0.0138 0.81</size>
+                </image>
+                <image name="ledGlowR">
+                    <size>0.0415 0.84</size>
+                </image>
+                <image name="ledR">
+                    <size>0.0138 0.81</size>
+                </image>
+                <grid name="systemGrid">
+                    <itemSize>0.0508 0.11</itemSize>
+                    <itemSpacing>0.024 0.03</itemSpacing>
+                </grid>
+                <image name="bigIcon">
+                    <maxSize>0.12 0.26</maxSize>
+                </image>
+                <image name="factsPanel">
+                    <size>0.33 0.1941</size>
+                </image>
+                <image name="facts">
+                    <pos>0.5489 0.6536</pos>
+                    <size>0.2923 0.1328</size>
+                </image>
+                <text name="factsLabelMaker">
+                    <pos>0.5489 0.6546</pos>
+                    <size>0.1391 0.0204</size>
+                    <fontSize>0.0172</fontSize>
+                </text>
+                <text name="factsLabelYear">
+                    <pos>0.5489 0.7251</pos>
+                    <size>0.1391 0.0204</size>
+                    <fontSize>0.0172</fontSize>
+                </text>
+                <text name="factsLabelType">
+                    <pos>0.7021 0.6546</pos>
+                    <size>0.1391 0.0204</size>
+                    <fontSize>0.0172</fontSize>
+                </text>
+                <text name="factsLabelMedia">
+                    <pos>0.7021 0.7251</pos>
+                    <size>0.1391 0.0204</size>
+                    <fontSize>0.0172</fontSize>
+                </text>
+            </view>
+            <view name="gamelist">
+                <image name="ledGlowL">
+                    <size>0.0415 0.84</size>
+                </image>
+                <image name="ledL">
+                    <size>0.0138 0.81</size>
+                </image>
+                <image name="ledGlowR">
+                    <size>0.0415 0.84</size>
+                </image>
+                <image name="ledR">
+                    <size>0.0138 0.81</size>
+                </image>
+                <grid name="gameGrid">
+                    <itemSize>0.0554 0.12</itemSize>
+                    <itemSpacing>0.0183 0.026</itemSpacing>
+                </grid>
+                <image name="screenBack">
+                    <pos>0.695 0.3</pos>
+                    <size>0.3157 0.36</size>
+                </image>
+                <video name="screenVideo">
+                    <pos>0.695 0.3</pos>
+                    <maxSize>0.2501 0.3048</maxSize>
+                </video>
+                <image name="screenFrame">
+                    <pos>0.695 0.3</pos>
+                    <size>0.3157 0.36</size>
+                </image>
+                <image name="marqueeBack">
+                    <pos>0.695 0.54</pos>
+                </image>
+                <image name="marquee">
+                    <pos>0.695 0.54</pos>
+                </image>
+                <rating name="rating">
+                    <pos>0.53 0.625</pos>
+                </rating>
+                <badges name="badges">
+                    <pos>0.86 0.625</pos>
+                </badges>
+                <image name="infoPlayersChip">
+                    <pos>0.53 0.68</pos>
+                    <size>0.0515 0.048</size>
+                </image>
+                <image name="infoPlayersIcon">
+                    <pos>0.5355 0.68</pos>
+                    <size>0.0128 0.0278</size>
+                </image>
+                <text name="infoPlayers">
+                    <pos>0.5523 0.68</pos>
+                    <size>0.0259 0.048</size>
+                </text>
+                <image name="infoYearChip">
+                    <pos>0.5861 0.68</pos>
+                    <size>0.0614 0.048</size>
+                </image>
+                <image name="infoYearIcon">
+                    <pos>0.5916 0.68</pos>
+                    <size>0.0128 0.0278</size>
+                </image>
+                <datetime name="infoYear">
+                    <pos>0.6084 0.68</pos>
+                    <size>0.0359 0.048</size>
+                </datetime>
+                <image name="infoGenreChip">
+                    <pos>0.6522 0.68</pos>
+                    <size>0.2078 0.048</size>
+                </image>
+                <image name="infoGenreIcon">
+                    <pos>0.6577 0.68</pos>
+                    <size>0.0128 0.0278</size>
+                </image>
+                <text name="infoGenre">
+                    <pos>0.6744 0.68</pos>
+                    <size>0.1823 0.048</size>
+                </text>
+                <text name="developer">
+                    <pos>0.53 0.73</pos>
+                </text>
+                <text name="description">
+                    <pos>0.53 0.765</pos>
+                    <size>0.33 0.095</size>
+                </text>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="21:9">
+            <view name="system">
+                <image name="ledGlowL">
+                    <size>0.0386 0.84</size>
+                </image>
+                <image name="ledL">
+                    <size>0.0129 0.81</size>
+                </image>
+                <image name="ledGlowR">
+                    <size>0.0386 0.84</size>
+                </image>
+                <image name="ledR">
+                    <size>0.0129 0.81</size>
+                </image>
+                <grid name="systemGrid">
+                    <itemSize>0.0471 0.11</itemSize>
+                    <itemSpacing>0.0134 0.03</itemSpacing>
+                </grid>
+                <image name="bigIcon">
+                    <maxSize>0.1114 0.26</maxSize>
+                </image>
+                <image name="factsPanel">
+                    <pos>0.5371 0.72</pos>
+                    <size>0.3158 0.2</size>
+                </image>
+                <image name="facts">
+                    <pos>0.5552 0.6516</pos>
+                    <size>0.2797 0.1368</size>
+                </image>
+                <text name="factsLabelMaker">
+                    <pos>0.5552 0.6526</pos>
+                    <size>0.1331 0.0211</size>
+                    <fontSize>0.0177</fontSize>
+                </text>
+                <text name="factsLabelYear">
+                    <pos>0.5552 0.7253</pos>
+                    <size>0.1331 0.0211</size>
+                    <fontSize>0.0177</fontSize>
+                </text>
+                <text name="factsLabelType">
+                    <pos>0.7018 0.6526</pos>
+                    <size>0.1331 0.0211</size>
+                    <fontSize>0.0177</fontSize>
+                </text>
+                <text name="factsLabelMedia">
+                    <pos>0.7018 0.7253</pos>
+                    <size>0.1331 0.0211</size>
+                    <fontSize>0.0177</fontSize>
+                </text>
+            </view>
+            <view name="gamelist">
+                <image name="ledGlowL">
+                    <size>0.0386 0.84</size>
+                </image>
+                <image name="ledL">
+                    <size>0.0129 0.81</size>
+                </image>
+                <image name="ledGlowR">
+                    <size>0.0386 0.84</size>
+                </image>
+                <image name="ledR">
+                    <size>0.0129 0.81</size>
+                </image>
+                <grid name="gameGrid">
+                    <itemSize>0.0514 0.12</itemSize>
+                    <itemSpacing>0.0232 0.026</itemSpacing>
+                </grid>
+                <image name="screenBack">
+                    <pos>0.695 0.3</pos>
+                    <size>0.2931 0.36</size>
+                </image>
+                <video name="screenVideo">
+                    <pos>0.695 0.3</pos>
+                    <maxSize>0.2322 0.3048</maxSize>
+                </video>
+                <image name="screenFrame">
+                    <pos>0.695 0.3</pos>
+                    <size>0.2931 0.36</size>
+                </image>
+                <image name="marqueeBack">
+                    <pos>0.695 0.54</pos>
+                </image>
+                <image name="marquee">
+                    <pos>0.695 0.54</pos>
+                </image>
+                <rating name="rating">
+                    <pos>0.53 0.625</pos>
+                </rating>
+                <badges name="badges">
+                    <pos>0.86 0.625</pos>
+                </badges>
+                <image name="infoPlayersChip">
+                    <pos>0.53 0.68</pos>
+                    <size>0.0478 0.048</size>
+                </image>
+                <image name="infoPlayersIcon">
+                    <pos>0.5351 0.68</pos>
+                    <size>0.0119 0.0278</size>
+                </image>
+                <text name="infoPlayers">
+                    <pos>0.5507 0.68</pos>
+                    <size>0.024 0.048</size>
+                </text>
+                <image name="infoYearChip">
+                    <pos>0.5821 0.68</pos>
+                    <size>0.0571 0.048</size>
+                </image>
+                <image name="infoYearIcon">
+                    <pos>0.5872 0.68</pos>
+                    <size>0.0119 0.0278</size>
+                </image>
+                <datetime name="infoYear">
+                    <pos>0.6028 0.68</pos>
+                    <size>0.0333 0.048</size>
+                </datetime>
+                <image name="infoGenreChip">
+                    <pos>0.6434 0.68</pos>
+                    <size>0.2166 0.048</size>
+                </image>
+                <image name="infoGenreIcon">
+                    <pos>0.6486 0.68</pos>
+                    <size>0.0119 0.0278</size>
+                </image>
+                <text name="infoGenre">
+                    <pos>0.6641 0.68</pos>
+                    <size>0.1928 0.048</size>
+                </text>
+                <text name="developer">
+                    <pos>0.53 0.73</pos>
+                </text>
+                <text name="description">
+                    <pos>0.53 0.765</pos>
+                    <size>0.33 0.095</size>
                 </text>
             </view>
         </aspectRatio>

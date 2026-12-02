@@ -121,6 +121,18 @@
             </text>
         </view>
     </variant>
+    <variant name="memoryCardSplit">
+        <view name="system">
+            <text name="systemName">
+                <text>${langFavorites}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langFavorites}</text>
+            </text>
+        </view>
+    </variant>
     <variant name="cube">
         <view name="system">
             <text name="systemName">
@@ -241,6 +253,18 @@
             </text>
         </view>
     </variant>
+    <variant name="cubeSplit">
+        <view name="system">
+            <text name="systemName">
+                <text>${langFavorites}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langFavorites}</text>
+            </text>
+        </view>
+    </variant>
     <variant name="dotMatrix">
         <view name="system">
             <text name="systemName">
@@ -340,6 +364,18 @@
         </view>
     </variant>
     <variant name="dotMatrixDetails">
+        <view name="system">
+            <text name="systemName">
+                <text>${langFavorites}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="topLabel">
+                <text>${langFavorites}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="dotMatrixSplit">
         <view name="system">
             <text name="systemName">
                 <text>${langFavorites}</text>

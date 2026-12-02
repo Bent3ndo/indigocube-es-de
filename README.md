@@ -5,7 +5,7 @@ and glowing LED dot-matrix read-outs. It is built on Pocket Pop's structure, and
 
 ## Layouts (Theme variant)
 
-There are three families, each with the same ten layouts drawn in its own style:
+There are three families, each with the same eleven layouts drawn in its own style:
 - **Memory Card:** a glass-tile system grid, with purple info bars.
 - **Cube:** a system carousel inside the iridescent glass cube, with glass bevels.
 - **Dot Matrix:** LED columns, LED panels and dot-matrix lettering.
@@ -22,6 +22,7 @@ There are three families, each with the same ten layouts drawn in its own style:
 | List + Cover | Cover with details beside it (falls back to Basic List with no covers) |
 | List + MixImage | Large mix image with details (falls back to Basic List with no mix images) |
 | Details | Screenshot, marquee, year / last played / genre, blurb box, rating |
+| Grid + Details | System tiles with console facts; game tiles with video (or screenshot), the marquee as a divider, rating, details and description |
 
 ## Colour schemes (the GameCube colourways)
 
@@ -41,11 +42,19 @@ Layouts that need artwork a system lacks switch to a simpler layout automaticall
 
 ## Screen frames
 
-Each system has its own glass frame (art/frames/<system>.png) shaped like its screenshots.
+Each system has its own glass frame (art/frames/<system>.png) shaped like its screenshots: 8:7 for the SNES, 3:2 for the
+Game Boy Advance, 16:9 for the PSP, a tall frame for the DS and so on, 4:3 for anything not listed, and 16:9 for collections
+(All Games, Favourites, custom ones), which mix systems. Screenshots and videos sit between a dark backing and the glass
+frame, so a picture slightly larger than the window is hidden under the bevel. The screenshot size for each shape is set by the small files in screens/, which theme.xml loads for the current
+system. To change a system's shape, edit ASPECT in tools_source/frames.py, then run frames.py, to_webp.py and
+gen_theme.py.
 
 ## Game cases
 
-In the List + Cover layouts the box art sits in a clear glass game case shaped for each system.
+In the List + Cover layouts the box art sits in a clear glass game case shaped for each system: a keep case for
+GameCube, Wii, PS2 and Xbox, a Blu-ray case for PS3/PS4/Xbox One, a jewel case for PlayStation, Saturn and Dreamcast,
+a landscape box for N64, and a portrait cardboard box for cartridge systems (European box shapes where regions differ).
+The shapes are listed in ASPECT in tools_source/cases.py.
 
 ## Languages
 
@@ -53,7 +62,7 @@ The theme's own text follows ES-DE's language setting: English, German, French, 
 (Portugal and Brazil), Catalan, Swedish, Polish, Czech, Romanian, Croatian, Bosnian, Serbian, Russian, Vietnamese,
 Arabic, Japanese, Korean and Chinese (simplified and traditional). The translations are in languages.xml and
 tools_source/languages.py. Indigo Cube Sans covers Western and Central European letters; other scripts use ES-DE's
-built-in fallback fonts. The console facts values (maker, type, media) stay in English. This one aspect has been assisted by AI to help ensure languages are consistent and accurate. Please report any issues where if you are aware of language issues.
+built-in fallback fonts. The console facts values (maker, type, media) stay in English.
 
 ## Editing
 

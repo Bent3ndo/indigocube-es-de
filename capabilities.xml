@@ -125,6 +125,10 @@
         <label>Memory Card: Details (Screenshot, Marquee, Blurb, Rating)</label>
         <selectable>true</selectable>
     </variant>
+    <variant name="memoryCardSplit">
+        <label>Memory Card: Grid + Details (Console Info, Video, Marquee)</label>
+        <selectable>true</selectable>
+    </variant>
     <variant name="cube">
         <label>Cube: Game Play (Marquee + Blurb)</label>
         <selectable>true</selectable>
@@ -179,6 +183,10 @@
         <label>Cube: Details (Screenshot, Marquee, Blurb, Rating)</label>
         <selectable>true</selectable>
     </variant>
+    <variant name="cubeSplit">
+        <label>Cube: Grid + Details (Console Info, Video, Marquee)</label>
+        <selectable>true</selectable>
+    </variant>
     <variant name="dotMatrix">
         <label>Dot Matrix: LED Screen</label>
         <selectable>true</selectable>
@@ -231,6 +239,10 @@
     </variant>
     <variant name="dotMatrixDetails">
         <label>Dot Matrix: Details (Screenshot, Marquee, Blurb, Rating)</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="dotMatrixSplit">
+        <label>Dot Matrix: Grid + Details (Console Info, Video, Marquee)</label>
         <selectable>true</selectable>
     </variant>
 </themeCapabilities>
