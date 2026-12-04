@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- screen media size for systems with a 1.1111:1 screen -->
 <theme>
+    <variant name="memoryCardScreenshot">
+        <view name="gamelist">
+            <image name="screenImage">
+                <maxSize>0.2011 0.3217</maxSize>
+            </image>
+        </view>
+        <aspectRatio name="8:7">
+            <view name="gamelist">
+                <image name="screenImage">
+                    <maxSize>0.2179 0.2241</maxSize>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <view name="gamelist">
+                <image name="screenImage">
+                    <maxSize>0.2179 0.1961</maxSize>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="5:4">
+            <view name="gamelist">
+                <image name="screenImage">
+                    <maxSize>0.2179 0.2451</maxSize>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <view name="gamelist">
+                <image name="screenImage">
+                    <maxSize>0.2179 0.2614</maxSize>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="16:10">
+            <view name="gamelist">
+                <image name="screenImage">
+                    <maxSize>0.2179 0.3137</maxSize>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="19.5:9">
+            <view name="gamelist">
+                <image name="screenImage">
+                    <maxSize>0.165 0.3217</maxSize>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="21:9">
+            <view name="gamelist">
+                <image name="screenImage">
+                    <maxSize>0.1532 0.3217</maxSize>
+                </image>
+            </view>
+        </aspectRatio>
+    </variant>
     <variant name="memoryCardVideo">
         <view name="gamelist">
             <video name="screenVideo">
@@ -62,62 +118,6 @@
                     <maxSize>0.1532 0.3217</maxSize>
                     <imageMaxSize>0.1532 0.3217</imageMaxSize>
                 </video>
-            </view>
-        </aspectRatio>
-    </variant>
-    <variant name="memoryCardScreenshot">
-        <view name="gamelist">
-            <image name="screenImage">
-                <maxSize>0.2011 0.3217</maxSize>
-            </image>
-        </view>
-        <aspectRatio name="8:7">
-            <view name="gamelist">
-                <image name="screenImage">
-                    <maxSize>0.2179 0.2241</maxSize>
-                </image>
-            </view>
-        </aspectRatio>
-        <aspectRatio name="1:1">
-            <view name="gamelist">
-                <image name="screenImage">
-                    <maxSize>0.2179 0.1961</maxSize>
-                </image>
-            </view>
-        </aspectRatio>
-        <aspectRatio name="5:4">
-            <view name="gamelist">
-                <image name="screenImage">
-                    <maxSize>0.2179 0.2451</maxSize>
-                </image>
-            </view>
-        </aspectRatio>
-        <aspectRatio name="4:3">
-            <view name="gamelist">
-                <image name="screenImage">
-                    <maxSize>0.2179 0.2614</maxSize>
-                </image>
-            </view>
-        </aspectRatio>
-        <aspectRatio name="16:10">
-            <view name="gamelist">
-                <image name="screenImage">
-                    <maxSize>0.2179 0.3137</maxSize>
-                </image>
-            </view>
-        </aspectRatio>
-        <aspectRatio name="19.5:9">
-            <view name="gamelist">
-                <image name="screenImage">
-                    <maxSize>0.165 0.3217</maxSize>
-                </image>
-            </view>
-        </aspectRatio>
-        <aspectRatio name="21:9">
-            <view name="gamelist">
-                <image name="screenImage">
-                    <maxSize>0.1532 0.3217</maxSize>
-                </image>
             </view>
         </aspectRatio>
     </variant>
@@ -297,6 +297,62 @@
             </view>
         </aspectRatio>
     </variant>
+    <variant name="cubeScreenshot">
+        <view name="gamelist">
+            <image name="screenImage">
+                <maxSize>0.2011 0.3217</maxSize>
+            </image>
+        </view>
+        <aspectRatio name="8:7">
+            <view name="gamelist">
+                <image name="screenImage">
+                    <maxSize>0.2179 0.2241</maxSize>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <view name="gamelist">
+                <image name="screenImage">
+                    <maxSize>0.2179 0.1961</maxSize>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="5:4">
+            <view name="gamelist">
+                <image name="screenImage">
+                    <maxSize>0.2179 0.2451</maxSize>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <view name="gamelist">
+                <image name="screenImage">
+                    <maxSize>0.2179 0.2614</maxSize>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="16:10">
+            <view name="gamelist">
+                <image name="screenImage">
+                    <maxSize>0.2179 0.3137</maxSize>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="19.5:9">
+            <view name="gamelist">
+                <image name="screenImage">
+                    <maxSize>0.165 0.3217</maxSize>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="21:9">
+            <view name="gamelist">
+                <image name="screenImage">
+                    <maxSize>0.1532 0.3217</maxSize>
+                </image>
+            </view>
+        </aspectRatio>
+    </variant>
     <variant name="cubeVideo">
         <view name="gamelist">
             <video name="screenVideo">
@@ -358,62 +414,6 @@
                     <maxSize>0.1532 0.3217</maxSize>
                     <imageMaxSize>0.1532 0.3217</imageMaxSize>
                 </video>
-            </view>
-        </aspectRatio>
-    </variant>
-    <variant name="cubeScreenshot">
-        <view name="gamelist">
-            <image name="screenImage">
-                <maxSize>0.2011 0.3217</maxSize>
-            </image>
-        </view>
-        <aspectRatio name="8:7">
-            <view name="gamelist">
-                <image name="screenImage">
-                    <maxSize>0.2179 0.2241</maxSize>
-                </image>
-            </view>
-        </aspectRatio>
-        <aspectRatio name="1:1">
-            <view name="gamelist">
-                <image name="screenImage">
-                    <maxSize>0.2179 0.1961</maxSize>
-                </image>
-            </view>
-        </aspectRatio>
-        <aspectRatio name="5:4">
-            <view name="gamelist">
-                <image name="screenImage">
-                    <maxSize>0.2179 0.2451</maxSize>
-                </image>
-            </view>
-        </aspectRatio>
-        <aspectRatio name="4:3">
-            <view name="gamelist">
-                <image name="screenImage">
-                    <maxSize>0.2179 0.2614</maxSize>
-                </image>
-            </view>
-        </aspectRatio>
-        <aspectRatio name="16:10">
-            <view name="gamelist">
-                <image name="screenImage">
-                    <maxSize>0.2179 0.3137</maxSize>
-                </image>
-            </view>
-        </aspectRatio>
-        <aspectRatio name="19.5:9">
-            <view name="gamelist">
-                <image name="screenImage">
-                    <maxSize>0.165 0.3217</maxSize>
-                </image>
-            </view>
-        </aspectRatio>
-        <aspectRatio name="21:9">
-            <view name="gamelist">
-                <image name="screenImage">
-                    <maxSize>0.1532 0.3217</maxSize>
-                </image>
             </view>
         </aspectRatio>
     </variant>
@@ -593,6 +593,62 @@
             </view>
         </aspectRatio>
     </variant>
+    <variant name="dotMatrixScreenshot">
+        <view name="gamelist">
+            <image name="screenImage">
+                <maxSize>0.1683 0.2693</maxSize>
+            </image>
+        </view>
+        <aspectRatio name="8:7">
+            <view name="gamelist">
+                <image name="screenImage">
+                    <maxSize>0.1683 0.1732</maxSize>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <view name="gamelist">
+                <image name="screenImage">
+                    <maxSize>0.1683 0.1515</maxSize>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="5:4">
+            <view name="gamelist">
+                <image name="screenImage">
+                    <maxSize>0.1683 0.1894</maxSize>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <view name="gamelist">
+                <image name="screenImage">
+                    <maxSize>0.1683 0.202</maxSize>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="16:10">
+            <view name="gamelist">
+                <image name="screenImage">
+                    <maxSize>0.1683 0.2424</maxSize>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="19.5:9">
+            <view name="gamelist">
+                <image name="screenImage">
+                    <maxSize>0.165 0.3217</maxSize>
+                </image>
+            </view>
+        </aspectRatio>
+        <aspectRatio name="21:9">
+            <view name="gamelist">
+                <image name="screenImage">
+                    <maxSize>0.1532 0.3217</maxSize>
+                </image>
+            </view>
+        </aspectRatio>
+    </variant>
     <variant name="dotMatrixVideo">
         <view name="gamelist">
             <video name="screenVideo">
@@ -654,62 +710,6 @@
                     <maxSize>0.1532 0.3217</maxSize>
                     <imageMaxSize>0.1532 0.3217</imageMaxSize>
                 </video>
-            </view>
-        </aspectRatio>
-    </variant>
-    <variant name="dotMatrixScreenshot">
-        <view name="gamelist">
-            <image name="screenImage">
-                <maxSize>0.1683 0.2693</maxSize>
-            </image>
-        </view>
-        <aspectRatio name="8:7">
-            <view name="gamelist">
-                <image name="screenImage">
-                    <maxSize>0.1683 0.1732</maxSize>
-                </image>
-            </view>
-        </aspectRatio>
-        <aspectRatio name="1:1">
-            <view name="gamelist">
-                <image name="screenImage">
-                    <maxSize>0.1683 0.1515</maxSize>
-                </image>
-            </view>
-        </aspectRatio>
-        <aspectRatio name="5:4">
-            <view name="gamelist">
-                <image name="screenImage">
-                    <maxSize>0.1683 0.1894</maxSize>
-                </image>
-            </view>
-        </aspectRatio>
-        <aspectRatio name="4:3">
-            <view name="gamelist">
-                <image name="screenImage">
-                    <maxSize>0.1683 0.202</maxSize>
-                </image>
-            </view>
-        </aspectRatio>
-        <aspectRatio name="16:10">
-            <view name="gamelist">
-                <image name="screenImage">
-                    <maxSize>0.1683 0.2424</maxSize>
-                </image>
-            </view>
-        </aspectRatio>
-        <aspectRatio name="19.5:9">
-            <view name="gamelist">
-                <image name="screenImage">
-                    <maxSize>0.165 0.3217</maxSize>
-                </image>
-            </view>
-        </aspectRatio>
-        <aspectRatio name="21:9">
-            <view name="gamelist">
-                <image name="screenImage">
-                    <maxSize>0.1532 0.3217</maxSize>
-                </image>
             </view>
         </aspectRatio>
     </variant>

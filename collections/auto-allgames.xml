@@ -13,18 +13,6 @@
             </text>
         </view>
     </variant>
-    <variant name="memoryCardBlurb">
-        <view name="system">
-            <text name="systemName">
-                <text>${langAllgames}</text>
-            </text>
-        </view>
-        <view name="gamelist">
-            <text name="systemHeader">
-                <text>${langAllgames}</text>
-            </text>
-        </view>
-    </variant>
     <variant name="memoryCardInfo">
         <view name="system">
             <text name="systemName">
@@ -49,7 +37,7 @@
             </text>
         </view>
     </variant>
-    <variant name="memoryCardVideo">
+    <variant name="memoryCardCover">
         <view name="system">
             <text name="systemName">
                 <text>${langAllgames}</text>
@@ -73,19 +61,7 @@
             </text>
         </view>
     </variant>
-    <variant name="memoryCardScreenshotMarquee">
-        <view name="system">
-            <text name="systemName">
-                <text>${langAllgames}</text>
-            </text>
-        </view>
-        <view name="gamelist">
-            <text name="systemHeader">
-                <text>${langAllgames}</text>
-            </text>
-        </view>
-    </variant>
-    <variant name="memoryCardCover">
+    <variant name="memoryCardVideo">
         <view name="system">
             <text name="systemName">
                 <text>${langAllgames}</text>
@@ -109,7 +85,31 @@
             </text>
         </view>
     </variant>
+    <variant name="memoryCardScreenshotMarquee">
+        <view name="system">
+            <text name="systemName">
+                <text>${langAllgames}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langAllgames}</text>
+            </text>
+        </view>
+    </variant>
     <variant name="memoryCardDetails">
+        <view name="system">
+            <text name="systemName">
+                <text>${langAllgames}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langAllgames}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="memoryCardBlurb">
         <view name="system">
             <text name="systemName">
                 <text>${langAllgames}</text>
@@ -145,18 +145,6 @@
             </text>
         </view>
     </variant>
-    <variant name="cubeBlurb">
-        <view name="system">
-            <text name="systemName">
-                <text>${langAllgames}</text>
-            </text>
-        </view>
-        <view name="gamelist">
-            <text name="systemHeader">
-                <text>${langAllgames}</text>
-            </text>
-        </view>
-    </variant>
     <variant name="cubeInfo">
         <view name="system">
             <text name="systemName">
@@ -181,7 +169,7 @@
             </text>
         </view>
     </variant>
-    <variant name="cubeVideo">
+    <variant name="cubeCover">
         <view name="system">
             <text name="systemName">
                 <text>${langAllgames}</text>
@@ -205,19 +193,7 @@
             </text>
         </view>
     </variant>
-    <variant name="cubeScreenshotMarquee">
-        <view name="system">
-            <text name="systemName">
-                <text>${langAllgames}</text>
-            </text>
-        </view>
-        <view name="gamelist">
-            <text name="systemHeader">
-                <text>${langAllgames}</text>
-            </text>
-        </view>
-    </variant>
-    <variant name="cubeCover">
+    <variant name="cubeVideo">
         <view name="system">
             <text name="systemName">
                 <text>${langAllgames}</text>
@@ -241,7 +217,31 @@
             </text>
         </view>
     </variant>
+    <variant name="cubeScreenshotMarquee">
+        <view name="system">
+            <text name="systemName">
+                <text>${langAllgames}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langAllgames}</text>
+            </text>
+        </view>
+    </variant>
     <variant name="cubeDetails">
+        <view name="system">
+            <text name="systemName">
+                <text>${langAllgames}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="systemHeader">
+                <text>${langAllgames}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="cubeBlurb">
         <view name="system">
             <text name="systemName">
                 <text>${langAllgames}</text>
@@ -272,18 +272,6 @@
             </text>
         </view>
     </variant>
-    <variant name="dotMatrixBlurb">
-        <view name="system">
-            <text name="systemName">
-                <text>${langAllgames}</text>
-            </text>
-        </view>
-        <view name="gamelist">
-            <text name="topLabel">
-                <text>${langAllgames}</text>
-            </text>
-        </view>
-    </variant>
     <variant name="dotMatrixInfo">
         <view name="system">
             <text name="systemName">
@@ -292,42 +280,6 @@
         </view>
     </variant>
     <variant name="dotMatrixList">
-        <view name="system">
-            <text name="systemName">
-                <text>${langAllgames}</text>
-            </text>
-        </view>
-        <view name="gamelist">
-            <text name="topLabel">
-                <text>${langAllgames}</text>
-            </text>
-        </view>
-    </variant>
-    <variant name="dotMatrixVideo">
-        <view name="system">
-            <text name="systemName">
-                <text>${langAllgames}</text>
-            </text>
-        </view>
-        <view name="gamelist">
-            <text name="topLabel">
-                <text>${langAllgames}</text>
-            </text>
-        </view>
-    </variant>
-    <variant name="dotMatrixScreenshot">
-        <view name="system">
-            <text name="systemName">
-                <text>${langAllgames}</text>
-            </text>
-        </view>
-        <view name="gamelist">
-            <text name="topLabel">
-                <text>${langAllgames}</text>
-            </text>
-        </view>
-    </variant>
-    <variant name="dotMatrixScreenshotMarquee">
         <view name="system">
             <text name="systemName">
                 <text>${langAllgames}</text>
@@ -351,6 +303,30 @@
             </text>
         </view>
     </variant>
+    <variant name="dotMatrixScreenshot">
+        <view name="system">
+            <text name="systemName">
+                <text>${langAllgames}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="topLabel">
+                <text>${langAllgames}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="dotMatrixVideo">
+        <view name="system">
+            <text name="systemName">
+                <text>${langAllgames}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="topLabel">
+                <text>${langAllgames}</text>
+            </text>
+        </view>
+    </variant>
     <variant name="dotMatrixMiximage">
         <view name="system">
             <text name="systemName">
@@ -363,7 +339,31 @@
             </text>
         </view>
     </variant>
+    <variant name="dotMatrixScreenshotMarquee">
+        <view name="system">
+            <text name="systemName">
+                <text>${langAllgames}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="topLabel">
+                <text>${langAllgames}</text>
+            </text>
+        </view>
+    </variant>
     <variant name="dotMatrixDetails">
+        <view name="system">
+            <text name="systemName">
+                <text>${langAllgames}</text>
+            </text>
+        </view>
+        <view name="gamelist">
+            <text name="topLabel">
+                <text>${langAllgames}</text>
+            </text>
+        </view>
+    </variant>
+    <variant name="dotMatrixBlurb">
         <view name="system">
             <text name="systemName">
                 <text>${langAllgames}</text>

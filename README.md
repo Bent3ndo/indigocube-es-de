@@ -10,19 +10,21 @@ There are three families, each with the same eleven layouts drawn in its own sty
 - **Cube:** a system carousel inside the iridescent glass cube, with glass bevels.
 - **Dot Matrix:** LED columns, LED panels and dot-matrix lettering.
 
+Layouts are named "Family: Layout" and listed from simplest to richest. "Classic" is each family's signature screen.
+
 | Layout | Game list shows |
 |---|---|
-| (family name) | The family's signature screen: Covers grid, Game Play cube panel, or LED Screen |
-| Covers + Blurb | Cover grid, marquee, rating, badges, details, description |
-| Console Info | System view with an LED panel of console facts (maker, year, type, media) |
-| Basic List | Full-width list and info bar; needs no artwork |
-| List + Video | Video in a glass screen, details, description (falls back to List + Screenshot) |
+| Classic | The family's signature screen: cover grid (Memory Card), Game Play cube panel (Cube) or LED screen (Dot Matrix) |
+| Classic + Console Info | Classic, plus an LED panel of console facts (maker, year, type, media) on the system screen |
+| List | Full-width list and info bar; needs no artwork |
+| List + Cover | Cover with details beside it (falls back to List with no covers) |
 | List + Screenshot | Screenshot or title screen in a glass screen, details, description |
-| Screenshot & Marquee | Larger screenshot with the marquee underneath |
-| List + Cover | Cover with details beside it (falls back to Basic List with no covers) |
-| List + MixImage | Large mix image with details (falls back to Basic List with no mix images) |
-| Details | Screenshot, marquee, year / last played / genre, blurb box, rating |
-| Grid + Details | System tiles with console facts; game tiles with video (or screenshot), the marquee as a divider, rating, details and description |
+| List + Video | Video in a glass screen, details, description (falls back to List + Screenshot) |
+| List + MixImage | Large mix image with details (falls back to List with no mix images) |
+| List + Screenshot + Marquee | Larger screenshot with the marquee underneath |
+| List + Full Details | Screenshot, marquee, year / last played / genre, description box, rating |
+| Grid + Description | Cover grid, marquee, rating, badges, details, description |
+| Grid + Full Details + Console Info | System tiles with console facts; game tiles with video (or screenshot), the marquee as a divider, rating, details and description |
 
 ## Colour schemes (the GameCube colourways)
 

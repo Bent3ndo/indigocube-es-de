@@ -72,35 +72,15 @@
     </colorScheme>
 
     <variant name="memoryCard">
-        <label>Memory Card: Covers</label>
-        <selectable>true</selectable>
-    </variant>
-    <variant name="memoryCardBlurb">
-        <label>Memory Card: Covers + Blurb</label>
+        <label>Memory Card: Classic</label>
         <selectable>true</selectable>
     </variant>
     <variant name="memoryCardInfo">
-        <label>Memory Card: Console Info</label>
+        <label>Memory Card: Classic + Console Info</label>
         <selectable>true</selectable>
     </variant>
     <variant name="memoryCardList">
-        <label>Memory Card: Basic List</label>
-        <selectable>true</selectable>
-    </variant>
-    <variant name="memoryCardVideo">
-        <label>Memory Card: List + Video</label>
-        <selectable>true</selectable>
-        <override>
-            <trigger>noVideos</trigger>
-            <useVariant>memoryCardScreenshot</useVariant>
-        </override>
-    </variant>
-    <variant name="memoryCardScreenshot">
-        <label>Memory Card: List + Screenshot</label>
-        <selectable>true</selectable>
-    </variant>
-    <variant name="memoryCardScreenshotMarquee">
-        <label>Memory Card: Screenshot &amp; Marquee</label>
+        <label>Memory Card: List</label>
         <selectable>true</selectable>
     </variant>
     <variant name="memoryCardCover">
@@ -112,6 +92,18 @@
             <useVariant>memoryCardList</useVariant>
         </override>
     </variant>
+    <variant name="memoryCardScreenshot">
+        <label>Memory Card: List + Screenshot</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="memoryCardVideo">
+        <label>Memory Card: List + Video</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noVideos</trigger>
+            <useVariant>memoryCardScreenshot</useVariant>
+        </override>
+    </variant>
     <variant name="memoryCardMiximage">
         <label>Memory Card: List + MixImage</label>
         <selectable>true</selectable>
@@ -121,44 +113,32 @@
             <useVariant>memoryCardList</useVariant>
         </override>
     </variant>
+    <variant name="memoryCardScreenshotMarquee">
+        <label>Memory Card: List + Screenshot + Marquee</label>
+        <selectable>true</selectable>
+    </variant>
     <variant name="memoryCardDetails">
-        <label>Memory Card: Details (Screenshot, Marquee, Blurb, Rating)</label>
+        <label>Memory Card: List + Full Details</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="memoryCardBlurb">
+        <label>Memory Card: Grid + Description</label>
         <selectable>true</selectable>
     </variant>
     <variant name="memoryCardSplit">
-        <label>Memory Card: Grid + Details (Console Info, Video, Marquee)</label>
+        <label>Memory Card: Grid + Full Details + Console Info</label>
         <selectable>true</selectable>
     </variant>
     <variant name="cube">
-        <label>Cube: Game Play (Marquee + Blurb)</label>
-        <selectable>true</selectable>
-    </variant>
-    <variant name="cubeBlurb">
-        <label>Cube: Covers + Blurb</label>
+        <label>Cube: Classic</label>
         <selectable>true</selectable>
     </variant>
     <variant name="cubeInfo">
-        <label>Cube: Console Info</label>
+        <label>Cube: Classic + Console Info</label>
         <selectable>true</selectable>
     </variant>
     <variant name="cubeList">
-        <label>Cube: Basic List</label>
-        <selectable>true</selectable>
-    </variant>
-    <variant name="cubeVideo">
-        <label>Cube: List + Video</label>
-        <selectable>true</selectable>
-        <override>
-            <trigger>noVideos</trigger>
-            <useVariant>cubeScreenshot</useVariant>
-        </override>
-    </variant>
-    <variant name="cubeScreenshot">
-        <label>Cube: List + Screenshot</label>
-        <selectable>true</selectable>
-    </variant>
-    <variant name="cubeScreenshotMarquee">
-        <label>Cube: Screenshot &amp; Marquee</label>
+        <label>Cube: List</label>
         <selectable>true</selectable>
     </variant>
     <variant name="cubeCover">
@@ -170,6 +150,18 @@
             <useVariant>cubeList</useVariant>
         </override>
     </variant>
+    <variant name="cubeScreenshot">
+        <label>Cube: List + Screenshot</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="cubeVideo">
+        <label>Cube: List + Video</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noVideos</trigger>
+            <useVariant>cubeScreenshot</useVariant>
+        </override>
+    </variant>
     <variant name="cubeMiximage">
         <label>Cube: List + MixImage</label>
         <selectable>true</selectable>
@@ -179,44 +171,32 @@
             <useVariant>cubeList</useVariant>
         </override>
     </variant>
+    <variant name="cubeScreenshotMarquee">
+        <label>Cube: List + Screenshot + Marquee</label>
+        <selectable>true</selectable>
+    </variant>
     <variant name="cubeDetails">
-        <label>Cube: Details (Screenshot, Marquee, Blurb, Rating)</label>
+        <label>Cube: List + Full Details</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="cubeBlurb">
+        <label>Cube: Grid + Description</label>
         <selectable>true</selectable>
     </variant>
     <variant name="cubeSplit">
-        <label>Cube: Grid + Details (Console Info, Video, Marquee)</label>
+        <label>Cube: Grid + Full Details + Console Info</label>
         <selectable>true</selectable>
     </variant>
     <variant name="dotMatrix">
-        <label>Dot Matrix: LED Screen</label>
-        <selectable>true</selectable>
-    </variant>
-    <variant name="dotMatrixBlurb">
-        <label>Dot Matrix: Covers + Blurb</label>
+        <label>Dot Matrix: Classic</label>
         <selectable>true</selectable>
     </variant>
     <variant name="dotMatrixInfo">
-        <label>Dot Matrix: Console Info</label>
+        <label>Dot Matrix: Classic + Console Info</label>
         <selectable>true</selectable>
     </variant>
     <variant name="dotMatrixList">
-        <label>Dot Matrix: Basic List</label>
-        <selectable>true</selectable>
-    </variant>
-    <variant name="dotMatrixVideo">
-        <label>Dot Matrix: List + Video</label>
-        <selectable>true</selectable>
-        <override>
-            <trigger>noVideos</trigger>
-            <useVariant>dotMatrixScreenshot</useVariant>
-        </override>
-    </variant>
-    <variant name="dotMatrixScreenshot">
-        <label>Dot Matrix: List + Screenshot</label>
-        <selectable>true</selectable>
-    </variant>
-    <variant name="dotMatrixScreenshotMarquee">
-        <label>Dot Matrix: Screenshot &amp; Marquee</label>
+        <label>Dot Matrix: List</label>
         <selectable>true</selectable>
     </variant>
     <variant name="dotMatrixCover">
@@ -228,6 +208,18 @@
             <useVariant>dotMatrixList</useVariant>
         </override>
     </variant>
+    <variant name="dotMatrixScreenshot">
+        <label>Dot Matrix: List + Screenshot</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="dotMatrixVideo">
+        <label>Dot Matrix: List + Video</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noVideos</trigger>
+            <useVariant>dotMatrixScreenshot</useVariant>
+        </override>
+    </variant>
     <variant name="dotMatrixMiximage">
         <label>Dot Matrix: List + MixImage</label>
         <selectable>true</selectable>
@@ -237,12 +229,20 @@
             <useVariant>dotMatrixList</useVariant>
         </override>
     </variant>
+    <variant name="dotMatrixScreenshotMarquee">
+        <label>Dot Matrix: List + Screenshot + Marquee</label>
+        <selectable>true</selectable>
+    </variant>
     <variant name="dotMatrixDetails">
-        <label>Dot Matrix: Details (Screenshot, Marquee, Blurb, Rating)</label>
+        <label>Dot Matrix: List + Full Details</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="dotMatrixBlurb">
+        <label>Dot Matrix: Grid + Description</label>
         <selectable>true</selectable>
     </variant>
     <variant name="dotMatrixSplit">
-        <label>Dot Matrix: Grid + Details (Console Info, Video, Marquee)</label>
+        <label>Dot Matrix: Grid + Full Details + Console Info</label>
         <selectable>true</selectable>
     </variant>
 </themeCapabilities>
