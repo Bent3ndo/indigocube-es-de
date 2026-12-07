@@ -157,8 +157,6 @@
             <path>./assets/shared/grid_cell.png</path>
             <tile>true</tile>
             <tileSize>0 0.05</tileSize>
-            <tileHorizontalAlignment>center</tileHorizontalAlignment>
-            <tileVerticalAlignment>center</tileVerticalAlignment>
             <color>${gridColor}</color>
             <zIndex>1</zIndex>
         </image>

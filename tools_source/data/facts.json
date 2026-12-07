@@ -1,0 +1,1382 @@
+{
+ "3do": {
+  "maker": "Panasonic / 3DO",
+  "year": "1993",
+  "type": "Home console",
+  "media": "CD-ROM"
+ },
+ "abuse": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "amiga": {
+  "maker": "Commodore",
+  "year": "1985",
+  "type": "Home computer",
+  "media": "Floppy disk"
+ },
+ "amiga1200": {
+  "maker": "Commodore",
+  "year": "1992",
+  "type": "Home computer",
+  "media": "Floppy disk"
+ },
+ "amiga600": {
+  "maker": "Commodore",
+  "year": "1992",
+  "type": "Home computer",
+  "media": "Floppy disk"
+ },
+ "amigacd32": {
+  "maker": "Commodore",
+  "year": "1993",
+  "type": "Home console",
+  "media": "CD-ROM"
+ },
+ "amstradcpc": {
+  "maker": "Amstrad",
+  "year": "1984",
+  "type": "Home computer",
+  "media": "Tape / disk"
+ },
+ "androidapps": {
+  "maker": "Google",
+  "year": "2008",
+  "type": "Mobile OS",
+  "media": "Apps"
+ },
+ "androidgames": {
+  "maker": "Google",
+  "year": "2008",
+  "type": "Mobile OS",
+  "media": "Games"
+ },
+ "apple2": {
+  "maker": "Apple",
+  "year": "1977",
+  "type": "Home computer",
+  "media": "Floppy disk"
+ },
+ "apple2gs": {
+  "maker": "Apple",
+  "year": "1986",
+  "type": "Home computer",
+  "media": "Floppy disk"
+ },
+ "arcade": {
+  "maker": "Various",
+  "year": "1971",
+  "type": "Arcade",
+  "media": "Boards"
+ },
+ "arcadia": {
+  "maker": "Emerson",
+  "year": "1982",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "arduboy": {
+  "maker": "Arduboy",
+  "year": "2015",
+  "type": "Handheld",
+  "media": "Download"
+ },
+ "astrocde": {
+  "maker": "Bally",
+  "year": "1977",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "atari2600": {
+  "maker": "Atari",
+  "year": "1977",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "atari5200": {
+  "maker": "Atari",
+  "year": "1982",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "atari7800": {
+  "maker": "Atari",
+  "year": "1986",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "atari800": {
+  "maker": "Atari",
+  "year": "1979",
+  "type": "Home computer",
+  "media": "Cartridge / disk"
+ },
+ "atarijaguar": {
+  "maker": "Atari",
+  "year": "1993",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "atarijaguarcd": {
+  "maker": "Atari",
+  "year": "1995",
+  "type": "Console add-on",
+  "media": "CD-ROM"
+ },
+ "atarilynx": {
+  "maker": "Atari",
+  "year": "1989",
+  "type": "Handheld",
+  "media": "Cartridge"
+ },
+ "atarist": {
+  "maker": "Atari",
+  "year": "1985",
+  "type": "Home computer",
+  "media": "Floppy disk"
+ },
+ "atarixe": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "atarixegs": {
+  "maker": "Atari",
+  "year": "1987",
+  "type": "Home computer",
+  "media": "Cartridge"
+ },
+ "atomiswave": {
+  "maker": "Sammy",
+  "year": "2003",
+  "type": "Arcade",
+  "media": "Cartridge"
+ },
+ "auto-allgames": {
+  "maker": "Collection",
+  "year": "-",
+  "type": "Collection",
+  "media": "All systems"
+ },
+ "auto-favorites": {
+  "maker": "Collection",
+  "year": "-",
+  "type": "Collection",
+  "media": "Favourites"
+ },
+ "auto-lastplayed": {
+  "maker": "Collection",
+  "year": "-",
+  "type": "Collection",
+  "media": "Recent games"
+ },
+ "bbcmicro": {
+  "maker": "Acorn",
+  "year": "1981",
+  "type": "Home computer",
+  "media": "Tape / disk"
+ },
+ "bk": {
+  "maker": "Elektronika",
+  "year": "1985",
+  "type": "Home computer",
+  "media": "Tape"
+ },
+ "c20": {
+  "maker": "Commodore",
+  "year": "1980",
+  "type": "Home computer",
+  "media": "Cartridge / tape"
+ },
+ "c64": {
+  "maker": "Commodore",
+  "year": "1982",
+  "type": "Home computer",
+  "media": "Tape / disk"
+ },
+ "cdi": {
+  "maker": "Philips",
+  "year": "1991",
+  "type": "Home console",
+  "media": "CD-i disc"
+ },
+ "cdimono1": {
+  "maker": "Philips",
+  "year": "1991",
+  "type": "Home console",
+  "media": "CD-i disc"
+ },
+ "channelf": {
+  "maker": "Fairchild",
+  "year": "1976",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "coco": {
+  "maker": "Tandy",
+  "year": "1980",
+  "type": "Home computer",
+  "media": "Cartridge / tape"
+ },
+ "colecovision": {
+  "maker": "Coleco",
+  "year": "1982",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "cps1": {
+  "maker": "Capcom",
+  "year": "1988",
+  "type": "Arcade",
+  "media": "Board"
+ },
+ "cps2": {
+  "maker": "Capcom",
+  "year": "1993",
+  "type": "Arcade",
+  "media": "Board"
+ },
+ "cps3": {
+  "maker": "Capcom",
+  "year": "1996",
+  "type": "Arcade",
+  "media": "CD / board"
+ },
+ "crvision": {
+  "maker": "VTech",
+  "year": "1981",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "custom-collections": {
+  "maker": "Collection",
+  "year": "-",
+  "type": "Collection",
+  "media": "Your lists"
+ },
+ "custom-mario": {
+  "maker": "Collection",
+  "year": "-",
+  "type": "Collection",
+  "media": "Your list"
+ },
+ "custom-pokemon": {
+  "maker": "Collection",
+  "year": "-",
+  "type": "Collection",
+  "media": "Your list"
+ },
+ "custom-zelda": {
+  "maker": "Collection",
+  "year": "-",
+  "type": "Collection",
+  "media": "Your list"
+ },
+ "daphne": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "default": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Various",
+  "media": "Various"
+ },
+ "doom": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "dos": {
+  "maker": "Microsoft",
+  "year": "1981",
+  "type": "Home computer",
+  "media": "Floppy / disk"
+ },
+ "dragon32": {
+  "maker": "Dragon Data",
+  "year": "1982",
+  "type": "Home computer",
+  "media": "Cartridge / tape"
+ },
+ "dreamcast": {
+  "maker": "Sega",
+  "year": "1998",
+  "type": "Home console",
+  "media": "GD-ROM"
+ },
+ "easyrpg": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "ecwolf": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "electron": {
+  "maker": "Acorn",
+  "year": "1983",
+  "type": "Home computer",
+  "media": "Tape / disk"
+ },
+ "emulators": {
+  "maker": "Software",
+  "year": "-",
+  "type": "Software",
+  "media": "Emulators"
+ },
+ "enterprise": {
+  "maker": "Enterprise",
+  "year": "1985",
+  "type": "Home computer",
+  "media": "Tape"
+ },
+ "famicom": {
+  "maker": "Nintendo",
+  "year": "1983",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "fbneo": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Arcade",
+  "media": "Boards"
+ },
+ "fds": {
+  "maker": "Nintendo",
+  "year": "1986",
+  "type": "Console add-on",
+  "media": "Disk Card"
+ },
+ "fm7": {
+  "maker": "Fujitsu",
+  "year": "1982",
+  "type": "Home computer",
+  "media": "Tape / disk"
+ },
+ "fmtowns": {
+  "maker": "Fujitsu",
+  "year": "1989",
+  "type": "Home computer",
+  "media": "CD-ROM"
+ },
+ "gamate": {
+  "maker": "Bit Corporation",
+  "year": "1990",
+  "type": "Handheld",
+  "media": "Cartridge"
+ },
+ "gameandwatch": {
+  "maker": "Nintendo",
+  "year": "1980",
+  "type": "Handheld",
+  "media": "Built in"
+ },
+ "gamegear": {
+  "maker": "Sega",
+  "year": "1990",
+  "type": "Handheld",
+  "media": "Cartridge"
+ },
+ "gb": {
+  "maker": "Nintendo",
+  "year": "1989",
+  "type": "Handheld",
+  "media": "Cartridge"
+ },
+ "gba": {
+  "maker": "Nintendo",
+  "year": "2001",
+  "type": "Handheld",
+  "media": "Cartridge"
+ },
+ "gbc": {
+  "maker": "Nintendo",
+  "year": "1998",
+  "type": "Handheld",
+  "media": "Cartridge"
+ },
+ "gc": {
+  "maker": "Nintendo",
+  "year": "2001",
+  "type": "Home console",
+  "media": "Mini DVD"
+ },
+ "genesis": {
+  "maker": "Sega",
+  "year": "1988",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "gmaster": {
+  "maker": "Hartung",
+  "year": "1990",
+  "type": "Handheld",
+  "media": "Cartridge"
+ },
+ "gp32": {
+  "maker": "Gamepark",
+  "year": "2001",
+  "type": "Handheld",
+  "media": "Memory card"
+ },
+ "gx4000": {
+  "maker": "Amstrad",
+  "year": "1990",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "intellivision": {
+  "maker": "Mattel",
+  "year": "1979",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "j2me": {
+  "maker": "Sun",
+  "year": "1999",
+  "type": "Mobile platform",
+  "media": "Apps"
+ },
+ "kodi": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "laserdisc": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "lcdgames": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "lowresnx": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "lutris": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "lutro": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "lynx": {
+  "maker": "Atari",
+  "year": "1989",
+  "type": "Handheld",
+  "media": "Cartridge"
+ },
+ "macintosh": {
+  "maker": "Apple",
+  "year": "1984",
+  "type": "Home computer",
+  "media": "Floppy disk"
+ },
+ "mame": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Arcade",
+  "media": "Boards"
+ },
+ "mario": {
+  "maker": "Collection",
+  "year": "-",
+  "type": "Collection",
+  "media": "Your list"
+ },
+ "mastersystem": {
+  "maker": "Sega",
+  "year": "1985",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "megacd": {
+  "maker": "Sega",
+  "year": "1991",
+  "type": "Console add-on",
+  "media": "CD-ROM"
+ },
+ "megacdjp": {
+  "maker": "Sega",
+  "year": "1991",
+  "type": "Console add-on",
+  "media": "CD-ROM"
+ },
+ "megadrive": {
+  "maker": "Sega",
+  "year": "1988",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "megadrivejp": {
+  "maker": "Sega",
+  "year": "1988",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "megaduck": {
+  "maker": "Welback",
+  "year": "1993",
+  "type": "Handheld",
+  "media": "Cartridge"
+ },
+ "model2": {
+  "maker": "Sega",
+  "year": "1993",
+  "type": "Arcade",
+  "media": "Board"
+ },
+ "model3": {
+  "maker": "Sega",
+  "year": "1996",
+  "type": "Arcade",
+  "media": "Board"
+ },
+ "moto": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "mrboom": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "msdos": {
+  "maker": "Microsoft",
+  "year": "1981",
+  "type": "Home computer",
+  "media": "Floppy / disk"
+ },
+ "msx": {
+  "maker": "Various",
+  "year": "1983",
+  "type": "Home computer",
+  "media": "Cartridge / tape"
+ },
+ "msx2": {
+  "maker": "Various",
+  "year": "1985",
+  "type": "Home computer",
+  "media": "Cartridge / disk"
+ },
+ "multivision": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "n3ds": {
+  "maker": "Nintendo",
+  "year": "2011",
+  "type": "Handheld",
+  "media": "Game card"
+ },
+ "n64": {
+  "maker": "Nintendo",
+  "year": "1996",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "n64dd": {
+  "maker": "Nintendo",
+  "year": "1999",
+  "type": "Console add-on",
+  "media": "Magnetic disk"
+ },
+ "naomi": {
+  "maker": "Sega",
+  "year": "1998",
+  "type": "Arcade",
+  "media": "Cartridge"
+ },
+ "naomi2": {
+  "maker": "Sega",
+  "year": "2000",
+  "type": "Arcade",
+  "media": "Cartridge"
+ },
+ "nds": {
+  "maker": "Nintendo",
+  "year": "2004",
+  "type": "Handheld",
+  "media": "Game card"
+ },
+ "neogeo": {
+  "maker": "SNK",
+  "year": "1990",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "neogeocd": {
+  "maker": "SNK",
+  "year": "1994",
+  "type": "Home console",
+  "media": "CD-ROM"
+ },
+ "neogeocdjp": {
+  "maker": "SNK",
+  "year": "1994",
+  "type": "Home console",
+  "media": "CD-ROM"
+ },
+ "nes": {
+  "maker": "Nintendo",
+  "year": "1983",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "ngage": {
+  "maker": "Nokia",
+  "year": "2003",
+  "type": "Handheld phone",
+  "media": "Game card"
+ },
+ "ngp": {
+  "maker": "SNK",
+  "year": "1998",
+  "type": "Handheld",
+  "media": "Cartridge"
+ },
+ "ngpc": {
+  "maker": "SNK",
+  "year": "1999",
+  "type": "Handheld",
+  "media": "Cartridge"
+ },
+ "nuon": {
+  "maker": "VM Labs",
+  "year": "2000",
+  "type": "Home console",
+  "media": "DVD"
+ },
+ "odyssey2": {
+  "maker": "Magnavox",
+  "year": "1978",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "openbor": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "oric": {
+  "maker": "Oric Products",
+  "year": "1982",
+  "type": "Home computer",
+  "media": "Tape"
+ },
+ "palm": {
+  "maker": "Palm",
+  "year": "1996",
+  "type": "Handheld PDA",
+  "media": "Apps"
+ },
+ "pc": {
+  "maker": "Various",
+  "year": "1981",
+  "type": "Home computer",
+  "media": "Various"
+ },
+ "pc88": {
+  "maker": "NEC",
+  "year": "1981",
+  "type": "Home computer",
+  "media": "Floppy disk"
+ },
+ "pc98": {
+  "maker": "NEC",
+  "year": "1982",
+  "type": "Home computer",
+  "media": "Floppy disk"
+ },
+ "pcengine": {
+  "maker": "NEC / Hudson",
+  "year": "1987",
+  "type": "Home console",
+  "media": "HuCard"
+ },
+ "pcenginecd": {
+  "maker": "NEC / Hudson",
+  "year": "1988",
+  "type": "Console add-on",
+  "media": "CD-ROM"
+ },
+ "pcfx": {
+  "maker": "NEC",
+  "year": "1994",
+  "type": "Home console",
+  "media": "CD-ROM"
+ },
+ "pico": {
+  "maker": "Sega",
+  "year": "1993",
+  "type": "Learning console",
+  "media": "Cartridge"
+ },
+ "pico8": {
+  "maker": "Lexaloffle",
+  "year": "2015",
+  "type": "Fantasy console",
+  "media": "Cartridge image"
+ },
+ "playdia": {
+  "maker": "Bandai",
+  "year": "1994",
+  "type": "Home console",
+  "media": "CD-ROM"
+ },
+ "plus4": {
+  "maker": "Commodore",
+  "year": "1984",
+  "type": "Home computer",
+  "media": "Tape / disk"
+ },
+ "pokemini": {
+  "maker": "Nintendo",
+  "year": "2001",
+  "type": "Handheld",
+  "media": "Cartridge"
+ },
+ "pokemon": {
+  "maker": "Collection",
+  "year": "-",
+  "type": "Collection",
+  "media": "Your list"
+ },
+ "ports": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game ports"
+ },
+ "ps2": {
+  "maker": "Sony",
+  "year": "2000",
+  "type": "Home console",
+  "media": "DVD"
+ },
+ "ps3": {
+  "maker": "Sony",
+  "year": "2006",
+  "type": "Home console",
+  "media": "Blu-ray"
+ },
+ "ps4": {
+  "maker": "Sony",
+  "year": "2013",
+  "type": "Home console",
+  "media": "Blu-ray"
+ },
+ "psp": {
+  "maker": "Sony",
+  "year": "2004",
+  "type": "Handheld",
+  "media": "UMD"
+ },
+ "psvita": {
+  "maker": "Sony",
+  "year": "2011",
+  "type": "Handheld",
+  "media": "Game card"
+ },
+ "psx": {
+  "maker": "Sony",
+  "year": "1994",
+  "type": "Home console",
+  "media": "CD-ROM"
+ },
+ "pv1000": {
+  "maker": "Casio",
+  "year": "1983",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "quake": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "ringedge": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "ringedge2": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "samcoupe": {
+  "maker": "MGT",
+  "year": "1989",
+  "type": "Home computer",
+  "media": "Floppy disk"
+ },
+ "satellaview": {
+  "maker": "Nintendo",
+  "year": "1995",
+  "type": "Console add-on",
+  "media": "Broadcast"
+ },
+ "saturn": {
+  "maker": "Sega",
+  "year": "1994",
+  "type": "Home console",
+  "media": "CD-ROM"
+ },
+ "saturnjp": {
+  "maker": "Sega",
+  "year": "1994",
+  "type": "Home console",
+  "media": "CD-ROM"
+ },
+ "sc-3000": {
+  "maker": "Sega",
+  "year": "1983",
+  "type": "Home computer",
+  "media": "Cartridge / tape"
+ },
+ "scummvm": {
+  "maker": "ScummVM team",
+  "year": "2001",
+  "type": "Game engine",
+  "media": "Game files"
+ },
+ "scv": {
+  "maker": "Epoch",
+  "year": "1984",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "sega32x": {
+  "maker": "Sega",
+  "year": "1994",
+  "type": "Console add-on",
+  "media": "Cartridge"
+ },
+ "sega32xjp": {
+  "maker": "Sega",
+  "year": "1994",
+  "type": "Console add-on",
+  "media": "Cartridge"
+ },
+ "sega32xna": {
+  "maker": "Sega",
+  "year": "1994",
+  "type": "Console add-on",
+  "media": "Cartridge"
+ },
+ "segacd": {
+  "maker": "Sega",
+  "year": "1992",
+  "type": "Console add-on",
+  "media": "CD-ROM"
+ },
+ "sfc": {
+  "maker": "Nintendo",
+  "year": "1990",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "sg-1000": {
+  "maker": "Sega",
+  "year": "1983",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "sgb": {
+  "maker": "Nintendo",
+  "year": "1994",
+  "type": "Console add-on",
+  "media": "Cartridge"
+ },
+ "snes": {
+  "maker": "Nintendo",
+  "year": "1990",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "sneshd": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "snesna": {
+  "maker": "Nintendo",
+  "year": "1991",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "solarus": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "spectravideo": {
+  "maker": "Spectravideo",
+  "year": "1983",
+  "type": "Home computer",
+  "media": "Cartridge / tape"
+ },
+ "steam": {
+  "maker": "Valve",
+  "year": "2003",
+  "type": "PC platform",
+  "media": "Download"
+ },
+ "sufami": {
+  "maker": "Bandai",
+  "year": "1996",
+  "type": "Console add-on",
+  "media": "Cartridge"
+ },
+ "supergrafx": {
+  "maker": "NEC",
+  "year": "1989",
+  "type": "Home console",
+  "media": "HuCard"
+ },
+ "supervision": {
+  "maker": "Watara",
+  "year": "1992",
+  "type": "Handheld",
+  "media": "Cartridge"
+ },
+ "supracan": {
+  "maker": "Funtech",
+  "year": "1995",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "switch": {
+  "maker": "Nintendo",
+  "year": "2017",
+  "type": "Hybrid console",
+  "media": "Game card"
+ },
+ "symbian": {
+  "maker": "Symbian Ltd",
+  "year": "1998",
+  "type": "Mobile OS",
+  "media": "Apps"
+ },
+ "tg-cd": {
+  "maker": "NEC / Hudson",
+  "year": "1989",
+  "type": "Console add-on",
+  "media": "CD-ROM"
+ },
+ "tg16": {
+  "maker": "NEC / Hudson",
+  "year": "1989",
+  "type": "Home console",
+  "media": "HuCard"
+ },
+ "ti99": {
+  "maker": "Texas Instruments",
+  "year": "1979",
+  "type": "Home computer",
+  "media": "Cartridge"
+ },
+ "tic80": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "triforce": {
+  "maker": "Sega / Namco / Nintendo",
+  "year": "2002",
+  "type": "Arcade",
+  "media": "Disc"
+ },
+ "trs-80": {
+  "maker": "Tandy",
+  "year": "1977",
+  "type": "Home computer",
+  "media": "Tape / disk"
+ },
+ "tutor": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "uzebox": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "vc4000": {
+  "maker": "Interton",
+  "year": "1978",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "vectrex": {
+  "maker": "GCE",
+  "year": "1982",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "vic20": {
+  "maker": "Commodore",
+  "year": "1980",
+  "type": "Home computer",
+  "media": "Cartridge / tape"
+ },
+ "videopac": {
+  "maker": "Philips",
+  "year": "1978",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "vircon32": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "virtualboy": {
+  "maker": "Nintendo",
+  "year": "1995",
+  "type": "Handheld",
+  "media": "Cartridge"
+ },
+ "wasm4": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "wii": {
+  "maker": "Nintendo",
+  "year": "2006",
+  "type": "Home console",
+  "media": "Optical disc"
+ },
+ "wiiu": {
+  "maker": "Nintendo",
+  "year": "2012",
+  "type": "Home console",
+  "media": "Optical disc"
+ },
+ "windows": {
+  "maker": "Microsoft",
+  "year": "1985",
+  "type": "Home computer",
+  "media": "Various"
+ },
+ "wolf": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "wonderswan": {
+  "maker": "Bandai",
+  "year": "1999",
+  "type": "Handheld",
+  "media": "Cartridge"
+ },
+ "wonderswancolor": {
+  "maker": "Bandai",
+  "year": "2000",
+  "type": "Handheld",
+  "media": "Cartridge"
+ },
+ "x1": {
+  "maker": "Sharp",
+  "year": "1982",
+  "type": "Home computer",
+  "media": "Tape / disk"
+ },
+ "x68000": {
+  "maker": "Sharp",
+  "year": "1987",
+  "type": "Home computer",
+  "media": "Floppy disk"
+ },
+ "xbox": {
+  "maker": "Microsoft",
+  "year": "2001",
+  "type": "Home console",
+  "media": "DVD"
+ },
+ "xbox360": {
+  "maker": "Microsoft",
+  "year": "2005",
+  "type": "Home console",
+  "media": "DVD"
+ },
+ "zelda": {
+  "maker": "Collection",
+  "year": "-",
+  "type": "Collection",
+  "media": "Your list"
+ },
+ "zmachine": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "zx81": {
+  "maker": "Sinclair",
+  "year": "1981",
+  "type": "Home computer",
+  "media": "Tape"
+ },
+ "zxnext": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "zxspectrum": {
+  "maker": "Sinclair",
+  "year": "1982",
+  "type": "Home computer",
+  "media": "Tape"
+ },
+ "adam": {
+  "maker": "Coleco",
+  "year": "1983",
+  "type": "Home computer",
+  "media": "Cartridge / tape"
+ },
+ "ags": {
+  "maker": "Chris Jones",
+  "year": "1997",
+  "type": "Game engine",
+  "media": "Game files"
+ },
+ "android": {
+  "maker": "Google",
+  "year": "2008",
+  "type": "Mobile OS",
+  "media": "Apps"
+ },
+ "archimedes": {
+  "maker": "Acorn",
+  "year": "1987",
+  "type": "Home computer",
+  "media": "Floppy disk"
+ },
+ "astrocade": {
+  "maker": "Bally",
+  "year": "1978",
+  "type": "Home console",
+  "media": "Cartridge"
+ },
+ "cdtv": {
+  "maker": "Commodore",
+  "year": "1991",
+  "type": "Home console",
+  "media": "CD-ROM"
+ },
+ "chailove": {
+  "maker": "Rob Loach",
+  "year": "2017",
+  "type": "Game engine",
+  "media": "Game files"
+ },
+ "consolearcade": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Arcade",
+  "media": "Boards"
+ },
+ "cps": {
+  "maker": "Capcom",
+  "year": "1988",
+  "type": "Arcade",
+  "media": "Board"
+ },
+ "desktop": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Software",
+  "media": "Apps"
+ },
+ "epic": {
+  "maker": "Epic Games",
+  "year": "2018",
+  "type": "PC platform",
+  "media": "Download"
+ },
+ "fba": {
+  "maker": "FBA team",
+  "year": "2000",
+  "type": "Arcade",
+  "media": "Boards"
+ },
+ "flash": {
+  "maker": "Macromedia",
+  "year": "1996",
+  "type": "Software",
+  "media": "Game files"
+ },
+ "fpinball": {
+  "maker": "C. Leathley",
+  "year": "2005",
+  "type": "Software",
+  "media": "Pinball tables"
+ },
+ "gamecom": {
+  "maker": "Tiger",
+  "year": "1997",
+  "type": "Handheld",
+  "media": "Cartridge"
+ },
+ "mame-advmame": {
+  "maker": "A. Mazzoleni",
+  "year": "1999",
+  "type": "Arcade",
+  "media": "Boards"
+ },
+ "mark3": {
+  "maker": "Sega",
+  "year": "1985",
+  "type": "Home console",
+  "media": "Cartridge / card"
+ },
+ "mess": {
+  "maker": "MESS team",
+  "year": "1998",
+  "type": "Software",
+  "media": "Various"
+ },
+ "msx1": {
+  "maker": "Various",
+  "year": "1983",
+  "type": "Home computer",
+  "media": "Cartridge / tape"
+ },
+ "msxturbor": {
+  "maker": "Panasonic",
+  "year": "1990",
+  "type": "Home computer",
+  "media": "Cartridge / disk"
+ },
+ "mugen": {
+  "maker": "Elecbyte",
+  "year": "1999",
+  "type": "Game engine",
+  "media": "Game files"
+ },
+ "naomigd": {
+  "maker": "Sega",
+  "year": "1999",
+  "type": "Arcade",
+  "media": "GD-ROM"
+ },
+ "pcarcade": {
+  "maker": "Various",
+  "year": "-",
+  "type": "Arcade",
+  "media": "Hard disk"
+ },
+ "portmaster": {
+  "maker": "PortMaster team",
+  "year": "2021",
+  "type": "Software",
+  "media": "Game ports"
+ },
+ "primehack": {
+  "maker": "Shiiion",
+  "year": "2020",
+  "type": "Software",
+  "media": "Wii disc"
+ },
+ "stv": {
+  "maker": "Sega",
+  "year": "1995",
+  "type": "Arcade",
+  "media": "Cartridge"
+ },
+ "tanodragon": {
+  "maker": "Tano",
+  "year": "1983",
+  "type": "Home computer",
+  "media": "Cartridge / tape"
+ },
+ "to8": {
+  "maker": "Thomson",
+  "year": "1986",
+  "type": "Home computer",
+  "media": "Floppy / tape"
+ },
+ "type-x": {
+  "maker": "Taito",
+  "year": "2004",
+  "type": "Arcade",
+  "media": "Hard disk"
+ },
+ "vpinball": {
+  "maker": "Randy Davis",
+  "year": "2000",
+  "type": "Software",
+  "media": "Pinball tables"
+ },
+ "vsmile": {
+  "maker": "VTech",
+  "year": "2004",
+  "type": "Learning console",
+  "media": "Cartridge"
+ },
+ "windows3x": {
+  "maker": "Microsoft",
+  "year": "1990",
+  "type": "Home computer",
+  "media": "Floppy disk"
+ },
+ "windows9x": {
+  "maker": "Microsoft",
+  "year": "1995",
+  "type": "Home computer",
+  "media": "CD-ROM"
+ },
+ "xboxone": {
+  "maker": "Microsoft",
+  "year": "2013",
+  "type": "Home console",
+  "media": "Blu-ray"
+ }
+}
