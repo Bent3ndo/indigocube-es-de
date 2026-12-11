@@ -309,6 +309,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="countChip">
                 <pos>0.1897 0.821</pos>
@@ -328,6 +332,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCountLabel">
                 <pos>0.2947 0.821</pos>
@@ -339,6 +347,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -352,6 +364,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <grid name="gameGrid">
                 <pos>0.08 0.135</pos>
@@ -397,6 +413,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoPlayersChip">
                 <pos>0.2762 0.821</pos>
@@ -426,6 +446,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoYearChip">
                 <pos>0.344 0.821</pos>
@@ -485,6 +509,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <gamelistinfo name="gamelistInfo">
                 <pos>0.9 0.821</pos>
@@ -551,6 +579,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.0159</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="factsLabelYear">
                 <pos>0.5683 0.7597</pos>
@@ -563,6 +595,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.0159</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="factsLabelType">
                 <pos>0.7415 0.6944</pos>
@@ -575,6 +611,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.0159</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="factsLabelMedia">
                 <pos>0.7415 0.7597</pos>
@@ -587,6 +627,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.0159</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="barIcon">
                 <pos>0.08 0.755</pos>
@@ -604,11 +648,14 @@
                 <text>${system.fullName}</text>
                 <horizontalAlignment>left</horizontalAlignment>
                 <verticalAlignment>bottom</verticalAlignment>
-                <lineSpacing>1.05</lineSpacing>
                 <color>${onBg}</color>
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.1506 0.81</pos>
@@ -620,6 +667,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -633,6 +684,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <grid name="gameGrid">
                 <pos>0.08 0.135</pos>
@@ -678,6 +733,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoPlayersChip">
                 <pos>0.2762 0.821</pos>
@@ -707,6 +766,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoYearChip">
                 <pos>0.344 0.821</pos>
@@ -766,6 +829,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <gamelistinfo name="gamelistInfo">
                 <pos>0.9 0.821</pos>
@@ -830,6 +897,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="countChip">
                 <pos>0.1897 0.821</pos>
@@ -849,6 +920,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCountLabel">
                 <pos>0.2947 0.821</pos>
@@ -860,6 +935,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -873,6 +952,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <textlist name="gameList">
                 <pos>0.08 0.13</pos>
@@ -908,6 +991,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <rating name="rating">
                 <pos>0.9 0.753</pos>
@@ -945,6 +1032,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoYearChip">
                 <pos>0.1677 0.821</pos>
@@ -1004,6 +1095,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <gamelistinfo name="gamelistInfo">
                 <pos>0.9 0.821</pos>
@@ -1068,6 +1163,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="countChip">
                 <pos>0.1897 0.821</pos>
@@ -1087,6 +1186,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCountLabel">
                 <pos>0.2947 0.821</pos>
@@ -1098,6 +1201,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -1111,6 +1218,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <textlist name="gameList">
                 <pos>0.06 0.13</pos>
@@ -1166,6 +1277,8 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>vertical</containerType>
             </text>
             <rating name="rating">
                 <pos>0.723 0.26</pos>
@@ -1218,6 +1331,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoYearChip">
                 <pos>0.7914 0.315</pos>
@@ -1277,6 +1394,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="developer">
                 <pos>0.723 0.42</pos>
@@ -1288,6 +1409,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="description">
                 <pos>0.5 0.512</pos>
@@ -1355,6 +1480,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="countChip">
                 <pos>0.1897 0.821</pos>
@@ -1374,6 +1503,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCountLabel">
                 <pos>0.2947 0.821</pos>
@@ -1385,6 +1518,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -1398,6 +1535,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <textlist name="gameList">
                 <pos>0.06 0.13</pos>
@@ -1452,6 +1593,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <rating name="rating">
                 <pos>0.5 0.595</pos>
@@ -1504,6 +1649,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoYearChip">
                 <pos>0.5684 0.65</pos>
@@ -1563,6 +1712,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="developer">
                 <pos>0.5 0.7</pos>
@@ -1574,6 +1727,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="description">
                 <pos>0.5 0.735</pos>
@@ -1641,6 +1798,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="countChip">
                 <pos>0.1897 0.821</pos>
@@ -1660,6 +1821,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCountLabel">
                 <pos>0.2947 0.821</pos>
@@ -1671,6 +1836,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -1684,6 +1853,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <textlist name="gameList">
                 <pos>0.06 0.13</pos>
@@ -1741,6 +1914,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <rating name="rating">
                 <pos>0.5 0.595</pos>
@@ -1793,6 +1970,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoYearChip">
                 <pos>0.5684 0.65</pos>
@@ -1852,6 +2033,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="developer">
                 <pos>0.5 0.7</pos>
@@ -1863,6 +2048,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="description">
                 <pos>0.5 0.735</pos>
@@ -1930,6 +2119,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="countChip">
                 <pos>0.1897 0.821</pos>
@@ -1949,6 +2142,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCountLabel">
                 <pos>0.2947 0.821</pos>
@@ -1960,6 +2157,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -1973,6 +2174,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <textlist name="gameList">
                 <pos>0.06 0.13</pos>
@@ -2008,6 +2213,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <rating name="rating">
                 <pos>0.5 0.73</pos>
@@ -2060,6 +2269,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoYearChip">
                 <pos>0.5684 0.785</pos>
@@ -2119,6 +2332,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="developer">
                 <pos>0.5 0.835</pos>
@@ -2130,6 +2347,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <transitions>indigoCube</transitions>
@@ -2184,6 +2405,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="countChip">
                 <pos>0.1897 0.821</pos>
@@ -2203,6 +2428,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCountLabel">
                 <pos>0.2947 0.821</pos>
@@ -2214,6 +2443,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -2227,6 +2460,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <textlist name="gameList">
                 <pos>0.06 0.13</pos>
@@ -2353,6 +2590,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <transitions>indigoCube</transitions>
@@ -2407,6 +2648,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="countChip">
                 <pos>0.1897 0.821</pos>
@@ -2426,6 +2671,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCountLabel">
                 <pos>0.2947 0.821</pos>
@@ -2437,6 +2686,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -2450,6 +2703,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <textlist name="gameList">
                 <pos>0.06 0.13</pos>
@@ -2597,6 +2854,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="blurbBox">
                 <pos>0.5 0.631</pos>
@@ -2695,6 +2956,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="countChip">
                 <pos>0.1897 0.821</pos>
@@ -2714,6 +2979,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCountLabel">
                 <pos>0.2947 0.821</pos>
@@ -2725,6 +2994,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -2738,6 +3011,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <grid name="gameGrid">
                 <pos>0.06 0.13</pos>
@@ -2783,6 +3060,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <rating name="rating">
                 <pos>0.5 0.36</pos>
@@ -2835,6 +3116,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoYearChip">
                 <pos>0.5684 0.415</pos>
@@ -2894,6 +3179,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="developer">
                 <pos>0.5 0.465</pos>
@@ -2905,6 +3194,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="description">
                 <pos>0.5 0.5</pos>
@@ -2936,6 +3229,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <grid name="systemGrid">
                 <pos>0.06 0.14</pos>
@@ -2976,6 +3273,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.775 0.565</pos>
@@ -2987,6 +3288,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="factsPanel">
                 <pos>0.61 0.72</pos>
@@ -3017,6 +3322,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.0141</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="factsLabelYear">
                 <pos>0.6289 0.7242</pos>
@@ -3029,6 +3338,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.0141</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="factsLabelType">
                 <pos>0.7821 0.6664</pos>
@@ -3041,6 +3354,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.0141</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="factsLabelMedia">
                 <pos>0.7821 0.7242</pos>
@@ -3053,6 +3370,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.0141</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -3066,6 +3387,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <grid name="gameGrid">
                 <pos>0.06 0.13</pos>
@@ -3182,6 +3507,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoYearChip">
                 <pos>0.6184 0.68</pos>
@@ -3241,6 +3570,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="developer">
                 <pos>0.55 0.73</pos>
@@ -3252,6 +3585,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="description">
                 <pos>0.55 0.765</pos>
@@ -3309,6 +3646,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsHuge}</fontSize>
                 <zIndex>60</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.5 0.83</pos>
@@ -3320,6 +3661,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>60</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -3357,6 +3702,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="marquee">
                 <pos>0.72 0.3784</pos>
@@ -3384,6 +3733,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <datetime name="releaseYear">
                 <pos>0.6196 0.5701</pos>
@@ -3408,6 +3761,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="description">
                 <pos>0.72 0.69</pos>
@@ -3432,6 +3789,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <transitions>indigoCube</transitions>
@@ -3476,6 +3837,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>60</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.5 0.655</pos>
@@ -3487,6 +3852,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>60</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="factsPanel">
                 <pos>0.3342 0.775</pos>
@@ -3517,6 +3886,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.0141</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="factsLabelYear">
                 <pos>0.3532 0.7792</pos>
@@ -3529,6 +3902,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.0141</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="factsLabelType">
                 <pos>0.5071 0.7211</pos>
@@ -3541,6 +3918,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.0141</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="factsLabelMedia">
                 <pos>0.5071 0.7792</pos>
@@ -3553,6 +3934,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.0141</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -3590,6 +3975,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="marquee">
                 <pos>0.72 0.3784</pos>
@@ -3617,6 +4006,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <datetime name="releaseYear">
                 <pos>0.6196 0.5701</pos>
@@ -3641,6 +4034,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="description">
                 <pos>0.72 0.69</pos>
@@ -3665,6 +4062,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <transitions>indigoCube</transitions>
@@ -3709,6 +4110,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsHuge}</fontSize>
                 <zIndex>60</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.5 0.83</pos>
@@ -3720,6 +4125,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>60</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -3733,6 +4142,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <textlist name="gameList">
                 <pos>0.08 0.13</pos>
@@ -3768,6 +4181,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <rating name="rating">
                 <pos>0.9 0.753</pos>
@@ -3805,6 +4222,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoYearChip">
                 <pos>0.1677 0.821</pos>
@@ -3864,6 +4285,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <gamelistinfo name="gamelistInfo">
                 <pos>0.9 0.821</pos>
@@ -3918,6 +4343,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsHuge}</fontSize>
                 <zIndex>60</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.5 0.83</pos>
@@ -3929,6 +4358,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>60</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -3942,6 +4375,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <textlist name="gameList">
                 <pos>0.06 0.13</pos>
@@ -3997,6 +4434,8 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>vertical</containerType>
             </text>
             <rating name="rating">
                 <pos>0.723 0.26</pos>
@@ -4049,6 +4488,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoYearChip">
                 <pos>0.7914 0.315</pos>
@@ -4108,6 +4551,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="developer">
                 <pos>0.723 0.42</pos>
@@ -4119,6 +4566,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="description">
                 <pos>0.5 0.512</pos>
@@ -4176,6 +4627,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsHuge}</fontSize>
                 <zIndex>60</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.5 0.83</pos>
@@ -4187,6 +4642,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>60</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -4200,6 +4659,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <textlist name="gameList">
                 <pos>0.06 0.13</pos>
@@ -4254,6 +4717,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <rating name="rating">
                 <pos>0.5 0.595</pos>
@@ -4306,6 +4773,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoYearChip">
                 <pos>0.5684 0.65</pos>
@@ -4365,6 +4836,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="developer">
                 <pos>0.5 0.7</pos>
@@ -4376,6 +4851,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="description">
                 <pos>0.5 0.735</pos>
@@ -4433,6 +4912,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsHuge}</fontSize>
                 <zIndex>60</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.5 0.83</pos>
@@ -4444,6 +4927,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>60</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -4457,6 +4944,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <textlist name="gameList">
                 <pos>0.06 0.13</pos>
@@ -4514,6 +5005,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <rating name="rating">
                 <pos>0.5 0.595</pos>
@@ -4566,6 +5061,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoYearChip">
                 <pos>0.5684 0.65</pos>
@@ -4625,6 +5124,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="developer">
                 <pos>0.5 0.7</pos>
@@ -4636,6 +5139,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="description">
                 <pos>0.5 0.735</pos>
@@ -4693,6 +5200,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsHuge}</fontSize>
                 <zIndex>60</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.5 0.83</pos>
@@ -4704,6 +5215,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>60</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -4717,6 +5232,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <textlist name="gameList">
                 <pos>0.06 0.13</pos>
@@ -4752,6 +5271,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <rating name="rating">
                 <pos>0.5 0.73</pos>
@@ -4804,6 +5327,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoYearChip">
                 <pos>0.5684 0.785</pos>
@@ -4863,6 +5390,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="developer">
                 <pos>0.5 0.835</pos>
@@ -4874,6 +5405,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <transitions>indigoCube</transitions>
@@ -4918,6 +5453,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsHuge}</fontSize>
                 <zIndex>60</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.5 0.83</pos>
@@ -4929,6 +5468,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>60</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -4942,6 +5485,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <textlist name="gameList">
                 <pos>0.06 0.13</pos>
@@ -5076,6 +5623,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <transitions>indigoCube</transitions>
@@ -5120,6 +5671,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsHuge}</fontSize>
                 <zIndex>60</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.5 0.83</pos>
@@ -5131,6 +5686,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>60</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -5144,6 +5703,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <textlist name="gameList">
                 <pos>0.06 0.13</pos>
@@ -5299,6 +5862,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="blurbBox">
                 <pos>0.5 0.631</pos>
@@ -5387,6 +5954,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsHuge}</fontSize>
                 <zIndex>60</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.5 0.83</pos>
@@ -5398,6 +5969,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>60</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -5411,6 +5986,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <grid name="gameGrid">
                 <pos>0.06 0.13</pos>
@@ -5464,6 +6043,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <rating name="rating">
                 <pos>0.5 0.36</pos>
@@ -5516,6 +6099,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoYearChip">
                 <pos>0.5684 0.415</pos>
@@ -5575,6 +6162,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="developer">
                 <pos>0.5 0.465</pos>
@@ -5586,6 +6177,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="description">
                 <pos>0.5 0.5</pos>
@@ -5617,6 +6212,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <grid name="systemGrid">
                 <pos>0.06 0.14</pos>
@@ -5665,6 +6264,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.775 0.565</pos>
@@ -5676,6 +6279,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="factsPanel">
                 <pos>0.61 0.72</pos>
@@ -5706,6 +6313,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.0141</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="factsLabelYear">
                 <pos>0.6289 0.7242</pos>
@@ -5718,6 +6329,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.0141</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="factsLabelType">
                 <pos>0.7821 0.6664</pos>
@@ -5730,6 +6345,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.0141</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="factsLabelMedia">
                 <pos>0.7821 0.7242</pos>
@@ -5742,6 +6361,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.0141</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -5755,6 +6378,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsBig}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <grid name="gameGrid">
                 <pos>0.06 0.13</pos>
@@ -5879,6 +6506,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoYearChip">
                 <pos>0.6184 0.68</pos>
@@ -5938,6 +6569,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="developer">
                 <pos>0.55 0.73</pos>
@@ -5949,6 +6584,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="description">
                 <pos>0.55 0.765</pos>
@@ -6016,6 +6655,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <carousel name="systemCarousel">
                 <type>horizontal</type>
@@ -6064,6 +6707,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="systemName">
                 <pos>0.5 0.645</pos>
@@ -6076,6 +6723,10 @@
                 <fontSize>${fsDotsBig}</fontSize>
                 <letterCase>uppercase</letterCase>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="countLabel">
                 <pos>0.5 0.75</pos>
@@ -6087,6 +6738,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.5 0.825</pos>
@@ -6098,6 +6753,10 @@
                 <fontPath>${fontDots}</fontPath>
                 <fontSize>${fsDotsBig}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -6147,6 +6806,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <textlist name="gameList">
                 <pos>0.15 0.17</pos>
@@ -6177,6 +6840,8 @@
                 <fontSize>${fsDots}</fontSize>
                 <lineSpacing>1.25</lineSpacing>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>vertical</containerType>
             </text>
             <image name="marquee">
                 <pos>0.53 0.4</pos>
@@ -6196,6 +6861,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <datetime name="releaseYear">
                 <pos>0.53 0.545</pos>
@@ -6219,6 +6888,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="description">
                 <pos>0.53 0.585</pos>
@@ -6286,6 +6959,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <carousel name="systemCarousel">
                 <type>horizontal</type>
@@ -6335,6 +7012,10 @@
                 <fontSize>${fsDotsBig}</fontSize>
                 <letterCase>uppercase</letterCase>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.5 0.625</pos>
@@ -6346,6 +7027,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="factsPanel">
                 <pos>0.3238 0.77</pos>
@@ -6376,6 +7061,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.015</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="factsLabelYear">
                 <pos>0.344 0.7745</pos>
@@ -6388,6 +7077,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.015</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="factsLabelType">
                 <pos>0.5075 0.7127</pos>
@@ -6400,6 +7093,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.015</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="factsLabelMedia">
                 <pos>0.5075 0.7745</pos>
@@ -6412,6 +7109,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.015</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -6461,6 +7162,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <textlist name="gameList">
                 <pos>0.15 0.17</pos>
@@ -6491,6 +7196,8 @@
                 <fontSize>${fsDots}</fontSize>
                 <lineSpacing>1.25</lineSpacing>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>vertical</containerType>
             </text>
             <image name="marquee">
                 <pos>0.53 0.4</pos>
@@ -6510,6 +7217,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <datetime name="releaseYear">
                 <pos>0.53 0.545</pos>
@@ -6533,6 +7244,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="description">
                 <pos>0.53 0.585</pos>
@@ -6600,6 +7315,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <carousel name="systemCarousel">
                 <type>horizontal</type>
@@ -6648,6 +7367,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="systemName">
                 <pos>0.5 0.645</pos>
@@ -6660,6 +7383,10 @@
                 <fontSize>${fsDotsBig}</fontSize>
                 <letterCase>uppercase</letterCase>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="countLabel">
                 <pos>0.5 0.75</pos>
@@ -6671,6 +7398,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.5 0.825</pos>
@@ -6682,6 +7413,10 @@
                 <fontPath>${fontDots}</fontPath>
                 <fontSize>${fsDotsBig}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -6731,6 +7466,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <textlist name="gameList">
                 <pos>0.16 0.13</pos>
@@ -6766,6 +7505,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <rating name="rating">
                 <pos>0.83 0.753</pos>
@@ -6803,6 +7546,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoYearChip">
                 <pos>0.2377 0.821</pos>
@@ -6862,6 +7609,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <gamelistinfo name="gamelistInfo">
                 <pos>0.83 0.821</pos>
@@ -6926,6 +7677,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <carousel name="systemCarousel">
                 <type>horizontal</type>
@@ -6974,6 +7729,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="systemName">
                 <pos>0.5 0.645</pos>
@@ -6986,6 +7745,10 @@
                 <fontSize>${fsDotsBig}</fontSize>
                 <letterCase>uppercase</letterCase>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="countLabel">
                 <pos>0.5 0.75</pos>
@@ -6997,6 +7760,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.5 0.825</pos>
@@ -7008,6 +7775,10 @@
                 <fontPath>${fontDots}</fontPath>
                 <fontSize>${fsDotsBig}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -7057,6 +7828,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <textlist name="gameList">
                 <pos>0.15 0.13</pos>
@@ -7112,6 +7887,8 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>vertical</containerType>
             </text>
             <rating name="rating">
                 <pos>0.698 0.26</pos>
@@ -7164,6 +7941,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoYearChip">
                 <pos>0.7664 0.315</pos>
@@ -7223,6 +8004,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="developer">
                 <pos>0.698 0.42</pos>
@@ -7234,6 +8019,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="description">
                 <pos>0.52 0.48</pos>
@@ -7301,6 +8090,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <carousel name="systemCarousel">
                 <type>horizontal</type>
@@ -7349,6 +8142,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="systemName">
                 <pos>0.5 0.645</pos>
@@ -7361,6 +8158,10 @@
                 <fontSize>${fsDotsBig}</fontSize>
                 <letterCase>uppercase</letterCase>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="countLabel">
                 <pos>0.5 0.75</pos>
@@ -7372,6 +8173,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.5 0.825</pos>
@@ -7383,6 +8188,10 @@
                 <fontPath>${fontDots}</fontPath>
                 <fontSize>${fsDotsBig}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -7432,6 +8241,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <textlist name="gameList">
                 <pos>0.15 0.13</pos>
@@ -7486,6 +8299,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <rating name="rating">
                 <pos>0.52 0.5381</pos>
@@ -7538,6 +8355,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoYearChip">
                 <pos>0.5884 0.5931</pos>
@@ -7597,6 +8418,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="developer">
                 <pos>0.52 0.6431</pos>
@@ -7608,6 +8433,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="description">
                 <pos>0.52 0.6781</pos>
@@ -7675,6 +8504,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <carousel name="systemCarousel">
                 <type>horizontal</type>
@@ -7723,6 +8556,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="systemName">
                 <pos>0.5 0.645</pos>
@@ -7735,6 +8572,10 @@
                 <fontSize>${fsDotsBig}</fontSize>
                 <letterCase>uppercase</letterCase>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="countLabel">
                 <pos>0.5 0.75</pos>
@@ -7746,6 +8587,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.5 0.825</pos>
@@ -7757,6 +8602,10 @@
                 <fontPath>${fontDots}</fontPath>
                 <fontSize>${fsDotsBig}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -7806,6 +8655,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <textlist name="gameList">
                 <pos>0.15 0.13</pos>
@@ -7863,6 +8716,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <rating name="rating">
                 <pos>0.52 0.5381</pos>
@@ -7915,6 +8772,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoYearChip">
                 <pos>0.5884 0.5931</pos>
@@ -7974,6 +8835,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="developer">
                 <pos>0.52 0.6431</pos>
@@ -7985,6 +8850,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="description">
                 <pos>0.52 0.6781</pos>
@@ -8052,6 +8921,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <carousel name="systemCarousel">
                 <type>horizontal</type>
@@ -8100,6 +8973,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="systemName">
                 <pos>0.5 0.645</pos>
@@ -8112,6 +8989,10 @@
                 <fontSize>${fsDotsBig}</fontSize>
                 <letterCase>uppercase</letterCase>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="countLabel">
                 <pos>0.5 0.75</pos>
@@ -8123,6 +9004,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.5 0.825</pos>
@@ -8134,6 +9019,10 @@
                 <fontPath>${fontDots}</fontPath>
                 <fontSize>${fsDotsBig}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -8183,6 +9072,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <textlist name="gameList">
                 <pos>0.15 0.13</pos>
@@ -8218,6 +9111,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <rating name="rating">
                 <pos>0.52 0.73</pos>
@@ -8270,6 +9167,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoYearChip">
                 <pos>0.5884 0.785</pos>
@@ -8329,6 +9230,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="developer">
                 <pos>0.52 0.835</pos>
@@ -8340,6 +9245,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <transitions>indigoCube</transitions>
@@ -8394,6 +9303,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <carousel name="systemCarousel">
                 <type>horizontal</type>
@@ -8442,6 +9355,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="systemName">
                 <pos>0.5 0.645</pos>
@@ -8454,6 +9371,10 @@
                 <fontSize>${fsDotsBig}</fontSize>
                 <letterCase>uppercase</letterCase>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="countLabel">
                 <pos>0.5 0.75</pos>
@@ -8465,6 +9386,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.5 0.825</pos>
@@ -8476,6 +9401,10 @@
                 <fontPath>${fontDots}</fontPath>
                 <fontSize>${fsDotsBig}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -8525,6 +9454,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <textlist name="gameList">
                 <pos>0.15 0.13</pos>
@@ -8651,6 +9584,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <transitions>indigoCube</transitions>
@@ -8705,6 +9642,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <carousel name="systemCarousel">
                 <type>horizontal</type>
@@ -8753,6 +9694,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="systemName">
                 <pos>0.5 0.645</pos>
@@ -8765,6 +9710,10 @@
                 <fontSize>${fsDotsBig}</fontSize>
                 <letterCase>uppercase</letterCase>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="countLabel">
                 <pos>0.5 0.75</pos>
@@ -8776,6 +9725,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.5 0.825</pos>
@@ -8787,6 +9740,10 @@
                 <fontPath>${fontDots}</fontPath>
                 <fontSize>${fsDotsBig}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -8836,6 +9793,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <textlist name="gameList">
                 <pos>0.15 0.13</pos>
@@ -8983,6 +9944,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="blurbBox">
                 <pos>0.52 0.6341</pos>
@@ -9081,6 +10046,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <carousel name="systemCarousel">
                 <type>horizontal</type>
@@ -9129,6 +10098,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="systemName">
                 <pos>0.5 0.645</pos>
@@ -9141,6 +10114,10 @@
                 <fontSize>${fsDotsBig}</fontSize>
                 <letterCase>uppercase</letterCase>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="countLabel">
                 <pos>0.5 0.75</pos>
@@ -9152,6 +10129,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.5 0.825</pos>
@@ -9163,6 +10144,10 @@
                 <fontPath>${fontDots}</fontPath>
                 <fontSize>${fsDotsBig}</fontSize>
                 <zIndex>55</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -9212,6 +10197,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <grid name="gameGrid">
                 <pos>0.15 0.13</pos>
@@ -9257,6 +10246,10 @@
                 <fontPath>${fontBold}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <rating name="rating">
                 <pos>0.52 0.36</pos>
@@ -9309,6 +10302,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoYearChip">
                 <pos>0.5884 0.415</pos>
@@ -9368,6 +10365,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="developer">
                 <pos>0.52 0.465</pos>
@@ -9379,6 +10380,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="description">
                 <pos>0.52 0.5</pos>
@@ -9446,6 +10451,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <grid name="systemGrid">
                 <pos>0.15 0.14</pos>
@@ -9487,6 +10496,10 @@
                 <fontPath>${fontDots}</fontPath>
                 <fontSize>${fsDots}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="gameCount">
                 <pos>0.695 0.565</pos>
@@ -9498,6 +10511,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsSmall}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="factsPanel">
                 <pos>0.53 0.72</pos>
@@ -9528,6 +10545,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.0141</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="factsLabelYear">
                 <pos>0.5489 0.7242</pos>
@@ -9540,6 +10561,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.0141</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="factsLabelType">
                 <pos>0.7021 0.6664</pos>
@@ -9552,6 +10577,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.0141</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="factsLabelMedia">
                 <pos>0.7021 0.7242</pos>
@@ -9564,6 +10593,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>0.0141</fontSize>
                 <zIndex>36</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
         </view>
         <view name="gamelist">
@@ -9613,6 +10646,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsMid}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <grid name="gameGrid">
                 <pos>0.15 0.13</pos>
@@ -9729,6 +10766,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <image name="infoYearChip">
                 <pos>0.5984 0.6288</pos>
@@ -9788,6 +10829,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="developer">
                 <pos>0.53 0.6788</pos>
@@ -9799,6 +10844,10 @@
                 <fontPath>${fontMain}</fontPath>
                 <fontSize>${fsInfo}</fontSize>
                 <zIndex>40</zIndex>
+                <container>true</container>
+                <containerType>horizontal</containerType>
+                <containerStartDelay>1.5</containerStartDelay>
+                <containerScrollGap>1.5</containerScrollGap>
             </text>
             <text name="description">
                 <pos>0.53 0.7138</pos>

@@ -805,7 +805,27 @@ def layout(vid, r, view):
     for typ, name, p in els:
         if typ == 'textlist':
             fix_textlist(p, r)
+        elif typ == 'text':
+            scrollable(name, p)
     return els
+
+
+def scrollable(name, p):
+    """Make text scroll instead of being cut off with '...'. Single-line text gets a horizontal
+    container (ES-DE keeps the normal alignment while it fits, and scrolls only when it overflows);
+    wrapping blocks (top-aligned) get a vertical container. System names are always one scrolling line."""
+    if 'container' in p or name.startswith('arrow') or p.get('metadata') == 'description':
+        return
+    if name == 'systemName':
+        p.pop('lineSpacing', None)
+    elif p.get('verticalAlignment') == 'top' and p.get('metadata'):
+        p['container'] = 'true'
+        p['containerType'] = 'vertical'
+        return
+    p['container'] = 'true'
+    p['containerType'] = 'horizontal'
+    p['containerStartDelay'] = '1.5'
+    p['containerScrollGap'] = '1.5'
 
 
 # ---------------------------------------------------------------- XML writing

@@ -28,7 +28,7 @@ ENUMS = {('image', 'tileHorizontalAlignment'): {'left', 'right'},
          ('carousel', 'type'): {'horizontal', 'vertical', 'horizontalWheel', 'verticalWheel'},
          ('*', 'gradientType'): _GR, ('*', 'backgroundGradientType'): _GR, ('*', 'imageGradientType'): _GR,
          ('*', 'stationary'): {'never', 'always', 'withinView', 'betweenViews'},
-         ('*', 'direction'): {'row', 'column'}}
+         ('*', 'direction'): {'row', 'column'}, ('text', 'containerType'): {'horizontal', 'vertical'}}
 errs = []
 base = {e.tag: e.text for v in colors.iter('variables') for e in v}
 base.update({e.tag: e.text for e in root.find('variables')})
